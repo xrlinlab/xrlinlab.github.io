@@ -25,16 +25,23 @@
     "reason": "CityU-31 and its cyano-functionalized derivative are developed as electrochemically active sodium-ion cathode materials. COF/polymer terminology does not make this an electrolyte, single-ion conductor, lithium-metal interface or fast-charging study within the existing four topics."
   },
   "10.1016/j.joule.2026.102744": {
-    "decision": "pending",
+    "decision": "include",
     "articleType": "unknown",
     "publisherOnlineDate": null,
     "publisherSource": "https://www.cell.com/joule/fulltext/S2542-4351(26)00428-9",
-    "verifiedAt": "2026-11-21",
-    "evidenceSource": "publisher-deposited-crossref-title",
+    "verifiedAt": "2026-11-29",
+    "evidenceSource": "publisher-social-link-card",
     "metadataSource": "https://api.crossref.org/works/10.1016/j.joule.2026.102744",
     "registrationDate": "2026-11-19",
-    "publisherAccessStatus": "Cell and ScienceDirect article pages remain inaccessible (403/disabled). A secondary listing now suggests SEI/graphite chemistry, but no matching publisher abstract or text was accessible for independent confirmation. Unknown type/date do not cause pending status; registration provides the window proxy.",
-    "reason": "Scientific relevance remains unresolved: the title identifies electrolyte reduction chemistry for extreme-condition Li-ion batteries but does not establish which of the existing ion-conductor, solid-state, lithium-metal or fast-charging/interfacial-ion-transport questions is actually studied. Do not infer a particular interphase, transport mechanism or fast-charge result from the title; retain for semantic review rather than classify as irrelevant."
+    "publisherAccessStatus": "The official Joule account's external-link description was retrieved through the public Bluesky API and explicitly describes preorganized interphasial reduction and suppression of ethyl-acetate side reactions at battery interfaces. Cell/ScienceDirect formal article remains 403; formal abstract, subtype, first-online date and complete corresponding authors remain unverified. Social-post time is not used as first-online date. Use Crossref created proxy and a title-only guide.",
+    "reason": "The previously unresolved scientific relevance is now independently confirmed by the publisher's own article card: the work links electrolyte reduction propensity, solvation participation and electron acquisition to battery interfacial stability. This fits the existing interfacial-ion-transport topic without adding journals or themes. Unknown subtype/date do not block inclusion. No third-party performance numbers or mechanisms are transferred into the title-only guide.",
+    "matchedTopics": [
+      "Fast charging and interfacial ion transport"
+    ],
+    "evidenceSourceUrl": "https://bsky.app/profile/cp-joule.bsky.social/post/3n2otrzwjmd2t",
+    "evidencePostUri": "at://did:plc:zuk2vaimcf4fb4eeozu4tyat/app.bsky.feed.post/3n2otrzwjmd2t",
+    "evidencePostPublishedAt": "2026-11-19T19:50:19Z",
+    "publisherLinkVerified": "The publisher account's http://dlvr.it/TWPMf8 redirects to https://www.cell.com/joule/fulltext/S2542-4351(26)00428-9, matching the Crossref PII resource S2542435126004289."
   },
   "10.1002/anie.4447702": {
     "decision": "include",
@@ -2390,5 +2397,16 @@
     "verifiedAt": "2026-11-28",
     "evidenceSource": "publisher-early-view",
     "reason": "Consecutive desolvation controls spin crossover and magnetic bistability in an Fe(III) coordination complex. This is a magnetic phase-transition study, not a polymer ionic conductor, single-ion electrolyte or configured battery/ion-transport study. The shared word desolvation is not scientific relevance."
+  },
+  "10.1021/jacs.6c16261": {
+    "decision": "exclude",
+    "articleType": "unknown",
+    "publisherOnlineDate": null,
+    "publisherSource": "https://pubs.acs.org/doi/10.1021/jacs.6c16261",
+    "verifiedAt": "2026-11-29",
+    "evidenceSource": "publisher-deposited-crossref-abstract",
+    "metadataSource": "https://api.crossref.org/works/10.1021/jacs.6c16261",
+    "publisherAccessStatus": "Formal ACS page returns 403. Publisher-deposited abstract and exact Crossref online date are available; formal subtype and first-online date are not asserted as publisher-verified.",
+    "reason": "AI-selected high-entropy Prussian-blue precursors undergo near-surface reconstruction into M-O(H)/PBA cathodes for aqueous potassium-ion batteries. The stated mechanisms are framework redox and near-surface redox/pseudocapacitive storage. This is positive-electrode composition/activation and storage kinetics, not an ion-conducting polymer, solid-state electrolyte, lithium-metal interface or cell-level fast-charge/interfacial-ion-transfer study. A high-rate three-electrode cathode result alone does not establish the configured battery-interface/fast-charge topic; consistent with existing bulk cathode transport/redox exclusions."
   }
 }

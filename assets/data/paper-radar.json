@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T03:55:38Z",
+  "generatedAt": "2026-11-28T23:07:15Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -562,6 +562,27 @@
       "summaryZh": "新在哪里：将非晶–晶态正极电解质（amorphous–crystalline catholyte）的接触和传输设计，与充、放电方向不同的硫转化反应调控结合，采用 Li₆.₀₅P₀.₉₅Nb₀.₀₅S₅Cl₀.₈I₀.₂ 改善全固态锂硫电池（all-solid-state lithium–sulfur batteries）。\n性能：摘要报告，在硫载量 6 mg cm⁻² 时硫利用率为 84.2%；0.5 C 循环 1500 圈后容量为 736 mAh g⁻¹，容量保持率为 93.1%。摘要未给出完整堆叠压力和器件质量边界，不据此推算软包能量密度。\n怎么解释：作者认为非晶部分改善固–固接触，晶态骨架维持离子通道；放电时铌（niobium, Nb）的还原产生富锂位点，促进硫化锂（lithium sulfide, Li₂S）成核，充电时碘（iodine, I₂）作为氧化还原介体（redox mediator）促进 Li₂S 氧化。摘要尚不足以独立拆分结构接触、离子传输与介体反应的各自贡献。\n为什么重要：将充、放电方向不同的反应需求分别与电解质功能匹配，为高载量固态硫正极提供设计思路。",
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-21T23:12:57Z",
+      "summaryPromptVersion": 2
+    },
+    {
+      "title": "Preorganized electrolyte reduction chemistry enables lithium-ion batteries under extreme conditions",
+      "authors": "Zhexian Deng, Di Lu, Jinze Wang, Xinyi Fu, Long Li, Shuoqing Zhang, Junyi Hua, Menglu Li, Zeyuan Liu, Mengyuan Liu, Haikuo Zhang, Long Chen, Haotian Zhu, Liwu Fan, Lixin Chen, Tao Deng, Ruhong Li, Xiulin Fan",
+      "authorsCitation": "Z. Deng, D. Lu, J. Wang, X. Fu, L. Li, S. Zhang, J. Hua, M. Li, Z. Liu, M. Liu, H. Zhang, L. Chen, H. Zhu, L. Fan, L. Chen, T. Deng, R. Li, X. Fan",
+      "journal": "Joule",
+      "publicationDate": "2026-11-19",
+      "publicationDateSource": "crossref-registration",
+      "volume": "",
+      "issue": "",
+      "page": "102744",
+      "doi": "10.1016/j.joule.2026.102744",
+      "link": "https://doi.org/10.1016/j.joule.2026.102744",
+      "abstract": "",
+      "matchedTopics": [
+        "Fast charging and interfacial ion transport"
+      ],
+      "summaryZh": "新在哪里（title-only）：题目把预组织电解液还原化学（preorganized electrolyte reduction chemistry）作为改善极端工况锂离子电池（lithium-ion battery）的设计思路。\n性能：正式摘要和正文尚未可靠读取，不报告温度范围、循环寿命或快充指标。\n怎么解释：仅凭标题不能确定具体预组织结构、还原反应路径或界面组成，因此不作进一步机制推断。\n为什么重要：值得关注反应发生前的化学环境如何影响电池适应性；本导读仅基于标题，不替代正式原文核验。列表日期采用 DOI 注册日替代值，首次上线日尚未核实。",
+      "summarySource": "title-only",
+      "summaryGeneratedAt": "2026-11-28T23:04:15Z",
       "summaryPromptVersion": 2
     },
     {
@@ -1738,42 +1759,8 @@
       ],
       "correspondingAuthorSource": "publisher",
       "correspondingAuthorVerifiedAt": "2026-11-12"
-    },
-    {
-      "title": "Machine Learning-Guided Precise Electrolyte Engineering Enables Stable Lithium Metal Pouch Cells Exceeding 350 Wh/kg at −40 °C",
-      "authors": "Zichun Xiao, Yong Li, Yankai Zheng, Ruohong Ke, Yangyang Liu, Zhenxin Huang, Xu Zhang, Yu Liu, Zhen Li, Xiangwen Gao, Bing Han, Yuping Wu, Renyi Shi, Wei Tang, Ya-Ling He",
-      "authorsCitation": "Z. Xiao, Y. Li, Y. Zheng, R. Ke, Y. Liu, Z. Huang, X. Zhang, Y. Liu, Z. Li, X. Gao, B. Han, Y. Wu, R. Shi, W. Tang, Y.-L. He",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-10-30",
-      "publicationDateSource": "crossref-published-online",
-      "volume": "148",
-      "issue": "44",
-      "page": "48335",
-      "doi": "10.1021/jacs.6c16293",
-      "link": "https://doi.org/10.1021/jacs.6c16293",
-      "abstract": "",
-      "matchedTopics": [
-        "Lithium-metal and anode-free batteries"
-      ],
-      "summaryZh": "新在哪里：将偶极矩（dipole moment）与极化率（polarizability）作为联合筛选变量，用分子库和机器学习寻找两者的折中，而非仅按单一溶剂化强弱选择溶剂。\n性能：登记摘要报告5.8 Ah软包电池在25°C达503.7 Wh kg⁻¹、循环275圈；在−40°C仍达365.5 Wh kg⁻¹，50圈后容量保持率99.8%。低温倍率及完整测试工况需查正文，不能仅据这些数字作跨体系排名。\n怎么解释：筛得的N,N-二甲基三氟甲磺酰胺（N,N-dimethyltrifluoromethanesulfonamide，DMTMSA）与1,2-二乙氧基乙烷（1,2-diethoxyethane，DEE）产生温度敏感的偶极相互作用；作者将其与−40至60°C的阴离子主导溶剂化及固体电解质界面膜（solid electrolyte interphase，SEI）调控联系起来。摘要尚不足以拆分体相输运和界面化学的独立贡献。\n为什么重要：将数据驱动筛选落到可解释的分子变量和溶剂配对上，为宽温电解液提供路径；筛选框架对其他盐、浓度与器件条件的适用性仍需验证。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-10-30T23:00:56Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Xiangwen Gao",
-        "Bing Han",
-        "Yuping Wu",
-        "Wei Tang",
-        "Yaling He"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-12"
     }
   ],
   "source": "Crossref",
-  "errors": [
-    "Nature Chemistry (1755-4349): HTTP Error 429: Too Many Requests",
-    "Nature Nanotechnology (1748-3395): HTTP Error 429: Too Many Requests",
-    "Nature Sustainability (2398-9629): HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
