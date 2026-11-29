@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:07:15Z",
+  "generatedAt": "2026-11-29T03:03:47Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -1762,5 +1762,7 @@
     }
   ],
   "source": "Crossref",
-  "errors": []
+  "errors": [
+    "Nature Nanotechnology (1748-3395): HTTP Error 429: Too Many Requests"
+  ]
 }
