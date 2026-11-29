@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T03:03:47Z",
+  "generatedAt": "2026-11-29T23:10:30Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -22,6 +22,35 @@
     "Nature Sustainability"
   ],
   "papers": [
+    {
+      "title": "Molecular Solvation Programming Enables Adaptive Interphases for Scalable Cellulose‐Paper Solid‐State Lithium Batteries",
+      "authors": "Changyong Zhao, Yulong Liu, Guozheng Sun, Runcang Sun, Tao Zhao, Shuaifeng Lou, Mingjia Shen, Xiaofei Yang, Zhen‐Yi Gu, Xuejiao Nie, Xuejie Gao, Xing‐Long Wu",
+      "authorsCitation": "C. Zhao, Y. Liu, G. Sun, R. Sun, T. Zhao, S. Lou, M. Shen, X. Yang, Z. Gu, X. Nie, X. Gao, X. Wu",
+      "journal": "Angewandte Chemie International Edition",
+      "publicationDate": "2026-11-28",
+      "publicationDateSource": "publisher-online",
+      "volume": "",
+      "issue": "",
+      "page": "e3570821",
+      "doi": "10.1002/anie.3570821",
+      "link": "https://doi.org/10.1002/anie.3570821",
+      "abstract": "",
+      "matchedTopics": [
+        "Ion-conducting polymers and single-ion conductors",
+        "Solid-state batteries",
+        "Lithium-metal and anode-free batteries"
+      ],
+      "summaryZh": "新在哪里：以N-甲基乙酰胺（N-methylacetamide, NMA）调节纤维素纸支撑深共熔电解质（deep-eutectic electrolyte）的溶剂化环境，尝试同时改善体相传导与两侧电极界面，而非仅优化其中一处。\n性能：出版社摘要报告室温离子电导率（ionic conductivity）为1.09 mS cm⁻¹，锂离子迁移数（Li-ion transference number）为0.75；锂金属/镍钴锰酸锂（Li/NCM811）电池在0.5 C循环150次后容量保持85.28%。另展示10.2 Ah石墨/钴酸锂（graphite/LiCoO₂）软包电池，但不应将其与上述锂金属电池循环结果混同。\n怎么解释：作者认为NMA羰基配位改变锂离子第一溶剂化壳层（first solvation shell），并影响界面阴离子分布及分解路径，在正、负极分别形成不同的富无机组分界面膜。当前依据仅为正式摘要，尚未独立检查支撑这一解释的表征与对照。\n为什么重要：研究将电解质体相配位与两侧界面化学作为同一配方变量的关联结果；为可加工纸基电解质提供思路，但摘要不足以确认软包长期寿命与安全性。",
+      "summarySource": "publisher-abstract",
+      "summaryGeneratedAt": "2026-11-29T23:10:23Z",
+      "summaryPromptVersion": 2,
+      "correspondingAuthors": [
+        "Xuejie Gao",
+        "Xing-Long Wu"
+      ],
+      "correspondingAuthorSource": "publisher",
+      "correspondingAuthorVerifiedAt": "2026-11-30"
+    },
     {
       "title": "In Situ Catalytic Polymerization on Lithium Lanthanum Zirconium Tantalum Oxide Surface: From Detrimental Passivation Layer to Multifunctional Polycaprolactone Coating for Superior Composite Solid Electrolytes",
       "authors": "Fen Li, Muyao Lv, Xingping Zhou, Zhigang Xue",
@@ -94,7 +123,13 @@
       "summaryZh": "新在哪里：把固态聚合物电解质（solid polymer electrolyte, SPE）的研究从单一配方比较推进到涵盖五类聚合物、12种材料的可扩展样本库，尝试在相近评价框架下比较离子传导、电化学稳定性和锂界面行为。\n性能：摘要报告一种丙烯酸酯三元共聚物支持超过1800 h的锂沉积/剥离；钴酸锂（lithium cobalt oxide, LiCoO₂）/锂电池循环100圈后容量保持率为100%，平均库仑效率（Coulombic efficiency, CE）为99.91% ± 0.09%。1800 h不是全电池循环圈数，摘要未给出上述测试的电流密度、面容量和完整温度条件，不宜据此直接评价实用工况寿命。\n怎么解释：样本内的关联分析将聚合物–锂离子结合、分子结构细节及固态电解质界面膜（solid electrolyte interphase, SEI）组成与性能联系起来，并提出CE波动幅度比均值更能反映循环稳定性；这是特定材料库内的相关性，尚不能视为普适因果规律。\n为什么重要：研究提供了通过骨架接枝和多组分共聚持续扩展材料库的路径，使聚合物化学变量能够被系统比较，而不只依赖孤立的最优配方。",
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-26T23:03:58Z",
-      "summaryPromptVersion": 2
+      "summaryPromptVersion": 2,
+      "correspondingAuthors": [
+        "Kang Xu",
+        "Ruoqian Lin"
+      ],
+      "correspondingAuthorSource": "publisher",
+      "correspondingAuthorVerifiedAt": "2026-11-30"
     },
     {
       "title": "Tailoring the Na+ Transport Microenvironment With an Anion‐Capturing Interface Enables Low‐Temperature, Fast‐Charging Sodium‐Ion Batteries",
@@ -1705,64 +1740,8 @@
       ],
       "correspondingAuthorSource": "publisher",
       "correspondingAuthorVerifiedAt": "2026-11-09"
-    },
-    {
-      "title": "Fine-Tuning Universal Machine Learning Potentials Enables Efficient Computation of Li Electrode Potentials in Battery Electrolytes",
-      "authors": "Feng Wang, Yu-Hang Tang, Yi-Min Wei, Jun Cheng",
-      "authorsCitation": "F. Wang, Y.-H. Tang, Y.-M. Wei, J. Cheng",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-10-31",
-      "publicationDateSource": "publisher-online",
-      "volume": "148",
-      "issue": "44",
-      "page": "47908",
-      "doi": "10.1021/jacs.6c12519",
-      "link": "https://doi.org/10.1021/jacs.6c12519",
-      "abstract": "",
-      "matchedTopics": [
-        "Lithium-metal and anode-free batteries"
-      ],
-      "summaryZh": "新在哪里：锂金属电极电位如何随电解液改变，是预测还原反应与稳定性的基础问题。研究将通用机器学习势（machine learning potential，MLP）与针对电解液的少量微调结合，使电位计算能够纳入显式体相溶剂化，而不只依赖孤立团簇。\n性能：作者报告每种电解液体系约需额外200次密度泛函理论（density functional theory，DFT）计算，即可达到从头算层级的精度；可获得的摘要未给出统一的电位误差或加速倍数，也未报告电池循环性能。\n怎么解释：局部锂离子溶剂化环境与电极电位偏移之间的关系，为电解液依赖的氧化还原行为提供解释线索。不过，这种关联本身不能证明完整的界面反应路径，也不能直接替代固体电解质界面膜的生成与动力学分析。\n为什么重要：价值在于降低跨电解液比较锂电极电位的计算门槛，并将溶剂化描述与可比较的热力学量连接起来；是否能准确预测真实电池稳定性，仍需独立的界面与电化学验证。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-10-31T23:11:22Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Feng Wang",
-        "Yi-Min Wei",
-        "Jun Cheng"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-12"
-    },
-    {
-      "title": "Decoupled Proton and Oxygen Transport at Cathode Triple-Phase Interfaces via Noncovalently Cross-Linked Biomimetic Nanochannels",
-      "authors": "Fantao Kong, Tao Yang, Hao Zhuo, Yifan Huang, Min Li, Qin Li, Xiangzhi Cui, Jianlin Shi",
-      "authorsCitation": "F. Kong, T. Yang, H. Zhuo, Y. Huang, M. Li, Q. Li, X. Cui, J. Shi",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-10-31",
-      "publicationDateSource": "publisher-online",
-      "volume": "148",
-      "issue": "44",
-      "page": "48116",
-      "doi": "10.1021/jacs.6c14709",
-      "link": "https://doi.org/10.1021/jacs.6c14709",
-      "abstract": "",
-      "matchedTopics": [
-        "Ion-conducting polymers and single-ion conductors"
-      ],
-      "summaryZh": "新在哪里：质子交换膜燃料电池（proton exchange membrane fuel cell，PEMFC）的阴极需要同时供应质子和氧气，但离聚物还可能覆盖铂活性位点。研究用卟啉基有机网络（porphyrin-based organic network，H-PorBz）改性全氟磺酸离聚物Nafion，通过非共价交联重新组织催化剂—离聚物—气体三相界面，尝试分别调节两类传输。\n性能：作者报告铂表面磺酸根覆盖降低28%、氧传输阻力降低39.4%；在氢气/空气条件下，按铂质量计的功率密度为15.8 W mgPt⁻¹，约为常规Pt/C@Nafion阴极的1.7倍。上述指标属于燃料电池阴极，不能换算为电池倍率或能量密度优势。\n怎么解释：光谱与计算支持网络和Nafion之间的非共价作用有助于降低磺酸根对铂的占位，并通过质子转移网络与孔道极性调节改善传输。活性位点可用性、质子传导和氧扩散同时变化，因此整体功率提升不宜全部归因于单一传输机制。\n为什么重要：对既定离子导电聚合物主题的启示，是把聚合物界面的离子供给、气体通透性与催化剂吸附作为可分别调节的变量，而非只追求更高离子电导；其向储能电池界面的迁移仍是待验证的设计思路。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-10-31T23:11:22Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Xiangzhi Cui"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-12"
     }
   ],
   "source": "Crossref",
-  "errors": [
-    "Nature Nanotechnology (1748-3395): HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }

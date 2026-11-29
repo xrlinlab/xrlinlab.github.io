@@ -2246,17 +2246,21 @@
     "decision": "include",
     "articleType": "research",
     "publisherOnlineDate": "2026-11-26",
-    "publisherSource": "https://onlinelibrary.wiley.com/toc/15213773/0/0",
-    "verifiedAt": "2026-11-27",
+    "publisherSource": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.7301001",
+    "verifiedAt": "2026-11-30",
     "matchedTopics": [
       "Ion-conducting polymers and single-ion conductors",
       "Solid-state batteries",
       "Lithium-metal and anode-free batteries"
     ],
-    "evidenceSource": "publisher-early-view-and-publisher-deposited-crossref-abstract",
+    "evidenceSource": "publisher-article-abstract-and-author-designations",
     "metadataSource": "https://api.crossref.org/works/10.1002/anie.7301001",
-    "publisherAccessStatus": "Official EarlyView research classification, date and synopsis readable. Formal article page returns 403; complete corresponding-author designation unverified.",
-    "reason": "A library of 12 solid polymer electrolytes from five families relates polymer chemistry, Li-ion coordination and interphase descriptors to lithium-metal cell performance. Correlations do not establish a universal causal rule, and 1800 h plating/stripping is not a full-cell cycle count."
+    "publisherAccessStatus": "Formal publisher abstract and complete author designations readable through web retrieval; explicitly labels Kang Xu and Ruoqian Lin as corresponding authors. Native requests remain 403; full journal archive coverage incomplete.",
+    "reason": "A library of 12 solid polymer electrolytes from five families relates polymer chemistry, Li-ion coordination and interphase descriptors to lithium-metal cell performance. Correlations do not establish a universal causal rule, and 1800 h plating/stripping is not a full-cell cycle count.",
+    "correspondingAuthors": [
+      "Kang Xu",
+      "Ruoqian Lin"
+    ]
   },
   "10.1002/anie.6393193": {
     "decision": "include",
@@ -2408,5 +2412,23 @@
     "metadataSource": "https://api.crossref.org/works/10.1021/jacs.6c16261",
     "publisherAccessStatus": "Formal ACS page returns 403. Publisher-deposited abstract and exact Crossref online date are available; formal subtype and first-online date are not asserted as publisher-verified.",
     "reason": "AI-selected high-entropy Prussian-blue precursors undergo near-surface reconstruction into M-O(H)/PBA cathodes for aqueous potassium-ion batteries. The stated mechanisms are framework redox and near-surface redox/pseudocapacitive storage. This is positive-electrode composition/activation and storage kinetics, not an ion-conducting polymer, solid-state electrolyte, lithium-metal interface or cell-level fast-charge/interfacial-ion-transfer study. A high-rate three-electrode cathode result alone does not establish the configured battery-interface/fast-charge topic; consistent with existing bulk cathode transport/redox exclusions."
+  },
+  "10.1002/anie.3570821": {
+    "decision": "include",
+    "articleType": "research",
+    "publisherOnlineDate": "2026-11-28",
+    "publisherSource": "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.3570821",
+    "verifiedAt": "2026-11-30",
+    "matchedTopics": [
+      "Ion-conducting polymers and single-ion conductors",
+      "Solid-state batteries",
+      "Lithium-metal and anode-free batteries"
+    ],
+    "evidenceSource": "publisher-article-abstract-and-author-designations",
+    "correspondingAuthors": [
+      "Xuejie Gao",
+      "Xing-Long Wu"
+    ],
+    "reason": "Cellulose-paper-supported deep-eutectic electrolyte uses NMA solvation regulation to address bulk Li-ion conduction and both electrode interphases in solid-state lithium batteries. Formal abstract supplies performance; full-text mechanism controls not independently checked. The 10.2-Ah graphite/LCO pouch demonstration is distinct from Li/NCM811 cycling."
   }
 }
