@@ -2430,5 +2430,43 @@
       "Xing-Long Wu"
     ],
     "reason": "Cellulose-paper-supported deep-eutectic electrolyte uses NMA solvation regulation to address bulk Li-ion conduction and both electrode interphases in solid-state lithium batteries. Formal abstract supplies performance; full-text mechanism controls not independently checked. The 10.2-Ah graphite/LCO pouch demonstration is distinct from Li/NCM811 cycling."
+  },
+  "10.1016/j.joule.2026.102745": {
+    "decision": "exclude",
+    "articleType": "commentary",
+    "publisherSection": "Future Energy",
+    "publisherOnlineDate": null,
+    "publisherSource": "https://www.cell.com/joule/fulltext/S2542-4351(26)00429-0",
+    "verifiedAt": "2026-12-01",
+    "evidenceSource": "publisher-social-link-card",
+    "evidenceSourceUrl": "https://bsky.app/profile/cp-joule.bsky.social/post/3n3kiw5ovxm2p",
+    "evidenceSourceAtUri": "at://did:plc:zuk2vaimcf4fb4eeozu4tyat/app.bsky.feed.post/3n3kiw5ovxm2p",
+    "evidencePublishedAt": "2026-11-30T19:50:19Z",
+    "registrationDate": "2026-11-30",
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.joule.2026.102745",
+    "publisherAccessStatus": "Official Joule link card explicitly identifies Future Energy and describes an explanatory overview of recent advances and challenges. Its short link redirects to the Cell PII matching Crossref. Formal Cell and ScienceDirect pages return 403; neither first-online date nor corresponding authors is asserted.",
+    "reason": "Publisher explicitly frames this as a Future Energy overview explaining how hydride-ion batteries work and reviewing recent materials advances and challenges, rather than a new original research study. Exclude under existing commentary/preview rules, not because the abstract, exact publication date or formal page is unavailable. Registration date would be the date proxy if window eligibility were needed; the social timestamp is not a publication date."
+  },
+  "10.1021/jacs.6c10646": {
+    "decision": "exclude",
+    "articleType": "unknown",
+    "publisherOnlineDate": null,
+    "publisherSource": "https://pubs.acs.org/doi/10.1021/jacs.6c10646",
+    "verifiedAt": "2026-12-01",
+    "evidenceSource": "publisher-deposited-crossref-abstract",
+    "metadataSource": "https://api.crossref.org/works/10.1021/jacs.6c10646",
+    "publisherAccessStatus": "Formal ACS page inaccessible. Complete publisher-deposited abstract and exact Crossref published-online date of 2026-11-30 are available; formal subtype and publisher-verified first-online date not asserted.",
+    "reason": "Ionic-liquid concentration and ion-clustering descriptors are correlated with CO2 electrocatalytic activity and electrochemical double-layer screening in liquid electrolytes. This is not an ion-conducting polymer/single-ion conductor, solid-state battery, lithium-metal battery or battery fast-charge/interface study. Electrolyte and ion-correlation keywords alone do not satisfy the four configured topics; exclusion is scientific scope, not date/type/access."
+  },
+  "10.1021/jacs.6c16621": {
+    "decision": "exclude",
+    "articleType": "unknown",
+    "publisherOnlineDate": null,
+    "publisherSource": "https://pubs.acs.org/doi/10.1021/jacs.6c16621",
+    "verifiedAt": "2026-12-01",
+    "evidenceSource": "publisher-deposited-crossref-abstract",
+    "metadataSource": "https://api.crossref.org/works/10.1021/jacs.6c16621",
+    "publisherAccessStatus": "Formal ACS page inaccessible. Complete publisher-deposited abstract and exact Crossref published-online date of 2026-11-30 are available; formal subtype and publisher-verified first-online date not asserted.",
+    "reason": "Cyanobacterial living photoanodes use an osmium redox polymer to mediate interfacial electron exchange on porous ITO. The measured function is photocurrent/electronic wiring, not polymer ion conductivity, single-ion conduction or any configured battery topic. A conducting/redox polymer and a photoanode are not sufficient for ionic-polymer or battery-interface inclusion; exclusion is scientific scope, not date/type/access."
   }
 }
