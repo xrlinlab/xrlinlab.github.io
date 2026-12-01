@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:09:20Z",
+  "generatedAt": "2026-12-01T10:57:16Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -22,6 +22,23 @@
     "Nature Sustainability"
   ],
   "papers": [
+    {
+      "title": "Molecular‐Scale Visualization of Configuration‐Engineered Interfacial Chemistry for Practical Zinc–Iodine Batteries",
+      "authors": "Chenglong Xu, Hongying Li, Lantao Wen, Ziying Zhang, Longjun He, Zhenguo He, Jianyou Huang, Kefeng Ouyang, Dan Lei, Dingtao Ma, Jinlai Zhao",
+      "authorsCitation": "C. Xu, H. Li, L. Wen, Z. Zhang, L. He, Z. He, J. Huang, K. Ouyang, D. Lei, D. Ma, J. Zhao",
+      "journal": "Angewandte Chemie International Edition",
+      "publicationDate": "2026-11-30",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "e9484987",
+      "doi": "10.1002/anie.9484987",
+      "link": "https://doi.org/10.1002/anie.9484987",
+      "abstract": "ABSTRACT Interface chemical engineering based on electrolyte additives is considered an effective strategy for high‐performance aqueous zinc–iodine batteries (AZIBs), achieving molecular‐scale visualization of additive‐mediated interfacial processes to deeply understnd the modification mechansim remains a significant challenge. Here, by using 3‐(1‐pyridinio)‐1‐propanesulfonate (PPS) as an electrolyte additive, we empoly a multimodal in situ atomic force microscopy (AFM) integrating four complementary modes, to directly visualize a molecular‐scale configuration‐engineered interfacial chemistry for enabling durable AZIBs. At an optimal concentration, PPS adopts a horizontal adsorption configuration on Zn, forming a compact inner Helmholtz plane that expels water, homogenizes the interfacial electric field, and promotes uniform deposition. Meanwhile, its cationic moieties electrostatically capture I 3 − , suppressing the shuttle effect. Systematic researches of theory and experiment reveal the origin of the significantly enhanced cycling stability in both Zn||Zn symmetric and Zn||I 2 full cells. Specifically, the PPS‐modified full cell maintains a high average areal capacity of 5.24 mAh cm −2 over 3700 cycles at 1 A g −1 with an ultralow decay of 0.0027% per cycle. This work establishes a paradigm for deciphering molecular‐scale interfacial processes through multimodal in situ AFM, underscoring the powerful role of visualizing and deciphering interface chemistry processes in developing high‐performance aqueous zinc‐based batteries.",
+      "matchedTopics": [
+        "Fast charging and interfacial ion transport"
+      ]
+    },
     {
       "title": "Molecular Solvation Programming Enables Adaptive Interphases for Scalable Cellulose‐Paper Solid‐State Lithium Batteries",
       "authors": "Changyong Zhao, Yulong Liu, Guozheng Sun, Runcang Sun, Tao Zhao, Shuaifeng Lou, Mingjia Shen, Xiaofei Yang, Zhen‐Yi Gu, Xuejiao Nie, Xuejie Gao, Xing‐Long Wu",
