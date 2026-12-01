@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:57:16Z",
+  "generatedAt": "2026-12-01T23:01:20Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -23,21 +23,48 @@
   ],
   "papers": [
     {
+      "title": "Dual-Anchoring Solvation Programming in Polymer Electrolytes for Stable Lithium–Metal Batteries",
+      "authors": "Sisi Jiang, Yimou Wang, Yong Zhao, Qing Lv, Yanming Cui, Han Hu, Zhongtao Li",
+      "authorsCitation": "S. Jiang, Y. Wang, Y. Zhao, Q. Lv, Y. Cui, H. Hu, Z. Li",
+      "journal": "Journal of the American Chemical Society",
+      "publicationDate": "2026-12-01",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1021/jacs.6c19766",
+      "link": "https://doi.org/10.1021/jacs.6c19766",
+      "abstract": "",
+      "matchedTopics": [
+        "Ion-conducting polymers and single-ion conductors",
+        "Lithium-metal and anode-free batteries",
+        "Fast charging and interfacial ion transport"
+      ],
+      "summaryZh": "新在哪里：把聚偏二氟乙烯（poly(vinylidene fluoride), PVDF）电解质中的阴离子迁移与残余溶剂反应性分开调节：共价有机框架（covalent organic framework, COF）约束阴离子，离子液体（ionic liquid）限制N,N-二甲基甲酰胺（N,N-dimethylformamide, DMF）的运动，而非简单追求完全除去助溶剂。\n性能：摘要报告室温离子电导率（ionic conductivity）为2.2 mS cm⁻¹，锂离子迁移数（Li-ion transference number）为0.79；锂/磷酸铁锂（Li/LiFePO₄）电池在1 C循环400圈后容量保持92.6%。锂对称电池超过6800 h的结果不等于全电池寿命；摘要未给出其电流密度和面容量。\n怎么解释：作者将改善归于COF促进盐解离并限制阴离子迁移，以及离子液体通过离子–偶极相互作用（ion–dipole interaction）约束DMF，保留溶剂化作用而降低其界面反应性。当前依据为出版社提交的摘要，尚未独立检查两类组分各自贡献的完整对照。\n为什么重要：研究将残余溶剂的存在与运动自由度区分开来，为聚合物电解质的传导—界面权衡提供可比较的设计变量。作者明确将体系称为准固态电解质（quasi-solid-state electrolyte），不能据此宣称已实现无液体参与的全固态传导。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-01T23:02:21Z",
+      "summaryPromptVersion": 2
+    },
+    {
       "title": "Molecular‐Scale Visualization of Configuration‐Engineered Interfacial Chemistry for Practical Zinc–Iodine Batteries",
       "authors": "Chenglong Xu, Hongying Li, Lantao Wen, Ziying Zhang, Longjun He, Zhenguo He, Jianyou Huang, Kefeng Ouyang, Dan Lei, Dingtao Ma, Jinlai Zhao",
       "authorsCitation": "C. Xu, H. Li, L. Wen, Z. Zhang, L. He, Z. He, J. Huang, K. Ouyang, D. Lei, D. Ma, J. Zhao",
       "journal": "Angewandte Chemie International Edition",
       "publicationDate": "2026-11-30",
-      "publicationDateSource": "crossref-published-online",
+      "publicationDateSource": "publisher-online",
       "volume": "",
       "issue": "",
       "page": "e9484987",
       "doi": "10.1002/anie.9484987",
       "link": "https://doi.org/10.1002/anie.9484987",
-      "abstract": "ABSTRACT Interface chemical engineering based on electrolyte additives is considered an effective strategy for high‐performance aqueous zinc–iodine batteries (AZIBs), achieving molecular‐scale visualization of additive‐mediated interfacial processes to deeply understnd the modification mechansim remains a significant challenge. Here, by using 3‐(1‐pyridinio)‐1‐propanesulfonate (PPS) as an electrolyte additive, we empoly a multimodal in situ atomic force microscopy (AFM) integrating four complementary modes, to directly visualize a molecular‐scale configuration‐engineered interfacial chemistry for enabling durable AZIBs. At an optimal concentration, PPS adopts a horizontal adsorption configuration on Zn, forming a compact inner Helmholtz plane that expels water, homogenizes the interfacial electric field, and promotes uniform deposition. Meanwhile, its cationic moieties electrostatically capture I 3 − , suppressing the shuttle effect. Systematic researches of theory and experiment reveal the origin of the significantly enhanced cycling stability in both Zn||Zn symmetric and Zn||I 2 full cells. Specifically, the PPS‐modified full cell maintains a high average areal capacity of 5.24 mAh cm −2 over 3700 cycles at 1 A g −1 with an ultralow decay of 0.0027% per cycle. This work establishes a paradigm for deciphering molecular‐scale interfacial processes through multimodal in situ AFM, underscoring the powerful role of visualizing and deciphering interface chemistry processes in developing high‐performance aqueous zinc‐based batteries.",
+      "abstract": "",
       "matchedTopics": [
         "Fast charging and interfacial ion transport"
-      ]
+      ],
+      "summaryZh": "新在哪里：不只比较添加剂有无，而是用多模态原位原子力显微镜（multimodal in situ atomic force microscopy, AFM）追踪添加剂浓度、吸附构型与锌沉积之间的联系，尝试把界面调控从循环结果推进到分子尺度观察。\n性能：出版社提交的摘要报告，改性锌–碘全电池（zinc–iodine full cell）在1 A g⁻¹下循环3700圈期间的平均面容量为5.24 mAh cm⁻²，平均单圈容量衰减为0.0027%。这是衰减率，不是库仑效率（Coulombic efficiency）；摘要未提供完整锌用量和电解液条件，不能直接据此判断实用能量密度。\n怎么解释：作者认为，3-(1-吡啶鎓基)-1-丙磺酸盐（3-(1-pyridinio)-1-propanesulfonate, PPS）在合适浓度下平躺吸附，形成较致密的内亥姆霍兹层（inner Helmholtz plane），减少界面水并调节电场；阳离子位点另可捕获三碘阴离子（triiodide, I₃⁻）。摘要报告原位观察与理论支持，但尚未据正文独立核查各作用的因果贡献。\n为什么重要：研究把吸附构型列为可检验的界面设计变量，同时考察锌沉积与可溶性碘物种迁移；多模态观察的价值在于约束机制解释，而不只展示更长的循环寿命。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-01T23:01:29Z",
+      "summaryPromptVersion": 2
     },
     {
       "title": "Molecular Solvation Programming Enables Adaptive Interphases for Scalable Cellulose‐Paper Solid‐State Lithium Batteries",
@@ -1675,88 +1702,6 @@
       ],
       "correspondingAuthorSource": "publisher",
       "correspondingAuthorVerifiedAt": "2026-11-12"
-    },
-    {
-      "title": "Stable anode-free sodium batteries enabled by controlled oligomerization",
-      "authors": "Shuicen Ding, Xijie Chen, Zhen Yao, Mengdi Hao, Chuanjin Tian, Xuefeng Wang, Nian Zhang, Hui Zhang, Xue Han, Ru Li, Longji Xu, Zhao Chen, Jin Wang, Yong-Sheng Hu, Weijiang Xue",
-      "authorsCitation": "S. Ding, X. Chen, Z. Yao, M. Hao, C. Tian, X. Wang, N. Zhang, H. Zhang, X. Han, R. Li, L. Xu, Z. Chen, J. Wang, Y.-S. Hu, W. Xue",
-      "journal": "Nature Energy",
-      "publicationDate": "2026-11-02",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
-      "doi": "10.1038/s41560-026-02154-y",
-      "link": "https://doi.org/10.1038/s41560-026-02154-y",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：以1,3-二氧六环（1,3-dioxane，DOX）同时调节钠离子配位与溶剂低聚化，处理无负极钠电池中的持续钠损失，而不只是要求溶剂不分解。\n性能：约300 mAh软包、正极载量约20 mg cm⁻²，在1C循环1400次后保留约80%容量；不能将摘要中的不同工况指标合并为同一条件下同时实现的性能。\n怎么解释：弱配位有利于去溶剂化；受控低聚化形成固体电解质界面膜（solid–electrolyte interphase，SEI），减少后续分解。界面及低聚产物分析支持这一路径，但循环改善不能单独分离传输与钠消耗降低的贡献。\n为什么重要：把分解产物及持续反应程度转为可调分子变量，为低钠库存的界面设计提供思路；不能直接视为已在锂金属中验证。",
-      "summarySource": "publisher-abstract",
-      "summaryGeneratedAt": "2026-11-02T23:09:09Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Yong-Sheng Hu",
-        "Weijiang Xue"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-03"
-    },
-    {
-      "title": "Interfacial Anion Activation for Durable Aqueous Zn-Ion Batteries",
-      "authors": "Xiaosheng Zhang, Eungyeong Lee, Xin Chen, Yuhui Wang, Chong Li, Fang Dong, Qingwei Zhang, Yuanzheng Chen, Zhongqiu Fu, Xin Ma, Daero Won, Kisuk Kang, Qiao Ni",
-      "authorsCitation": "X. Zhang, E. Lee, X. Chen, Y. Wang, C. Li, F. Dong, Q. Zhang, Y. Chen, Z. Fu, X. Ma, D. Won, K. Kang, Q. Ni",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-11-02",
-      "publicationDateSource": "publisher-online",
-      "volume": "148",
-      "issue": "45",
-      "page": "49640",
-      "doi": "10.1021/jacs.6c17339",
-      "link": "https://doi.org/10.1021/jacs.6c17339",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：用烯丙基脲（allylurea）在锌表面组织富阴离子、贫水的局部环境，研究重点是界面反应物如何被激活，而不只是改变体相接触离子对。\n性能：锌对称电池在5 mA cm⁻²下运行超过2500 h，全电池在5 A g⁻¹下循环超过10000次。摘要未提供对应沉积面容量和全部容量保持条件，不能仅按时长或圈数比较实用性。\n怎么解释：原位光谱与计算支持烯丙基阳离子（allyl cation）中间体参与硫酸根向ZnS的逐步转化，形成有机—无机杂化固体电解质界面膜（hybrid solid electrolyte interphase，h-SEI）。这支持界面化学调节，但不能把全部寿命提升归于单一中间体。\n为什么重要：提供了通过添加剂组织局部反应环境、促进原有阴离子成膜的思路；需要区分反应介导、排水和力学粘附各自的贡献。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-03T23:10:14Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Kisuk Kang",
-        "Qiao Ni"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-12"
-    },
-    {
-      "title": "Carbonyl‐Rich Polyimide Covalent Organic Frameworks as Anode Coating for Uniform Sodium Deposition",
-      "authors": "Zhaohui Zhang, Xupeng Zhang, Weiran Li, Ran Huo, Tan Su, Heng‐Guo Wang, Long Chen, Zhongmin Su",
-      "authorsCitation": "Z. Zhang, X. Zhang, W. Li, R. Huo, T. Su, H. Wang, L. Chen, Z. Su",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-02",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e3787629",
-      "doi": "10.1002/anie.3787629",
-      "link": "https://doi.org/10.1002/anie.3787629",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：比较富羰基聚酰亚胺共价有机框架（polyimide covalent organic framework，COF）作为钠负极涂层，把离子结合位点与有序骨架结合，用于改善钠沉积均匀性。\n性能：TATT-NTCDA-COF涂层的对称电池在0.1 mA cm⁻²下稳定超过1200 h；全电池摘要报告5C下1390圈和10C下750圈后容量保持超过90%。登记摘要的1C保持率数值存在疑点，此处不采用，也不擅自修正。\n怎么解释：作者将改善归因于离子结合位点、有序通道及涂层稳定性；现有摘要不足以分别量化羰基配位、孔结构与接触改善的贡献，不能据此认定新的钠离子传输机制。\n为什么重要：为COF人工界面的位点和骨架协同设计提供比较对象；低电流对称循环与高倍率全电池结果应分开评价。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-03T23:10:14Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Tan Su",
-        "Heng-Guo Wang",
-        "Long Chen"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-09"
     }
   ],
   "source": "Crossref",

@@ -2468,5 +2468,66 @@
     "metadataSource": "https://api.crossref.org/works/10.1021/jacs.6c16621",
     "publisherAccessStatus": "Formal ACS page inaccessible. Complete publisher-deposited abstract and exact Crossref published-online date of 2026-11-30 are available; formal subtype and publisher-verified first-online date not asserted.",
     "reason": "Cyanobacterial living photoanodes use an osmium redox polymer to mediate interfacial electron exchange on porous ITO. The measured function is photocurrent/electronic wiring, not polymer ion conductivity, single-ion conduction or any configured battery topic. A conducting/redox polymer and a photoanode are not sufficient for ionic-polymer or battery-interface inclusion; exclusion is scientific scope, not date/type/access."
+  },
+  "10.1002/anie.9484987": {
+    "decision": "include",
+    "articleType": "research",
+    "publisherOnlineDate": "2026-11-30",
+    "publisherSource": "https://onlinelibrary.wiley.com/toc/15213773/0/0",
+    "verifiedAt": "2026-12-02",
+    "matchedTopics": [
+      "Fast charging and interfacial ion transport"
+    ],
+    "evidenceSource": "publisher-early-view-and-publisher-deposited-crossref-abstract",
+    "metadataSource": "https://api.crossref.org/works/10.1002/anie.9484987",
+    "publisherAccessStatus": "Official Early View supplies the eleven-author list, Research Article classification, Version of Record date and synopsis. Formal article and corresponding-author labels inaccessible; none inferred.",
+    "reason": "Multimodal in situ AFM examines PPS concentration, adsorption configuration, interfacial water/electric fields, zinc deposition and triiodide capture, within the existing interface topic. Average areal capacity is not initial capacity; per-cycle capacity decay is not Coulombic efficiency. Detailed causal controls and practical electrolyte/zinc inventories not independently verified from the abstract."
+  },
+  "10.1021/jacs.6c19766": {
+    "decision": "include",
+    "articleType": "unknown",
+    "publisherOnlineDate": null,
+    "publisherSource": "https://pubs.acs.org/doi/10.1021/jacs.6c19766",
+    "verifiedAt": "2026-12-02",
+    "matchedTopics": [
+      "Ion-conducting polymers and single-ion conductors",
+      "Lithium-metal and anode-free batteries",
+      "Fast charging and interfacial ion transport"
+    ],
+    "evidenceSource": "publisher-deposited-crossref-abstract",
+    "metadataSource": "https://api.crossref.org/works/10.1021/jacs.6c19766",
+    "publisherAccessStatus": "Complete publisher-deposited abstract and seven-author metadata readable through Crossref, with exact published-online date 2026-12-01. Formal ACS page returns 403; subtype, publisher-verified first-online date and corresponding authors not inferred.",
+    "reason": "HM-COF anion confinement and ionic-liquid regulation of residual DMF address polymer conduction and lithium-metal interfaces. Abstract explicitly calls the formulation quasi-solid-state; do not label it liquid-free all-solid-state or infer that 6800 h symmetric-cell operation is full-cell cycle life. Retain under polymer, lithium-metal and interface topics without an unqualified solid-state-battery assignment."
+  },
+  "10.1002/anie.1509324": {
+    "decision": "exclude",
+    "articleType": "research",
+    "publisherOnlineDate": "2026-11-30",
+    "publisherSource": "https://onlinelibrary.wiley.com/toc/15213773/0/0",
+    "verifiedAt": "2026-12-02",
+    "evidenceSource": "publisher-early-view-and-publisher-deposited-crossref-abstract",
+    "metadataSource": "https://api.crossref.org/works/10.1002/anie.1509324",
+    "reason": "Alkali-promoted ionic-liquid electrolytes control aluminium deposition/decoordination in Al-H2 batteries. This aluminium-metal system is not a configured lithium-metal, solid-state or ion-conducting-polymer study; consistent with explicit aluminium-metal exclusion 10.1002/anie.1544949. Alkali-ion promoters do not make it a lithium-metal battery. Excluded for scope, not date/type/access."
+  },
+  "10.1002/anie.8485097": {
+    "decision": "exclude",
+    "articleType": "research",
+    "publisherOnlineDate": "2026-11-30",
+    "publisherSource": "https://onlinelibrary.wiley.com/toc/15213773/0/0",
+    "verifiedAt": "2026-12-02",
+    "evidenceSource": "publisher-early-view-and-publisher-deposited-crossref-abstract",
+    "metadataSource": "https://api.crossref.org/works/10.1002/anie.8485097",
+    "reason": "Ru-WO2@C uses reversible lattice-hydrogen insertion to switch electronic conduction and HOR/ORR selectivity during fuel-cell startup/shutdown. This is fuel-cell catalyst durability, not an ionic polymer or configured battery topic. Anode/interface wording and hydrogen-bond rearrangement alone do not establish relevance."
+  },
+  "10.1002/anie.4112374": {
+    "decision": "exclude",
+    "articleType": "unknown",
+    "publisherOnlineDate": null,
+    "publisherSource": "https://onlinelibrary.wiley.com/doi/10.1002/anie.4112374",
+    "verifiedAt": "2026-12-02",
+    "evidenceSource": "publisher-deposited-crossref-abstract",
+    "metadataSource": "https://api.crossref.org/works/10.1002/anie.4112374",
+    "publisherAccessStatus": "Complete publisher-deposited abstract and Crossref published-online date 2026-11-30 readable. Formal Wiley article unavailable; subtype and publisher-verified first-online date not asserted.",
+    "reason": "Online mass spectrometry and thermochemical-kinetic modelling examine thermal decomposition, gas evolution and pressure hazards in liquid LiPF6/carbonate electrolytes. This is bulk thermal safety/reaction-network kinetics, not an ion-conducting polymer, solid-state battery, lithium-metal interface or battery fast-charge/interfacial-ion-transfer study. Salt dissociation and electrolyte keywords alone do not satisfy the four topics."
   }
 }
