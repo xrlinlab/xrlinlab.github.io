@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:01:20Z",
+  "generatedAt": "2026-12-02T17:28:06Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -22,6 +22,23 @@
     "Nature Sustainability"
   ],
   "papers": [
+    {
+      "title": "Spatial Asymmetry and Spin‐Polarization Engineering in Triatomic Sites for Cryogenic Quasi‐Solid‐State Zinc–Air Batteries",
+      "authors": "Zhanhao Liang, Wencai Liu, Bin Liao, Wenbo Deng, Haiyang Xie, Shufen Chen, Xuchun Gui, Dingshan Yu, Zhiping Zeng, Guowei Yang",
+      "authorsCitation": "Z. Liang, W. Liu, B. Liao, W. Deng, H. Xie, S. Chen, X. Gui, D. Yu, Z. Zeng, G. Yang",
+      "journal": "Angewandte Chemie International Edition",
+      "publicationDate": "2026-12-02",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "e3424879",
+      "doi": "10.1002/anie.3424879",
+      "link": "https://doi.org/10.1002/anie.3424879",
+      "abstract": "ABSTRACT Asymmetric coordination and axial doping hold considerable potential in modulating the catalytic activity of single‐atom catalysts (SACs). However, the intrinsic limitations of planar geometries, combined with the structural vulnerability of single‐ended axial configurations, compromise both the stability and reversibility of the catalysts. Herein, we conceptualize a spatially asymmetric strategy to construct a trimetallic atom anchored in bromine and nitrogen‐doped carbon (HfFeCo‐BrNC). The HfFeCo‐BrNC delivers extraordinary bifunctional catalytic activity, achieving a half‐wave potential ( E 1/2 ) of 0.94 V and an OER overpotential of 230 mV. In cryogenic quasi‐solid‐state zinc‐air batteries, it exhibits exceptional durability and stability, sustaining 2000 h at −80°C and 6000 h at −60°C. The in‐depth experimental and density functional theory analyses elucidate that the spatial asymmetry and spin polarization engineering induce symmetry‐breaking, spin‐state optimization, orbital energy alteration, and weakened intermediate binding at active centers, thus boosting oxygen electrocatalysis. The structural and mechanistic insights establish spatial asymmetry engineering, unlocking a new paradigm for advanced SACs toward sustainable energy conversion.",
+      "matchedTopics": [
+        "Solid-state batteries"
+      ]
+    },
     {
       "title": "Dual-Anchoring Solvation Programming in Polymer Electrolytes for Stable Lithium–Metal Batteries",
       "authors": "Sisi Jiang, Yimou Wang, Yong Zhao, Qing Lv, Yanming Cui, Han Hu, Zhongtao Li",
@@ -665,36 +682,15 @@
       "summaryPromptVersion": 2
     },
     {
-      "title": "Molecular Origins of Lithium-Ion Transport in the Anionic Metal–Organic Framework SU-102",
-      "authors": "Suman Saha, Youhan Lu, Zhentao Yang, Julius J. Oppenheim, Vibhu Vardhan Singh, Mircea Dincă, Francesco Paesani",
-      "authorsCitation": "S. Saha, Y. Lu, Z. Yang, J. J. Oppenheim, V. Vardhan Singh, M. Dincă, F. Paesani",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-11-19",
-      "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
-      "doi": "10.1021/jacs.6c17976",
-      "link": "https://doi.org/10.1021/jacs.6c17976",
-      "abstract": "",
-      "matchedTopics": [
-        "Ion-conducting polymers and single-ion conductors"
-      ],
-      "summaryZh": "新在哪里：将阴离子金属–有机框架（anionic metal–organic framework, MOF）准固态电解质（quasi-solid electrolyte）中最稳定的锂离子结合位点与实际承担输运的位点区分开来。SU-102 中较强的锆相关位点不构成连续通路，较弱的配体相关位点反而形成连续迁移网络。\n性能：非平衡分子动力学（nonequilibrium molecular dynamics, NEMD）给出沿孔道电导率 1.34 ± 0.48 mS cm⁻¹，取向平均值为 0.45 ± 0.16 mS cm⁻¹，与实验值 0.52 mS cm⁻¹接近。这是输运模拟与电导率的比较，不是完整电池性能验证。\n怎么解释：变温固态核磁共振（variable-temperature solid-state nuclear magnetic resonance, ssNMR）分辨出局域动力学不同的锂离子群体；模拟进一步指出，碳酸丙烯酯（propylene carbonate, PC）保留在配位壳层（coordination shell）中并辅助配体位点间跳迁（site-to-site hopping），其贡献高于完全溶剂化离子的载体扩散（vehicular diffusion）。位点网络及路径贡献主要来自模拟，不能全部视为核磁直接观测。\n为什么重要：优化固定电荷框架时，仅提高离子吸附强度并不够；还需考虑可交换位点是否连通，以及受限溶剂能否帮助位点间转移。该体系为准固态电解质，不能据此宣称无溶剂固态传导。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-19T23:06:50Z",
-      "summaryPromptVersion": 2
-    },
-    {
       "title": "In Situ Polymerized Main/Side-Chain Bifluorinated Cross-Linked Polyether Electrolytes for High-Voltage Lithium Metal Batteries",
       "authors": "Shimei Li, Yu Tat Tse, Hu Hong, Yin Cui, Dedi Li, Shuo Feng, Yue Hou, Xun Guo, Qi Xiong, Dechao Zhang, Ao Chen, Shixun Wang, Chunyi Zhi",
       "authorsCitation": "S. Li, Y. T. Tse, H. Hong, Y. Cui, D. Li, S. Feng, Y. Hou, X. Guo, Q. Xiong, D. Zhang, A. Chen, S. Wang, C. Zhi",
       "journal": "Journal of the American Chemical Society",
       "publicationDate": "2026-11-19",
       "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
+      "volume": "148",
+      "issue": "47",
+      "page": "51255",
       "doi": "10.1021/jacs.6c08830",
       "link": "https://doi.org/10.1021/jacs.6c08830",
       "abstract": "",
@@ -702,6 +698,27 @@
         "Lithium-metal and anode-free batteries"
       ],
       "summaryZh": "新在哪里：在原位聚合（in situ polymerization）的交联聚醚电解质（cross-linked polyether electrolyte）中，同时引入主链二氟亚甲基（difluoromethylene, −CF₂−）与侧链三氟甲基（trifluoromethyl, −CF₃），尝试兼顾高压稳定性和锂负极界面反应。\n性能：作者报告在 4.7 V 截止电压、20 μm 锂负极条件下循环 100 次后保持 88.7% 容量；另有安时级软包电池达到 510.1 Wh kg⁻¹。两项数据属于不同电池配置，不能合并为同一软包的长循环结果。\n怎么解释：作者将改善归因于含氟结构减弱锂离子–聚合物配位、促进阴离子衍生成膜，形成较均匀、富无机组分的固体电解质界面层（solid electrolyte interphase, SEI）。摘要支持这一解释，但不足以单独量化主链氟化、侧链氟化和交联各自的贡献。\n为什么重要：聚醚的氧化稳定性和负极成膜不必仅依赖外加组分，也可作为分子结构设计的共同目标；仍需在一致的载量、电解液用量和锂库存下判断其实际收益。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-11-19T23:06:50Z",
+      "summaryPromptVersion": 2
+    },
+    {
+      "title": "Molecular Origins of Lithium-Ion Transport in the Anionic Metal–Organic Framework SU-102",
+      "authors": "Suman Saha, Youhan Lu, Zhentao Yang, Julius J. Oppenheim, Vibhu Vardhan Singh, Mircea Dincă, Francesco Paesani",
+      "authorsCitation": "S. Saha, Y. Lu, Z. Yang, J. J. Oppenheim, V. Vardhan Singh, M. Dincă, F. Paesani",
+      "journal": "Journal of the American Chemical Society",
+      "publicationDate": "2026-11-18",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "148",
+      "issue": "47",
+      "page": "51644",
+      "doi": "10.1021/jacs.6c17976",
+      "link": "https://doi.org/10.1021/jacs.6c17976",
+      "abstract": "",
+      "matchedTopics": [
+        "Ion-conducting polymers and single-ion conductors"
+      ],
+      "summaryZh": "新在哪里：将阴离子金属–有机框架（anionic metal–organic framework, MOF）准固态电解质（quasi-solid electrolyte）中最稳定的锂离子结合位点与实际承担输运的位点区分开来。SU-102 中较强的锆相关位点不构成连续通路，较弱的配体相关位点反而形成连续迁移网络。\n性能：非平衡分子动力学（nonequilibrium molecular dynamics, NEMD）给出沿孔道电导率 1.34 ± 0.48 mS cm⁻¹，取向平均值为 0.45 ± 0.16 mS cm⁻¹，与实验值 0.52 mS cm⁻¹接近。这是输运模拟与电导率的比较，不是完整电池性能验证。\n怎么解释：变温固态核磁共振（variable-temperature solid-state nuclear magnetic resonance, ssNMR）分辨出局域动力学不同的锂离子群体；模拟进一步指出，碳酸丙烯酯（propylene carbonate, PC）保留在配位壳层（coordination shell）中并辅助配体位点间跳迁（site-to-site hopping），其贡献高于完全溶剂化离子的载体扩散（vehicular diffusion）。位点网络及路径贡献主要来自模拟，不能全部视为核磁直接观测。\n为什么重要：优化固定电荷框架时，仅提高离子吸附强度并不够；还需考虑可交换位点是否连通，以及受限溶剂能否帮助位点间转移。该体系为准固态电解质，不能据此宣称无溶剂固态传导。",
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-19T23:06:50Z",
       "summaryPromptVersion": 2
@@ -1647,63 +1664,11 @@
       ],
       "correspondingAuthorSource": "publisher",
       "correspondingAuthorVerifiedAt": "2026-11-05"
-    },
-    {
-      "title": "An Ether‐Chain‐Functionalized Zwitterion Enables Mild Zinc‐Ion Coordination and Dual‐Site Polyiodide Capture in Aqueous Zinc–Iodine Batteries",
-      "authors": "Shengchao Chai, Yuxin Zhu, Wenxin Xie, Siqi He, Yifan Wang, Yizhan Wang, Haolong Li",
-      "authorsCitation": "S. Chai, Y. Zhu, W. Xie, S. He, Y. Wang, Y. Wang, H. Li",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-03",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e1404617",
-      "doi": "10.1002/anie.1404617",
-      "link": "https://doi.org/10.1002/anie.1404617",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：醚链功能化两性离子（ether-chain-functionalized zwitterion，ZEG）把温和锌离子配位与多碘离子捕获结合，针对强配位调控溶剂化却拖慢界面反应的矛盾。\n性能：摘要报告锌碘全电池在10 A g⁻¹下循环超过35000次；300 mAh软包在碘载量30 mg cm⁻²时运行超过1200圈。不能把两组测试视为同一电流和载量条件。\n怎么解释：咪唑鎓基团降低醚氧给电子能力并排斥Zn²⁺，作者据此解释配体解离阻力降低；咪唑鎓和醚链又通过静电及离子—偶极相互作用捕获多碘物种。摘要未完整拆分溶剂化、界面动力学和穿梭抑制的贡献。\n为什么重要：提示多功能添加剂的关键不是配位越强越好，而是协调配体交换与正极物种约束；具体适用边界仍依赖分子对照和器件条件。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-03T23:10:14Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Haolong Li"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-09"
-    },
-    {
-      "title": "An Aqueous Phase Transition Electrolyte Retaining High Ionic Conductivity after Solidification for Low-Temperature Zinc–Iodine Batteries",
-      "authors": "Xixian Li, Qi Yang, Hongwei Wang, Wenyu Xu, Jianze Feng, Ziqiang Liu, Binfen Wang, Na Jiang, Yanting Duan, Zui Tao, Jiankun Wang, Mingyu Li, Xinliang Li, Shimou Chen, Chunyi Zhi, Jieshan Qiu",
-      "authorsCitation": "X. Li, Q. Yang, H. Wang, W. Xu, J. Feng, Z. Liu, B. Wang, N. Jiang, Y. Duan, Z. Tao, J. Wang, M. Li, X. Li, S. Chen, C. Zhi, J. Qiu",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-11-03",
-      "publicationDateSource": "publisher-online",
-      "volume": "148",
-      "issue": "45",
-      "page": "49299",
-      "doi": "10.1021/jacs.6c15158",
-      "link": "https://doi.org/10.1021/jacs.6c15158",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：相变电解液（phase-transition electrolyte，PTE）不以完全避免结冰为目标，而是在冰框架中维持连续液相电解液与电极接触，使固化后仍可传输离子。\n性能：−60 °C电导率为1.870 mS cm⁻¹，对照为0.065 mS cm⁻¹；锌碘电池在−40 °C、40 A g⁻¹下循环430000次。极高电流下的圈数不能直接等同于实用载量下的寿命。\n怎么解释：表征显示PTE形成贯通液相通道，而常规电解液形成较孤立的盐域。这里是固化体系中的残余液相传输，并非证明纯冰或全固态电解质具有同等电导；液氮点灯也不是持续电池循环的证据。\n为什么重要：将低温设计变量从凝固点转向冻结后的相连通性和接触保持，为相变后的输运提供更明确的结构问题。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-03T23:10:14Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Qi Yang",
-        "Xinliang Li",
-        "Chunyi Zhi",
-        "Jieshan Qiu"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-12"
     }
   ],
   "source": "Crossref",
-  "errors": []
+  "errors": [
+    "Joule (2542-4351): HTTP Error 429: Too Many Requests",
+    "Journal of the American Chemical Society (0002-7863): HTTP Error 429: Too Many Requests"
+  ]
 }
