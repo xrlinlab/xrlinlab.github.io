@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:28:06Z",
+  "generatedAt": "2026-12-03T21:34:27Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -22,6 +22,40 @@
     "Nature Sustainability"
   ],
   "papers": [
+    {
+      "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
+      "authors": "Seung Woo Nam, Yejin Shim, Dongkyu Lee, Geung-Jong Lee, Jeyun Yeom, Eunhyuk Choi, Jeong A. Gu, KyungSu Kim, Junho Song, Seung Ho Choi, Woosuk Cho, Dong-Joo Yoo",
+      "authorsCitation": "S. W. Nam, Y. Shim, D. Lee, G.-J. Lee, J. Yeom, E. Choi, J. A. Gu, K. Kim, J. Song, S. H. Choi, W. Cho, D.-J. Yoo",
+      "journal": "Nature Energy",
+      "publicationDate": "2026-12-03",
+      "publicationDateSource": "publisher-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1038/s41560-026-02168-6",
+      "link": "https://doi.org/10.1038/s41560-026-02168-6",
+      "abstract": "All-solid-state batteries promise improved safety and energy density, yet combining high active-material fractions, high electrode loadings and efficient ion transport remains a long-standing challenge. Here we present a particle-packing-theory-guided framework that diagnoses and overcomes this limitation. By integrating digital-twin analysis, electrochemical modelling and reverse design informed by discrete element simulations, we identify intrinsic performance limits arising from packing frustration and ionic percolation loss at active-material fractions above 90 wt%. Guided by these insights, we develop a trimodal packing architecture that maximizes packing density while preserving ion-transport pathways at 92 wt% active material. The resulting composite cathode delivers a high areal capacity of 10.3 mAh cm−2 with reduced polarization. The electrode demonstrates excellent cycling stability, retaining 80.5% of its capacity after 2,000 cycles with an areal capacity of 2.9 mAh cm−2 at a current density of 8.7 mA cm−2. This diagnostics-to-design strategy provides a scalable route towards high-energy-density all-solid-state batteries. Achieving both high energy density and efficient ion transport is a key obstacle for all-solid-state batteries. Here the authors use particle-packing theory to identify microstructural constraints and design composite electrodes with active-material fractions exceeding 90 wt%.",
+      "matchedTopics": [
+        "Solid-state batteries"
+      ]
+    },
+    {
+      "title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries",
+      "authors": "Xudong Wang, Byungwook Kang, Chanwoong Park, Diancheng Chen, Zhiwei Fang, Zhe Huang, Shiqi Liu, Sheng Xu, Hanjun Wang, Xu Chen, Mingdeng Wei, Yuxin Tang, Haijun Yu, Yang Sun, Haoshen Zhou, Kisuk Kang, Songyan Bai",
+      "authorsCitation": "X. Wang, B. Kang, C. Park, D. Chen, Z. Fang, Z. Huang, S. Liu, S. Xu, H. Wang, X. Chen, M. Wei, Y. Tang, H. Yu, Y. Sun, H. Zhou, K. Kang, S. Bai",
+      "journal": "Science",
+      "publicationDate": "2026-12-03",
+      "publicationDateSource": "crossref-published-print",
+      "volume": "394",
+      "issue": "6828",
+      "page": "1146",
+      "doi": "10.1126/science.aei8355",
+      "link": "https://doi.org/10.1126/science.aei8355",
+      "abstract": "The realization of solid-state batteries has been impeded by the lack of solid electrolytes with high ionic conductivity, electrochemical stability, mechanical malleability, and cost-effectiveness. In this study, we report a crystalline lithium bond–mediated metal–organic framework electrolyte that meets these requirements, achieved through the exploration beyond the conventional superconcentrated regime. Although the layered-type pristine crystal shows limited ion transport, we unlocked fast conduction by means of engineering local disorder, guided by ab initio calculations. The resulting disordered electrolyte exhibits a wide electrochemical window of 0 to 5.1 volts, supports stable lithium plating and stripping for more than 3000 hours, and inherits melt-infiltration capability, allowing intimate contact with electrodes. Li||LiCoO 2 solid-state cells made with this electrolyte retain ~80% capacity after 5900 cycles at a cutoff voltage of 4.6 volts under 0.8 megapascal.",
+      "matchedTopics": [
+        "Solid-state batteries"
+      ]
+    },
     {
       "title": "Spatial Asymmetry and Spin‐Polarization Engineering in Triatomic Sites for Cryogenic Quasi‐Solid‐State Zinc–Air Batteries",
       "authors": "Zhanhao Liang, Wencai Liu, Bin Liao, Wenbo Deng, Haiyang Xie, Shufen Chen, Xuchun Gui, Dingshan Yu, Zhiping Zeng, Guowei Yang",
@@ -1562,113 +1596,12 @@
       ],
       "correspondingAuthorSource": "publisher",
       "correspondingAuthorVerifiedAt": "2026-11-11"
-    },
-    {
-      "title": "Predicting battery stability from electron-ion transport mismatch",
-      "authors": "Jinghao Li, Yuhang Dai, Yuzhe Zhang, Zhuo Chen, Wenwei Zhang, Lin Wang, Chenxu Dong, Lianmeng Cui, Jie Huang, Youwei Jiang, Yuyang Cai, Yaoguang Rong, Qinyou An, Liqiang Mai",
-      "authorsCitation": "J. Li, Y. Dai, Y. Zhang, Z. Chen, W. Zhang, L. Wang, C. Dong, L. Cui, J. Huang, Y. Jiang, Y. Cai, Y. Rong, Q. An, L. Mai",
-      "journal": "Chem",
-      "publicationDate": "2026-11-04",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "103329",
-      "doi": "10.1016/j.chempr.2026.103329",
-      "link": "https://doi.org/10.1016/j.chempr.2026.103329",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：题目将电子—离子输运失配（electron–ion transport mismatch）与电池稳定性预测联系起来。\n性能：title-only；尚无可靠摘要或正文，不能报告准确率或循环指标。\n怎么解释：目前不能确认失配的定义、模型和验证证据，也不能判定因果机制。\n为什么重要：值得关注输运匹配能否成为稳定性判据；结论仍待原文核实。",
-      "summarySource": "title-only",
-      "summaryGeneratedAt": "2026-11-04T23:12:00Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Porphyrin Integration Enhances Bipolar Redox Accessibility for High‐Rate Sodium‐Based Dual‐Ion Storage",
-      "authors": "Xi Peng, Caihong Sun, Yiqun Huang, Tao Li, Yanyi Liu, Xiukang Yang, Feng Su, Zhi Chen, Aobing Du, Ping Gao",
-      "authorsCitation": "X. Peng, C. Sun, Y. Huang, T. Li, Y. Liu, X. Yang, F. Su, Z. Chen, A. Du, P. Gao",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-04",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e5985645",
-      "doi": "10.1002/anie.5985645",
-      "link": "https://doi.org/10.1002/anie.5985645",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：在富硫共轭聚合物中引入卟啉（porphyrin），调节不同电位下的阴、阳离子相互作用，目标是提高已有氧化还原位点的利用率，而不是增加理论位点数量。\n性能：BTTP在0.5 A g⁻¹下为477 mAh g⁻¹、理论容量利用率94.2%，对照BTB为351 mAh g⁻¹和53.5%；摘要另报告20 A g⁻¹、25000圈条件下166 mAh g⁻¹，不能外推为高载量全电池快充寿命。\n怎么解释：恒电流间歇滴定（galvanostatic intermittent titration technique，GITT）及弛豫时间分布（distribution of relaxation times，DRT）支持更快表观扩散和更低极化；谱学与计算支持含氮位点、富硫骨架随电位改变离子配位。表观扩散并非对微观迁移过程的独立证明。\n为什么重要：将倍率与容量利用联系到电位依赖的离子相互作用；该材料是电极，不应误标为离子导电聚合物电解质。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-05T23:09:54Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Zhi Chen",
-        "Aobing Du",
-        "Ping Gao"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-08"
-    },
-    {
-      "title": "Operando Quantifying Li Plating Processes in Lithium‐Ion Pouch Cells",
-      "authors": "Wenxuan Hu, Jianrong Lin, Yingao Zhou, Hongxin Lin, Wenhao Wu, Ying Lin, Yonggang Hu, Yufan Peng, Xiaozhe Yu, Jinding Liang, Yimin Wei, Yanting Jin, Zhengliang Gong, Yong Yang",
-      "authorsCitation": "W. Hu, J. Lin, Y. Zhou, H. Lin, W. Wu, Y. Lin, Y. Hu, Y. Peng, X. Yu, J. Liang, Y. Wei, Y. Jin, Z. Gong, Y. Yang",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-04",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e1710608",
-      "doi": "10.1002/anie.1710608",
-      "link": "https://doi.org/10.1002/anie.1710608",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：从动态电化学阻抗谱（dynamic electrochemical impedance spectroscopy，DEIS）定义临界析锂面容量qLi，将析锂检测推进到充电过程中的定量测量。\n性能：摘要报告R²>0.97，验证范围为0–45 °C、4–110 mAh电池；R²不是“准确率97%”，也不能由此宣称已在Ah级软包完成同等验证。\n怎么解释：原位固态核磁共振（operando solid-state nuclear magnetic resonance，ssNMR）、增量容量与质谱滴定（mass spectrometry titration，MST）共同校验。传输线模型（transmission line model，TLM）将qLi关联到约10%的锂核覆盖和成核—生长转变；该覆盖率是模型结果，且qLi随温度变化，不是普适阈值。\n为什么重要：为析锂预警和自适应快充提供可量化读数，但检测能力不等于已经证明长期快充寿命改善。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-05T23:09:54Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Yong Yang"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-11"
-    },
-    {
-      "title": "Facet-dependent molecular adsorption modulates zinc anode work function for the favourable orientation of zinc electrocrystallization",
-      "authors": "Sijun Wang, Le Yu, Jing Huang, Ziyan Cai, Lu Chen, Ziyang Lu, Won-Yeong Kim, Yongming Sun, Sang-Young Lee, Chaoji Chen",
-      "authorsCitation": "S. Wang, L. Yu, J. Huang, Z. Cai, L. Chen, Z. Lu, W.-Y. Kim, Y. Sun, S.-Y. Lee, C. Chen",
-      "journal": "Nature Chemistry",
-      "publicationDate": "2026-11-04",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
-      "doi": "10.1038/s41557-026-02291-7",
-      "link": "https://doi.org/10.1038/s41557-026-02291-7",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：不再只以添加剂吸附强弱解释锌沉积取向，而检验晶面吸附引起的功函数（work function）变化能否成为预测判据。\n性能：29种添加剂的取向预测准确率为93.1%；(100)取向锌还接受最高20 mA cm⁻²电流及超过85%放电深度测试，不能据摘要认定各指标在同一工况同时实现。\n怎么解释：逐例实验与计算支持功函数变化影响沉积动力学；这一关联不等于完全排除其他界面因素。\n为什么重要：将添加剂筛选从经验吸附转向可检验的电子结构变量，并提示(002)并非所有工况下的最优取向。",
-      "summarySource": "publisher-abstract",
-      "summaryGeneratedAt": "2026-11-04T23:12:00Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Le Yu",
-        "Chaoji Chen"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-05"
     }
   ],
   "source": "Crossref",
   "errors": [
-    "Joule (2542-4351): HTTP Error 429: Too Many Requests",
-    "Journal of the American Chemical Society (0002-7863): HTTP Error 429: Too Many Requests"
+    "Nature Materials (1476-4660): HTTP Error 429: Too Many Requests",
+    "Nature Chemistry (1755-4349): HTTP Error 429: Too Many Requests",
+    "Macromolecules (1520-5835): HTTP Error 429: Too Many Requests"
   ]
 }
