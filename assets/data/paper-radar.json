@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:34:27Z",
+  "generatedAt": "2026-12-04T11:04:36Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -28,13 +28,13 @@
       "authorsCitation": "S. W. Nam, Y. Shim, D. Lee, G.-J. Lee, J. Yeom, E. Choi, J. A. Gu, K. Kim, J. Song, S. H. Choi, W. Cho, D.-J. Yoo",
       "journal": "Nature Energy",
       "publicationDate": "2026-12-03",
-      "publicationDateSource": "publisher-online",
+      "publicationDateSource": "crossref-published-online",
       "volume": "",
       "issue": "",
       "page": "",
       "doi": "10.1038/s41560-026-02168-6",
       "link": "https://doi.org/10.1038/s41560-026-02168-6",
-      "abstract": "All-solid-state batteries promise improved safety and energy density, yet combining high active-material fractions, high electrode loadings and efficient ion transport remains a long-standing challenge. Here we present a particle-packing-theory-guided framework that diagnoses and overcomes this limitation. By integrating digital-twin analysis, electrochemical modelling and reverse design informed by discrete element simulations, we identify intrinsic performance limits arising from packing frustration and ionic percolation loss at active-material fractions above 90 wt%. Guided by these insights, we develop a trimodal packing architecture that maximizes packing density while preserving ion-transport pathways at 92 wt% active material. The resulting composite cathode delivers a high areal capacity of 10.3 mAh cm−2 with reduced polarization. The electrode demonstrates excellent cycling stability, retaining 80.5% of its capacity after 2,000 cycles with an areal capacity of 2.9 mAh cm−2 at a current density of 8.7 mA cm−2. This diagnostics-to-design strategy provides a scalable route towards high-energy-density all-solid-state batteries. Achieving both high energy density and efficient ion transport is a key obstacle for all-solid-state batteries. Here the authors use particle-packing theory to identify microstructural constraints and design composite electrodes with active-material fractions exceeding 90 wt%.",
+      "abstract": "",
       "matchedTopics": [
         "Solid-state batteries"
       ]
@@ -1599,9 +1599,5 @@
     }
   ],
   "source": "Crossref",
-  "errors": [
-    "Nature Materials (1476-4660): HTTP Error 429: Too Many Requests",
-    "Nature Chemistry (1755-4349): HTTP Error 429: Too Many Requests",
-    "Macromolecules (1520-5835): HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
