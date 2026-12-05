@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:04:36Z",
+  "generatedAt": "2026-12-05T03:39:47Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -22,6 +22,23 @@
     "Nature Sustainability"
   ],
   "papers": [
+    {
+      "title": "Zwitterion Incorporation Mode Modulates Ion Coordination in Single-Ion Conducting Polyether Electrolytes",
+      "authors": "Jiyoung Lee, Siyeon Ahn, Gyeongjin Kwon, Zitan Huang, Ralph H. Colby, U Hyeok Choi, Byeong-Su Kim",
+      "authorsCitation": "J. Lee, S. Ahn, G. Kwon, Z. Huang, R. H. Colby, U. H. Choi, B.-S. Kim",
+      "journal": "Macromolecules",
+      "publicationDate": "2026-12-04",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1021/acs.macromol.6c02920",
+      "link": "https://doi.org/10.1021/acs.macromol.6c02920",
+      "abstract": "Abstract This work investigates how the mode of zwitterion incorporation affects ion transport in polyether-based single-ion-conducting polymer electrolytes (SIPEs). An orthogonal functionalization strategy was used to prepare polymers with a common polyether backbone bearing tethered trifluoromethanesulfonimide anion (TFSI−), enabling a direct comparison between copolymerized systems (PZ-X) and physically blended systems (PB-X) at equivalent zwitterion contents. Although both systems exhibited non-monotonic glass transition temperature (Tg) behavior, the PB-X series showed a more pronounced Tg reduction, consistent with stronger internal plasticization. In the PZ-X series, ionic conductivity decreased with increasing zwitterion content, whereas Tg- and Li+-concentration-normalized conductivities collapsed onto a single master curve, suggesting important contributions from segmental dynamics and carrier concentration. In contrast, the PB-X series exhibited the highest conductivity at PB-50, benefiting from enhanced segmental mobility, whereas high zwitterion loading reduced transport efficiency. Solid-state 7Li and 19F MAS NMR analyses, complemented by solution-state NMR measurements, revealed differences in the average local ionic environments, particularly between the copolymerized PZ-50 and blended PB-50. These results demonstrate that the spatial distribution and immobilization state of zwitterionic moieties are key design parameters for controlling ion transport in SIPEs.",
+      "matchedTopics": [
+        "Ion-conducting polymers and single-ion conductors"
+      ]
+    },
     {
       "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
       "authors": "Seung Woo Nam, Yejin Shim, Dongkyu Lee, Geung-Jong Lee, Jeyun Yeom, Eunhyuk Choi, Jeong A. Gu, KyungSu Kim, Junho Song, Seung Ho Choi, Woosuk Cho, Dong-Joo Yoo",
@@ -1521,83 +1538,11 @@
       ],
       "correspondingAuthorSource": "publisher",
       "correspondingAuthorVerifiedAt": "2026-11-11"
-    },
-    {
-      "title": "Quantifying the Dissolution of Organic and Inorganic Components in Solid Electrolyte Interphase for Sodium‐Ion Batteries",
-      "authors": "Qiao Zhang, Yunxian Qian, Fangzhen Liu, Ruonan Zhu, Zhenyao Wei, Shang‐Sen Chi, Yonghong Deng, Wei Deng, Jun Wang",
-      "authorsCitation": "Q. Zhang, Y. Qian, F. Liu, R. Zhu, Z. Wei, S. Chi, Y. Deng, W. Deng, J. Wang",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-05",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e5211841",
-      "doi": "10.1002/anie.5211841",
-      "link": "https://doi.org/10.1002/anie.5211841",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：用不同链长甘醚（glyme）调控钠离子溶剂化，并将固体电解质界面膜（solid electrolyte interphase，SEI）的有机、无机组分溶出分别定量，而不只测总损失。\n性能：四甘醚（tetraglyme）体系的总SEI溶出由75%降至53%，无机含氟组分保留由18%增至30%；1.25 Ah软包循环500次后保留91.2%容量。摘要未给出该循环的完整倍率条件。\n怎么解释：离子色谱（ion chromatography，IC）、质谱（mass spectrometry，MS）、电化学石英晶体微天平（electrochemical quartz crystal microbalance，EQCM）及X射线光电子能谱（X-ray photoelectron spectroscopy，XPS）支持组分收支；阴离子富集溶剂化与更致密、富无机界面同时出现，不能把寿命改善只归于单一组分。\n为什么重要：提供区分“生成了什么”与“最终保留多少”的定量框架，为界面稳定性设计补充可测量指标。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-05T23:09:54Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Wei Deng",
-        "Jun Wang"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-11"
-    },
-    {
-      "title": "Engineering a borate-rich interphase for highly stable all-solid-state sodium batteries",
-      "authors": "Anli Wang, Tinghu Liu, Zihao Zhang, Mengke Li, Haoliang Liu, Mingze Sun, Changyi Dong, Qihang Zhang, Wenyan Hou, Bin Zhao, Bing Xiao, Kang Yuan, Leidang Zhou, Fei Shen, Xinyong Tao, Zheng Liang, Xiaogang Han",
-      "authorsCitation": "A. Wang, T. Liu, Z. Zhang, M. Li, H. Liu, M. Sun, C. Dong, Q. Zhang, W. Hou, B. Zhao, B. Xiao, K. Yuan, L. Zhou, F. Shen, X. Tao, Z. Liang, X. Han",
-      "journal": "Joule",
-      "publicationDate": "2026-11-05",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "102718",
-      "doi": "10.1016/j.joule.2026.102718",
-      "link": "https://doi.org/10.1016/j.joule.2026.102718",
-      "abstract": "",
-      "matchedTopics": [
-        "Solid-state batteries",
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：题目提出以富硼酸盐界面（borate-rich interphase）稳定全固态钠电池。\n性能：title-only；尚未取得可核实的正式版摘要或正文，不报告循环与倍率数据。\n怎么解释：可检索到同题预印本，但尚未核实其与正式版一致，不能将其中机制和数据直接移植。\n为什么重要：值得关注界面组成与钠电池稳定性的联系；具体设计变量和证据仍待正式版核验。",
-      "summarySource": "title-only",
-      "summaryGeneratedAt": "2026-11-05T23:09:54Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Charge-to-Mass Ratio Regulation of Solvated Li+ Clusters for Ultrafast-Charging Lithium Battery Electrolytes",
-      "authors": "Guohuang Kang, Jiachao Duan, Yue Cao, Qi Liu, Yuanyuan Zhang, Manxue Zhang, Feiyu Kang, Yidan Cao",
-      "authorsCitation": "G. Kang, J. Duan, Y. Cao, Q. Liu, Y. Zhang, M. Zhang, F. Kang, Y. Cao",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-11-05",
-      "publicationDateSource": "publisher-online",
-      "volume": "148",
-      "issue": "45",
-      "page": "49921",
-      "doi": "10.1021/jacs.6c20698",
-      "link": "https://doi.org/10.1021/jacs.6c20698",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：将溶剂化簇的电荷/组成质量比（charge-to-composition-mass ratio，q/Mcluster）作为电解液预筛指标；这里电荷固定为+1，指标实质上优先选择平均组成质量较小的载流簇，不等于直接测得迁移率。\n性能：优化乙酸甲酯（methyl acetate，MA）/氟代碳酸乙烯酯（fluoroethylene carbonate，FEC）体系在15C条件下循环1000次，1 Ah软包在3C充电下循环500次；两组工况不可合并。\n怎么解释：模拟与实验支持较弱配位、较低配体移除能和较快锂离子扩散；组成与跨溶剂族对照表明MA调节溶剂化、FEC稳定界面，单参数排序仍有边界。\n为什么重要：把组成筛选与输运、界面及电池验证分开，形成可检验的配方筛选路径，而非普适的质荷比输运定律。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-05T23:09:54Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Yidan Cao"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-11"
     }
   ],
   "source": "Crossref",
-  "errors": []
+  "errors": [
+    "Nature Materials (1476-4660): HTTP Error 429: Too Many Requests",
+    "Nature Chemistry (1755-4349): HTTP Error 429: Too Many Requests"
+  ]
 }
