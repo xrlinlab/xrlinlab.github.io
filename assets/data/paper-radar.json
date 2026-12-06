@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:39:47Z",
+  "generatedAt": "2026-12-06T03:16:49Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -1456,93 +1456,11 @@
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-07T23:02:52Z",
       "summaryPromptVersion": 2
-    },
-    {
-      "title": "Rational Design of Nucleophilic Organic Additives for Stable Four‐Electron Aqueous Zinc–Iodine Batteries: A Triple‐Parameter Screening Criterion",
-      "authors": "Yongshuai Liu, Wenyi Lu, Fengkai Zuo, Shaochong Cao, Pengshu Yi, Liang Cao, Shan He, Zhouhong Ren, Mingxin Ye, Yonggang Wang, Jianfeng Shen",
-      "authorsCitation": "Y. Liu, W. Lu, F. Zuo, S. Cao, P. Yi, L. Cao, S. He, Z. Ren, M. Ye, Y. Wang, J. Shen",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-06",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e8448116",
-      "doi": "10.1002/anie.8448116",
-      "link": "https://doi.org/10.1002/anie.8448116",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：四电子水系锌碘电池（four-electron aqueous zinc–iodine batteries）的添加剂需稳定一价碘，又不能加剧锌负极腐蚀。研究将亲核性（nucleophilicity）、酸碱性（acidity/basicity，以pKₐ表征）与位阻效应（steric effects）联合用于筛选无卤有机添加剂，选出乙酰胺（acetamide，AC）。\n性能：摘要报告418 mAh g⁻¹及2500次循环，但未给出这两项结果的完整共用工况、容量保持率或充电速率，不能将其解读为已证明快充。\n怎么解释：光谱与计算支持AC通过亲核相互作用稳定I⁺，同时重构Zn²⁺溶剂化层（solvation sheath）、降低水活性并保护锌负极；两侧作用应分别验证，不能把全电池改善全部归因于界面输运加速。\n为什么重要：把正极活性中间体稳定与负极溶剂化保护纳入同一添加剂筛选；所提三参数关系是该体系的经验准则，而非普适定量定律。",
-      "summarySource": "publisher-abstract",
-      "summaryGeneratedAt": "2026-11-10T23:06:47Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Mingxin Ye",
-        "Yonggang Wang",
-        "Jianfeng Shen"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-11"
-    },
-    {
-      "title": "Machine Learning-Driven Electrolyte Additive Discovery for Ultrafast Charging of Sodium Metal Batteries",
-      "authors": "Yuanchang Ye, Li Cheng, Minyi Zou, Yingxia Dong, Pengcheng Xue, Changhong Li, Hairong Gong, Liang Ma, Junpeng Xie, Qifeng Zheng",
-      "authorsCitation": "Y. Ye, L. Cheng, M. Zou, Y. Dong, P. Xue, C. Li, H. Gong, L. Ma, J. Xie, Q. Zheng",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-11-06",
-      "publicationDateSource": "publisher-online",
-      "volume": "148",
-      "issue": "45",
-      "page": "48913",
-      "doi": "10.1021/jacs.6c10960",
-      "link": "https://doi.org/10.1021/jacs.6c10960",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：以高斯过程回归（Gaussian process regression）指导添加剂筛选，重点由“添加剂自身供氟分解”转向“微量添加剂促进盐阴离子分解”，以调节快充界面的钠离子传输。\n性能：0.02 M氯二氟乙酸钠（sodium chlorodifluoroacetate，NaCDFA）体系中，钠金属‖磷酸钒钠电池（Na‖Na₃V₂(PO₄)₃）在200 C下循环超过50,000次。摘要另称验证了高载量、低钠过量及无负极条件，但未给出相应完整参数，不能将这些条件与200 C结果合并。\n怎么解释：理论计算与原位表征（in situ characterization）支持NaCDFA促进六氟磷酸根（hexafluorophosphate，PF₆⁻）持续分解，并形成富氟化钠（sodium fluoride，NaF）的固体电解质界面膜（solid electrolyte interphase，SEI），伴随界面迁移势垒降低。这不等于证明体相NaF具有高离子电导，也不能仅凭摘要拆分界面组成、结构与传输各自的贡献。\n为什么重要：提出通过改变盐阴离子反应路径、而非大量消耗添加剂构建快充界面的思路；超高倍率小电池结果仍需与实际载量、钠库存和完整充电条件分别比较。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-06T23:03:37Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Junpeng Xie",
-        "Qifeng Zheng"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-12"
-    },
-    {
-      "title": "A General Deep Eutectic Solvent‐Mediated Scalable Preparation of Halide Solid‐State Electrolytes for All‐Solid‐State Batteries",
-      "authors": "Yijie Zhang, Lingzhi Cao, Jichang Sun, Zuxin Long, Qin Yin, Pengyu Meng, Jefferson Zhe Liu, Liansheng Li, Qinghua Liang",
-      "authorsCitation": "Y. Zhang, L. Cao, J. Sun, Z. Long, Q. Yin, P. Meng, J. Zhe Liu, L. Li, Q. Liang",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-06",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e6271513",
-      "doi": "10.1002/anie.6271513",
-      "link": "https://doi.org/10.1002/anie.6271513",
-      "abstract": "",
-      "matchedTopics": [
-        "Solid-state batteries"
-      ],
-      "summaryZh": "新在哪里：以深共熔溶剂（deep eutectic solvent，DES）介导湿化学制备卤化物固态电解质（halide solid-state electrolyte，HSSE），同时尝试再生受潮失效材料，核心是制备与再生路径，而非刷新电导率纪录。\n性能：所得材料离子电导率超过0.30 mS cm⁻¹，与机械法样品相近。采用Li₃YCl₆的全固态电池中，钴酸锂（lithium cobalt oxide，LiCoO₂）正极首次库仑效率（initial Coulombic efficiency）为98.6%；单晶高镍正极LiNi₀.₈Co₀.₁Mn₀.₁O₂放电比容量为195.9 mAh g⁻¹，两项来自不同正极体系，不能合并。\n怎么解释：实验与模拟支持竞争配位（competitive coordination）和氢键（hydrogen bonding）对前驱物转化的作用；摘要尚不足以量化各过程贡献，也未给出完整循环条件、成本核算和跨批次一致性。\n为什么重要：将湿法规模化与受潮材料再生纳入固态电解质制造问题，但保留电导率并不自动证明长期电池寿命或产业成本优势。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-07T23:02:52Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Liansheng Li",
-        "Qinghua Liang"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-11"
     }
   ],
   "source": "Crossref",
   "errors": [
-    "Nature Materials (1476-4660): HTTP Error 429: Too Many Requests",
-    "Nature Chemistry (1755-4349): HTTP Error 429: Too Many Requests"
+    "Nature Nanotechnology (1748-3395): HTTP Error 429: Too Many Requests",
+    "Joule (2542-4351): HTTP Error 429: Too Many Requests"
   ]
 }
