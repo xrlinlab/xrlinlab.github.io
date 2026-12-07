@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:16:49Z",
+  "generatedAt": "2026-12-07T03:32:23Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -1406,61 +1406,8 @@
       ],
       "correspondingAuthorSource": "publisher",
       "correspondingAuthorVerifiedAt": "2026-11-11"
-    },
-    {
-      "title": "Regioisomeric Engineering of Pyridone Electrolyte Additives Enables Stably High‐Voltage LiCoO 2 Cathodes Lithium‐Ion Batteries",
-      "authors": "Said Amzil, Denghui Ma, Yiyao Xiao, Shunjie Xu, Jiashu Yuan, Keyu Zheng, Longhao Cao, Xiaosong Zhang, Xinxin Zhu, Ya‐Jun Cheng, Jun Lu, Yonggao Xia",
-      "authorsCitation": "S. Amzil, D. Ma, Y. Xiao, S. Xu, J. Yuan, K. Zheng, L. Cao, X. Zhang, X. Zhu, Y. Cheng, J. Lu, Y. Xia",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-07",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e2372098",
-      "doi": "10.1002/anie.2372098",
-      "link": "https://doi.org/10.1002/anie.2372098",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：用吡啶酮（pyridone）添加剂的位置异构（regioisomerism）区分表面配位与氧化成膜作用，而不只比较不同添加剂。\n性能：1 wt% 5-氟-2-羟基-3-硝基吡啶（5-fluoro-2-hydroxy-3-nitropyridine，p-HNFP）用于2 Ah石墨‖钴酸锂（graphite‖LiCoO₂）软包，面容量2.46 mAh cm⁻²，在4.6 V下400圈保持92.4%容量。摘要称快充验证，但未列明确切倍率或充电时间。\n怎么解释：光谱和计算支持羰基氧向Co⁴⁺配位，并与富氟化锂（lithium fluoride，LiF）、富氮的正极电解质界面膜（cathode-electrolyte interphase，CEI）共同抑制副反应；尚不能拆分两者贡献。\n为什么重要：提示分子组成相同、取代位置不同也会改变高电压界面保护；具体快充优势仍需核对完整测试条件。",
-      "summarySource": "publisher-abstract",
-      "summaryGeneratedAt": "2026-11-07T23:02:52Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Xiaosong Zhang",
-        "Ya-Jun Cheng",
-        "Jun Lu",
-        "Yonggao Xia"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-08"
-    },
-    {
-      "title": "Cation-Effect-Driven Modulation of Interfacial Solvation Structures Enables Fast-Charging Lithium-Ion Batteries",
-      "authors": "Shuibin Tu, Dixing Ni, Shijie Xu, Yue Wang, Nianji Zhang, Shi-Zhang Qiao",
-      "authorsCitation": "S. Tu, D. Ni, S. Xu, Y. Wang, N. Zhang, S.-Z. Qiao",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-11-07",
-      "publicationDateSource": "crossref-published-online",
-      "volume": "148",
-      "issue": "45",
-      "page": "49943",
-      "doi": "10.1021/jacs.6c21052",
-      "link": "https://doi.org/10.1021/jacs.6c21052",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：把电催化中的阳离子效应（cation effect）用于电池负极界面：借助苄基三乙基铵（benzyltriethylammonium）改变石墨表面的局部电场，使通常受负极排斥的六氟磷酸根（hexafluorophosphate，PF₆⁻）在界面富集。\n性能：石墨基软包6分钟内达到约88.2%荷电状态（state of charge，SOC）；报告2000圈后约71%容量保持率，以及10分钟充电下约218.2 Wh kg⁻¹。摘要没有给出这些结果是否来自相同电芯及全部测试条件，不能合并为一个性能点。\n怎么解释：界面阳离子层与阴离子富集伴随早期固体电解质界面膜（solid electrolyte interphase，SEI）向盐阴离子来源产物转变，作者据此解释溶剂分解减少及锂离子去溶剂化（desolvation）加快；仅凭摘要尚不能分离电场、成膜与传输改善各自的贡献。\n为什么重要：提示应同时考虑体相配方与局部电场对界面溶剂化（interfacial solvation）的影响，为快充电解液提供有别于单纯提高盐浓度的设计思路。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-07T23:02:52Z",
-      "summaryPromptVersion": 2
     }
   ],
   "source": "Crossref",
-  "errors": [
-    "Nature Nanotechnology (1748-3395): HTTP Error 429: Too Many Requests",
-    "Joule (2542-4351): HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
