@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:46:13Z",
+  "generatedAt": "2026-12-09T06:47:55Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -22,6 +22,42 @@
     "Nature Sustainability"
   ],
   "papers": [
+    {
+      "title": "Polyanion Backbone Chemistry Governs the Conductivity-Mechanical Response Trade-Off in Single-Ion Polymer Blend Electrolytes",
+      "authors": "Georgia Nikolakakou, Emmanouil Glynos",
+      "authorsCitation": "G. Nikolakakou, E. Glynos",
+      "journal": "Macromolecules",
+      "publicationDate": "2026-12-09",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1021/acs.macromol.6c02469",
+      "link": "https://doi.org/10.1021/acs.macromol.6c02469",
+      "abstract": "Abstract Single-ion polymer electrolytes must combine efficient ion transport with sufficient mechanical response, yet these properties are often intrinsically coupled through polymer composition and segmental dynamics. Here, we investigate how polyanion backbone chemistry controls this balance in blends of low-molecular-weight poly(ethylene oxide) (PEO, Mw ≈ 0.5 kg mol−1) with two NaTFSI-based polyanions possessing chemically distinct backbones: polar poly(methacrylate) (PMATFSINa) and nonpolar polystyrene (PSTFSINa). The PMATFSINa-based blends exhibit systematically higher ionic conductivity, primarily reflecting their substantially greater degree of ion dissociation (α ≈ 0.75) compared with PSTFSINa/PEO (α ≈ 0.25). Remarkably, after accounting for the concentration of dissociated carriers and comparing the systems at an equivalent reduced temperature, the trend reverses, with PSTFSINa/PEO exhibiting higher carrier-normalized conductivity over most of the composition range. This behavior is consistent with a beneficial contribution from the hierarchical nanoscale-to-mesoscale organization of the less-compatible PSTFSINa/PEO blends, potentially through the formation of locally PEO-rich environments favorable for transport of the fraction of Na+ ions that is dissociated. In contrast, the greater polarity and compatibility of PMATFSINa with PEO predominantly enhance conductivity through increased ion dissociation. Rheological measurements reveal a similarly strong dependence on backbone chemistry: PMATFSINa-based blends exhibit the stronger mechanical response at low polyanion contents, whereas increasing polyanion concentration progressively shifts the mechanical advantage toward PSTFSINa/PEO, coincident with the emergence of its mesoscale organization. Consequently, the two polyanion chemistries follow distinct conductivity−mechanics trajectories. These results establish polyanion backbone chemistry as a molecular design parameter that acts through blend thermodynamics, thereby controlling ion dissociation and nanoscale organization and ultimately shifting the conductivity−mechanical response trade-off in single-ion polymer blend electrolytes.",
+      "matchedTopics": [
+        "Ion-conducting polymers and single-ion conductors"
+      ]
+    },
+    {
+      "title": "Decoupled Kinetics Enables Ion Differential Transport for Conductivity-Compensated Quasi Single-Ion Conduction in Solid-State Lithium Metal Batteries",
+      "authors": "Qingying Li, Yihan Xie, Yihang Nie, Haoyang Xiong, Shibin Li, Guo Feng, Longjie He, Jiawen Chen, Dan Luo, Qianyi Ma, Xin Wang, Zhongwei Chen",
+      "authorsCitation": "Q. Li, Y. Xie, Y. Nie, H. Xiong, S. Li, G. Feng, L. He, J. Chen, D. Luo, Q. Ma, X. Wang, Z. Chen",
+      "journal": "Journal of the American Chemical Society",
+      "publicationDate": "2026-12-09",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1021/jacs.6c18808",
+      "link": "https://doi.org/10.1021/jacs.6c18808",
+      "abstract": "Abstract Single-ion conducting polymer electrolytes are promising for solid-state batteries because of their facile processability and low cost, but remain limited by the trade-off between transference number and ionic conductivity. Herein, we propose an ion differential transport paradigm that integrates supramolecular organic cages (SOCs) into polymer electrolytes to enable fast and reliable ion-transfer kinetics in solid-state lithium metal batteries. Cage assembly induces conformational reorganization of the cyclic supramolecular framework, creating coordination sites for Li+ hopping. Meanwhile, the newly formed cavity restricts TFSI– migration through host–guest interactions. Accelerating Li+ via decoupled kinetics effectively compensates for the conductivity loss typically caused by anion confinement. The resulting electrolyte achieves a high Li+ transference number (0.892), superior ionic conductivity (1.135 mS cm–1) and expanded voltage window up to 5.03 V. When paired with a LiNi0.8Mn0.1Co0.1O2 cathode and cycled at a cutoff voltage of 4.5 V, the cells exhibit an outstanding cycle life of over 600 cycles. Even at an N/P ratio of 0.9, the 431.04 Wh kg–1 pouch cell cycles stably for over 5 months, offering a promising route toward high energy density solid state batteries.",
+      "matchedTopics": [
+        "Ion-conducting polymers and single-ion conductors",
+        "Solid-state batteries",
+        "Lithium-metal and anode-free batteries"
+      ]
+    },
     {
       "title": "Engineering the Coordination Capability and Molecular Orbital Energies of Cyclic Ether Electrolytes for High-Voltage Lithium-Metal Batteries",
       "authors": "Huaqing Yu, Jinyu Zhang, Yujie Ning, Zhenyu Fan, Jie Zhang, Jichi Yang, Yawen Li, Xu Liu, Yang Yang, Dubin Huang, Aijun Li, Qing Zhao",
@@ -1374,55 +1410,6 @@
       ],
       "correspondingAuthorSource": "publisher",
       "correspondingAuthorVerifiedAt": "2026-11-12"
-    },
-    {
-      "title": "Cation Valency and Size Govern Thermodynamic Interactions and Nanostructure in Single-Ion Conducting Polymer Blends",
-      "authors": "Hsin-Ju Wu, Lilin He, Aidiel Ikmal Bin Abu Hassan, Whitney S. Loo",
-      "authorsCitation": "H.-J. Wu, L. He, A. I. B. Abu Hassan, W. S. Loo",
-      "journal": "Macromolecules",
-      "publicationDate": "2026-11-09",
-      "publicationDateSource": "crossref-published-online",
-      "volume": "59",
-      "issue": "22",
-      "page": "12970",
-      "doi": "10.1021/acs.macromol.6c01509",
-      "link": "https://doi.org/10.1021/acs.macromol.6c01509",
-      "abstract": "",
-      "matchedTopics": [
-        "Ion-conducting polymers and single-ion conductors"
-      ],
-      "summaryZh": "新在哪里：在单离子导电聚合物（single-ion conducting polymer）与氘代聚氧化乙烯（deuterated poly(ethylene oxide)，dPEO）的共混体系中，比较Na⁺、K⁺、Mg²⁺和Ca²⁺，考察阳离子价态与尺寸如何影响相态和纳米结构。\n性能：摘要未报告离子电导率、迁移数或电池循环数据；这里的实测结果主要是结构与热力学表征，不能据此宣称电导或快充性能提升。\n怎么解释：小角中子散射（small-angle neutron scattering，SANS）经随机相近似（random phase approximation，RPA）与洛伦兹（Lorentzian）模型分析，并结合小角X射线散射（small-angle X-ray scattering，SAXS）及差示扫描量热（differential scanning calorimetry，DSC），显示二价体系浓度涨落（concentration fluctuations）较弱、电荷相关（charge correlations）较短程；带电聚合物比例较高时，散射特征与多个玻璃化转变温度（glass transition temperatures）支持相分离（phase separation）。这支持价态主导、尺寸次级调节的结构判断，不等同于直接测得输运机制。\n为什么重要：提示载流阳离子的选择也会改变带电/中性聚合物共混的相容性；仍需把这些结构量与实际离子输运对照，才能判断对电解质性能的意义。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-09T23:08:47Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Catalytic Interphases Enable Sulfur Redox Catalysis in All-Solid-State Lithium–Sulfur Batteries",
-      "authors": "Mingyang Jiang, Jiwei Shi, Zhonghao Hu, Tianyu Yin, Bohan Zhang, Yun Cao, Yufei Zhao, Junjie Wang, Chuannan Geng, Wei Lv",
-      "authorsCitation": "M. Jiang, J. Shi, Z. Hu, T. Yin, B. Zhang, Y. Cao, Y. Zhao, J. Wang, C. Geng, W. Lv",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-11-09",
-      "publicationDateSource": "publisher-online",
-      "volume": "148",
-      "issue": "46",
-      "page": "50225",
-      "doi": "10.1021/jacs.6c13825",
-      "link": "https://doi.org/10.1021/jacs.6c13825",
-      "abstract": "",
-      "matchedTopics": [
-        "Solid-state batteries",
-        "Lithium-metal and anode-free batteries",
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：针对全固态锂硫电池（all-solid-state lithium–sulfur batteries，ASSLSBs）固—固硫转化接触不连续的问题，将离散催化剂界面转化为化学连接的硫—钨—氧（S–W–O）混阴离子催化界面相。\n性能：60 °C、10 C下循环超过15000次；另在硫化锂（lithium sulfide，Li₂S）载量30 mg cm⁻²时实现21.2 mAh cm⁻²。摘要未说明高载量与长循环为同一工况，不能合并解读。\n怎么解释：作者以功函数（work function）差异筛选三氧化钨（tungsten trioxide，WO₃），并将反应促进归于不饱和钨位点、极化电子环境及硫物种交换支持的电子／锂离子传输；功函数差是筛选依据，不是普适因果定律。\n为什么重要：把催化剂接触问题推进到连续反应界面相设计；实用价值仍需结合温度、压力及完整电池条件评估。",
-      "summarySource": "publisher-abstract",
-      "summaryGeneratedAt": "2026-11-10T23:02:26Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Wei Lv"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-11"
     }
   ],
   "source": "Crossref",
