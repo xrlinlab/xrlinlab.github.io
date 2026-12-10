@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:47:55Z",
+  "generatedAt": "2026-12-10T10:27:58Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -37,6 +37,23 @@
       "abstract": "Abstract Single-ion polymer electrolytes must combine efficient ion transport with sufficient mechanical response, yet these properties are often intrinsically coupled through polymer composition and segmental dynamics. Here, we investigate how polyanion backbone chemistry controls this balance in blends of low-molecular-weight poly(ethylene oxide) (PEO, Mw ≈ 0.5 kg mol−1) with two NaTFSI-based polyanions possessing chemically distinct backbones: polar poly(methacrylate) (PMATFSINa) and nonpolar polystyrene (PSTFSINa). The PMATFSINa-based blends exhibit systematically higher ionic conductivity, primarily reflecting their substantially greater degree of ion dissociation (α ≈ 0.75) compared with PSTFSINa/PEO (α ≈ 0.25). Remarkably, after accounting for the concentration of dissociated carriers and comparing the systems at an equivalent reduced temperature, the trend reverses, with PSTFSINa/PEO exhibiting higher carrier-normalized conductivity over most of the composition range. This behavior is consistent with a beneficial contribution from the hierarchical nanoscale-to-mesoscale organization of the less-compatible PSTFSINa/PEO blends, potentially through the formation of locally PEO-rich environments favorable for transport of the fraction of Na+ ions that is dissociated. In contrast, the greater polarity and compatibility of PMATFSINa with PEO predominantly enhance conductivity through increased ion dissociation. Rheological measurements reveal a similarly strong dependence on backbone chemistry: PMATFSINa-based blends exhibit the stronger mechanical response at low polyanion contents, whereas increasing polyanion concentration progressively shifts the mechanical advantage toward PSTFSINa/PEO, coincident with the emergence of its mesoscale organization. Consequently, the two polyanion chemistries follow distinct conductivity−mechanics trajectories. These results establish polyanion backbone chemistry as a molecular design parameter that acts through blend thermodynamics, thereby controlling ion dissociation and nanoscale organization and ultimately shifting the conductivity−mechanical response trade-off in single-ion polymer blend electrolytes.",
       "matchedTopics": [
         "Ion-conducting polymers and single-ion conductors"
+      ]
+    },
+    {
+      "title": "Halide–polyanion polyhedral networks in inorganic amorphous solid electrolyte solutions for lithium-based batteries",
+      "authors": "Junyi Yue, Xingyu Wang, Simeng Zhang, Jiamin Fu, Xiaoting Lin, Wanli Zhang, Han Wu, Nian Zhang, Yang Xu, Yan Liang, Changtai Zhao, Ye Zhu, Chunmeng Gu, Mingying Zhang, Songbai Han, Yuanguang Xia, Jianwen Liang, Xueliang Sun, Xiaona Li",
+      "authorsCitation": "J. Yue, X. Wang, S. Zhang, J. Fu, X. Lin, W. Zhang, H. Wu, N. Zhang, Y. Xu, Y. Liang, C. Zhao, Y. Zhu, C. Gu, M. Zhang, S. Han, Y. Xia, J. Liang, X. Sun, X. Li",
+      "journal": "Nature Nanotechnology",
+      "publicationDate": "2026-12-09",
+      "publicationDateSource": "publisher-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1038/s41565-026-02345-4",
+      "link": "https://doi.org/10.1038/s41565-026-02345-4",
+      "abstract": "Inorganic amorphous solid electrolyte solutions formed via solid dissociation have attracted interest owing to their molecular-level structural designability. However, current structural understanding remains limited to local coordination environments, leaving nanoscale structural correlations among coordination units largely unexplored. Here we identify halide–polyanion polyhedral networks (HAPPONs) in a model system based on TaCl5 and Li3PO4, a zero-dimensional halide van der Waals solvent and a polyanionic lithium salt, respectively. We develop an analytical framework for HAPPON structures, elucidate their evolution with synthesis and composition, and establish network structure–property relationships governing ionic conductivity, calendar stability and mechanical properties. HAPPON-like structural motifs are also observed across additional halide solvents (NbCl5, ZrCl4 and AlCl3) and lithium salts (Li4SiO4, Li2SO4, Li2CO3 and Li2O), indicating that similar structural correlations extend beyond the model system. Leveraging this compositional versatility, we design HAPPON electrolytes with tailored transport and mechanical properties relevant to all-solid-state battery technologies. These electrolytes enable effective cycling of Li–In||LiCoO2 and Li||LiNi0.88Co0.09Mn0.03O2 all-solid-state lab-scale cells at −50 °C and under a stack pressure of 5 MPa, respectively. Halide–polyanion polyhedral networks link nanoscale structural correlations to ionic transport and mechanical properties in inorganic amorphous solid electrolyte solutions, guiding electrolyte design for all-solid-state batteries.",
+      "matchedTopics": [
+        "Solid-state batteries"
       ]
     },
     {
@@ -366,9 +383,9 @@
       "journal": "Journal of the American Chemical Society",
       "publicationDate": "2026-11-25",
       "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
+      "volume": "148",
+      "issue": "48",
+      "page": "51959",
       "doi": "10.1021/jacs.6c10351",
       "link": "https://doi.org/10.1021/jacs.6c10351",
       "abstract": "",
@@ -516,9 +533,9 @@
       "journal": "Journal of the American Chemical Society",
       "publicationDate": "2026-11-23",
       "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
+      "volume": "148",
+      "issue": "48",
+      "page": "52022",
       "doi": "10.1021/jacs.6c12939",
       "link": "https://doi.org/10.1021/jacs.6c12939",
       "abstract": "",
@@ -609,9 +626,9 @@
       "journal": "Journal of the American Chemical Society",
       "publicationDate": "2026-11-20",
       "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
+      "volume": "148",
+      "issue": "48",
+      "page": "53055",
       "doi": "10.1021/jacs.6c21804",
       "link": "https://doi.org/10.1021/jacs.6c21804",
       "abstract": "",
@@ -728,9 +745,9 @@
       "journal": "Journal of the American Chemical Society",
       "publicationDate": "2026-11-20",
       "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
+      "volume": "148",
+      "issue": "48",
+      "page": "52755",
       "doi": "10.1021/jacs.6c19016",
       "link": "https://doi.org/10.1021/jacs.6c19016",
       "abstract": "",
@@ -1379,34 +1396,6 @@
       "summaryPromptVersion": 2,
       "correspondingAuthors": [
         "Guanjie He"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-12"
-    },
-    {
-      "title": "Multiphase Inorganic-Rich Interphases with Integrated Li-Ion Capture-Transport Ability for High-Rate Lithium Metal Batteries",
-      "authors": "Likun Chen, Tian Gu, Zhuo Han, Wenting Cui, Jinshuo Mi, Xufei An, Ke Yang, Jiabin Ma, Liang Zhao, Jie Biao, Yuhang Li, Guanyou Xiao, Hao Guo, Tingzheng Hou, Bing Han, Ming Liu, Yan-Bing He",
-      "authorsCitation": "L. Chen, T. Gu, Z. Han, W. Cui, J. Mi, X. An, K. Yang, J. Ma, L. Zhao, J. Biao, Y. Li, G. Xiao, H. Guo, T. Hou, B. Han, M. Liu, Y.-B. He",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-11-10",
-      "publicationDateSource": "publisher-online",
-      "volume": "148",
-      "issue": "46",
-      "page": "50082",
-      "doi": "10.1021/jacs.6c11241",
-      "link": "https://doi.org/10.1021/jacs.6c11241",
-      "abstract": "",
-      "matchedTopics": [
-        "Lithium-metal and anode-free batteries",
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：利用含磷、铝阻燃中间层与锂反应，形成多相富无机固态电解质界面膜（solid–electrolyte interphase，SEI），同时调节锂离子吸附、去溶剂化（desolvation）及跨相迁移，而不只提高膜的无机组分含量。\n性能：4 mA cm⁻²下报告1000 h寿命；正极载量20 mg cm⁻²、锂箔厚50 μm的Li‖NCM811电池250次后容量保持80%，另组软包500次后保持90%。这些结果属于不同测试条件，不能拼接为同一器件指标。\n怎么解释：摘要报告Li₃P、LiAl₅O₈、Li₃PO₄及Li₂Al等组分，提出各相与异相边界提供较强锂离子亲和及低势垒迁移路径；17.14 GPa杨氏模量（Young’s modulus）同时支持机械抑制作用，但仅凭摘要无法分离输运、化学钝化与力学贡献。\n为什么重要：提示保护界面需要兼顾离子进入和膜内迁移，而非把高模量或富无机组成单独等同于快充能力。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-10T23:02:26Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Ming Liu",
-        "Yan-Bing He"
       ],
       "correspondingAuthorSource": "publisher",
       "correspondingAuthorVerifiedAt": "2026-11-12"
