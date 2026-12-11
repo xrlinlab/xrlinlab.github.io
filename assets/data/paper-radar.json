@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T10:27:58Z",
+  "generatedAt": "2026-12-11T11:35:32Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -23,6 +23,42 @@
   ],
   "papers": [
     {
+      "title": "Interfacial Chemo-Mechanical Decoupling Stabilizes High-Voltage LiCoO2 Cathode",
+      "authors": "Ang Fu, Chuanjing Xu, Ying Lin, Jiande Lin, Zhengfeng Zhang, Hongxin Lin, Xiaorui Lv, Haitang Zhang, Shanshan Bi, Yu Qiao, Jiazheng Hao, Jie Chen, Pengfei Yan, Wenhua Zuo, Yong Yang",
+      "authorsCitation": "A. Fu, C. Xu, Y. Lin, J. Lin, Z. Zhang, H. Lin, X. Lv, H. Zhang, S. Bi, Y. Qiao, J. Hao, J. Chen, P. Yan, W. Zuo, Y. Yang",
+      "journal": "Journal of the American Chemical Society",
+      "publicationDate": "2026-12-10",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1021/jacs.6c17232",
+      "link": "https://doi.org/10.1021/jacs.6c17232",
+      "abstract": "Abstract Extending the upper cutoff voltage of layered oxide cathodes is crucial for high-energy-density rechargeable batteries, yet deep delithiation inevitably induces coupled interfacial chemical and mechanical degradation. Here, using LiCoO2 as a model cathode, we report a functionally partitioned hierarchical interface that spatially separates mechanical stress from surface chemical reactivity under high-voltage operation. The designed interface consists of a lattice-coherent transition interlayer and an epitaxial outer coating, in which the transition interlayer serves as a strain-accommodating and stress-decoupling buffer, while the outer coating provides chemical passivation against electrolyte attack. The hierarchical interface is constructed through heteroatom-assisted interfacial reconstruction, with ionic potential as a screening criterion to guide the modifier selection. As a result, the modified LiCoO2 delivers a high reversible capacity of 244 mAh g–1 at 20 mA g–1 and 30 °C, retains 175 mAh g–1 at −10 °C and maintains 85% of initial capacity after 200 cycles. Advanced synchrotron X-ray probes, electron microscopy, and first-principles simulations collectively demonstrate that the hierarchical interface suppresses surface reconstruction, interfacial side reactions, and chemo-mechanical fatigue under high-voltage operation. This work establishes hierarchical interfacial functional partitioning as a design strategy for stabilizing high-energy layered oxide cathodes.",
+      "matchedTopics": [
+        "Fast charging and interfacial ion transport"
+      ]
+    },
+    {
+      "title": "Fluorinated Cyclotrisiloxane‐Mediated Interfacial Coupling in PVDF/LATP Composite Solid Electrolytes for Stable Lithium‐Metal Batteries",
+      "authors": "Haohan Chen, Kai Chen, Xinrui Li, Jianxing Wang, Tianjing Li, Qi Liu, Zhenzhen Shen, Shunyou Hu, Youwei Wang, Yupeng Feng, Xiangsong Jiang, Hao Shi, Jianping Long, Shimou Chen, Anjun Hu",
+      "authorsCitation": "H. Chen, K. Chen, X. Li, J. Wang, T. Li, Q. Liu, Z. Shen, S. Hu, Y. Wang, Y. Feng, X. Jiang, H. Shi, J. Long, S. Chen, A. Hu",
+      "journal": "Angewandte Chemie International Edition",
+      "publicationDate": "2026-12-10",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "eanie",
+      "doi": "10.1002/anie-26-24163",
+      "link": "https://doi.org/10.1002/anie-26-24163",
+      "abstract": "ABSTRACT Polymer/ceramic composite solid electrolytes combine the flexibility and processability of polymers with the mechanical reinforcement and ionic conductivity of ceramics, offering promise for solid‐state lithium‐metal batteries. However, chemical and structural incompatibilities between the two phases can hinder interfacial Li+ transport and exacerbate local polarization, potentially leading to nonuniform lithium deposition. Here, we develop a fluorinated cyclotrisiloxane‐mediated interfacial coupling strategy for poly(vinylidene fluoride) (PVDF)/Li 1+x Al x Ti 2−x (PO 4 ) 3 (LATP) composite electrolytes using 1,3,5‐trimethyl‐1,3,5‐tris(3,3,3‐trifluoropropyl)cyclotrisiloxane (TFSO). TFSO serves as a molecular mediator designed to interact with LATP surface sites through its siloxane framework while promoting compatibility with PVDF through its fluorinated side chains. Combined theoretical and spectroscopic analyses support modified polymer/ceramic interactions and reveal accompanying changes in local Li+ coordination and ionic association, while interfacial characterization identifies a TFSO‐influenced LiF/Si–O‐containing interphase. The resulting PVDF@TFSO‐LATP electrolyte exhibits a Li+ transference number of 0.60 and enables stable Li||Li symmetric‐cell cycling for over 1400 h at 0.1 mA cm −2 with an areal capacity of 0.1 mAh cm −2 . Li||NCM811 full cells retain 81.9% of their initial capacity after 300 cycles at 0.5 C. These findings highlight molecularly mediated interfacial coupling as a promising design strategy for regulating ionic transport and enhancing cycling stability in polymer/ceramic composite electrolytes.",
+      "matchedTopics": [
+        "Solid-state batteries",
+        "Lithium-metal and anode-free batteries",
+        "Fast charging and interfacial ion transport"
+      ]
+    },
+    {
       "title": "Polyanion Backbone Chemistry Governs the Conductivity-Mechanical Response Trade-Off in Single-Ion Polymer Blend Electrolytes",
       "authors": "Georgia Nikolakakou, Emmanouil Glynos",
       "authorsCitation": "G. Nikolakakou, E. Glynos",
@@ -45,13 +81,13 @@
       "authorsCitation": "J. Yue, X. Wang, S. Zhang, J. Fu, X. Lin, W. Zhang, H. Wu, N. Zhang, Y. Xu, Y. Liang, C. Zhao, Y. Zhu, C. Gu, M. Zhang, S. Han, Y. Xia, J. Liang, X. Sun, X. Li",
       "journal": "Nature Nanotechnology",
       "publicationDate": "2026-12-09",
-      "publicationDateSource": "publisher-online",
+      "publicationDateSource": "crossref-published-online",
       "volume": "",
       "issue": "",
       "page": "",
       "doi": "10.1038/s41565-026-02345-4",
       "link": "https://doi.org/10.1038/s41565-026-02345-4",
-      "abstract": "Inorganic amorphous solid electrolyte solutions formed via solid dissociation have attracted interest owing to their molecular-level structural designability. However, current structural understanding remains limited to local coordination environments, leaving nanoscale structural correlations among coordination units largely unexplored. Here we identify halide–polyanion polyhedral networks (HAPPONs) in a model system based on TaCl5 and Li3PO4, a zero-dimensional halide van der Waals solvent and a polyanionic lithium salt, respectively. We develop an analytical framework for HAPPON structures, elucidate their evolution with synthesis and composition, and establish network structure–property relationships governing ionic conductivity, calendar stability and mechanical properties. HAPPON-like structural motifs are also observed across additional halide solvents (NbCl5, ZrCl4 and AlCl3) and lithium salts (Li4SiO4, Li2SO4, Li2CO3 and Li2O), indicating that similar structural correlations extend beyond the model system. Leveraging this compositional versatility, we design HAPPON electrolytes with tailored transport and mechanical properties relevant to all-solid-state battery technologies. These electrolytes enable effective cycling of Li–In||LiCoO2 and Li||LiNi0.88Co0.09Mn0.03O2 all-solid-state lab-scale cells at −50 °C and under a stack pressure of 5 MPa, respectively. Halide–polyanion polyhedral networks link nanoscale structural correlations to ionic transport and mechanical properties in inorganic amorphous solid electrolyte solutions, guiding electrolyte design for all-solid-state batteries.",
+      "abstract": "",
       "matchedTopics": [
         "Solid-state batteries"
       ]
@@ -1373,34 +1409,12 @@
       ],
       "correspondingAuthorSource": "publisher",
       "correspondingAuthorVerifiedAt": "2026-11-16"
-    },
-    {
-      "title": "Non-halogen aqueous electrolytes for four-electron iodine conversion",
-      "authors": "Ruwei Chen, Haobo Dong, Yuhang Dai, Jingyu Wang, Jie Chen, Jiyang Liu, Jianrui Feng, Yunpeng Zhong, Wei Zong, Wei Zhang, Hang Yang, Zhe Cui, Guanjie He",
-      "authorsCitation": "R. Chen, H. Dong, Y. Dai, J. Wang, J. Chen, J. Liu, J. Feng, Y. Zhong, W. Zong, W. Zhang, H. Yang, Z. Cui, G. He",
-      "journal": "Nature",
-      "publicationDate": "2026-11-11",
-      "publicationDateSource": "publisher-online",
-      "volume": "659",
-      "issue": "8140",
-      "page": "372",
-      "doi": "10.1038/s41586-026-11282-0",
-      "link": "https://doi.org/10.1038/s41586-026-11282-0",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：将四电子碘转化（four-electron iodine conversion）中的两个难题分开处理：在正极界面减少水、富集阴离子，同时减少水对亲核物种（nucleophilic species）的束缚，使其在不依赖卤化物电解液的条件下稳定 I⁺。\n性能：锌–碘（Zn–I₂）电池在1 A g⁻¹下循环1000次后保持96%容量，在2 A g⁻¹下循环2000次后保持94%；另在碘载量最高12.2 mg cm⁻²时仍观察到四电子转化。这是不同工况，不能把高载量和长循环合并解读。\n怎么解释：极性阴离子（polar anions）调节界面组成，促结构阴离子（kosmotropic anions）调节水与亲核物种的相互作用。组分删减对照、核磁共振（nuclear magnetic resonance，NMR）与原位拉曼光谱（in situ Raman spectroscopy）支持亲核物种通过卤键（halogen bond）稳定 I⁺；速率分析指向电荷转移（charge transfer）为主要动力学贡献，并不表明离子输运是限速步骤。\n为什么重要：这项工作把界面水管理与反应中间体稳定分配给不同组分，并在多种亲核物种及锌–碘、铝–碘电池中验证了这一思路；高载量下的碘损失仍是实际应用约束。",
-      "summarySource": "publisher-full-text",
-      "summaryGeneratedAt": "2026-11-11T23:10:06Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Guanjie He"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-12"
     }
   ],
   "source": "Crossref",
-  "errors": []
+  "errors": [
+    "Nature Materials (1476-1122): HTTP Error 429: Too Many Requests",
+    "Nature Nanotechnology (1748-3395): HTTP Error 429: Too Many Requests",
+    "Chem (2451-9294): HTTP Error 429: Too Many Requests"
+  ]
 }
