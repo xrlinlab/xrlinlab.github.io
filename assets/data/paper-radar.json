@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:52:41Z",
+  "generatedAt": "2026-12-13T09:41:17Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -1250,36 +1250,10 @@
       ],
       "correspondingAuthorSource": "publisher",
       "correspondingAuthorVerifiedAt": "2026-11-15"
-    },
-    {
-      "title": "Overturning the Thermal Instability Paradigm of Ether-Based Electrolytes via Multi-Anion-Driven Solvation Reconstruction",
-      "authors": "Xinhui Zeng, Jian Chen, Xu Xu, Xiaoyan Shi, Xiaosa Zhang, Yun Wan, Haoyu Si, Yixuan Zhang, Huanhuan Dong, Xunzhu Zhou, Amit Kumar, Shu-Lei Chou, Lin Li",
-      "authorsCitation": "X. Zeng, J. Chen, X. Xu, X. Shi, X. Zhang, Y. Wan, H. Si, Y. Zhang, H. Dong, X. Zhou, A. Kumar, S.-L. Chou, L. Li",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-11-13",
-      "publicationDateSource": "publisher-online",
-      "volume": "148",
-      "issue": "46",
-      "page": "50869",
-      "doi": "10.1021/jacs.6c18128",
-      "link": "https://doi.org/10.1021/jacs.6c18128",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：将双氟磺酰亚胺阴离子（FSI⁻）与双三氟甲磺酰亚胺阴离子（TFSI⁻）引入醚系电解液（ether-based electrolyte），同时调节钠离子溶剂化（Na⁺ solvation）与离子团簇（ionic clusters）的尺寸，兼顾快充与高温运行。\n性能：安时级软包电池（Ah-level pouch cell）在 55 °C 循环 800 次后仍保持 80.8% 的容量，另在 2 C 放电时给出约 1.01 Ah 的容量。\n怎么解释：作者将较低的去溶剂化能垒（desolvation barrier）和富无机界面层（inorganic-rich interphase）与阴离子参与溶剂化联系起来，并认为较小的离子团簇有助于均匀化钠离子通量（Na⁺ flux），减轻快充时硬碳负极（hard-carbon anode）的析钠（sodium plating）。\n为什么重要：对兼顾快充和高温寿命的钠离子电池（sodium-ion battery），评价电解液时不能只看体相离子电导率（bulk ionic conductivity），还应检查团簇结构及其对电极界面反应的影响。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-13T23:11:31Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Xunzhu Zhou",
-        "Shu-Lei Chou",
-        "Lin Li"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-16"
     }
   ],
   "source": "Crossref",
-  "errors": []
+  "errors": [
+    "Nature Materials (1476-4660): HTTP Error 429: Too Many Requests"
+  ]
 }
