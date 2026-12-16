@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:02:49Z",
+  "generatedAt": "2026-12-16T09:52:41Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -40,18 +40,35 @@
       ]
     },
     {
+      "title": "All-Solid-State Na-Ion Battery with Anionic Redox Chemistry",
+      "authors": "Yi Hu, Shiguang Zhang, Hongyue Cui, Han Tang, Xiaoyi Wang, Hang Su, Bowen Wang, Yun Su, Lianqi Zhang, Ang Gao, Shuyin Xu, Xiaohui Rong, Liquan Chen, Yong-Sheng Hu",
+      "authorsCitation": "Y. Hu, S. Zhang, H. Cui, H. Tang, X. Wang, H. Su, B. Wang, Y. Su, L. Zhang, A. Gao, S. Xu, X. Rong, L. Chen, Y.-S. Hu",
+      "journal": "Journal of the American Chemical Society",
+      "publicationDate": "2026-12-15",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1021/jacs.6c22829",
+      "link": "https://doi.org/10.1021/jacs.6c22829",
+      "abstract": "Abstract Anionic redox chemistry represents a promising strategy to enhance the energy density of solid-state batteries. However, achieving reversible anionic redox in polymer-based all-solid-state batteries, particularly in poly(ethylene oxide) (PEO) systems, remains challenging due to the intrinsic conflict between the high redox potential of anions and the low decomposition voltage of PEO electrolytes. In this study, we successfully modulated the anionic redox voltage window by introducing Mg2+ into the cathode material, thereby enabling stable anionic redox behavior in PEO-based solid-state batteries. DFT calculations comparing Li–O and Mg–O systems reveal that Mg2+ doping modifies the local electronic environment, lowers the oxygen-redox potential, and provides a theoretical basis for experimental validation. Electrochemical tests demonstrate that the designed P2–Na5/6[Li1/6Mg1/6Mn2/3]O2 cathode operates stably within the PEO electrochemical window while maintaining high capacity. The assembled all-solid-state pouch cell delivers an initial discharge capacity of 118 mAh g–1, an energy density of 230 Wh kg–1 based on the combined mass of the cathode and anode active materials, and a capacity retention of 63.2% after 100 cycles. This work presents an effective strategy for regulating the anionic redox mechanism, offering a pathway toward the development of next-generation high-energy-density solid-state batteries.",
+      "matchedTopics": [
+        "Solid-state batteries"
+      ]
+    },
+    {
       "title": "Trimodal particle packing preserves ion transport in high-loading solid-state cathodes",
       "authors": "",
       "authorsCitation": "",
       "journal": "Nature Energy",
       "publicationDate": "2026-12-14",
-      "publicationDateSource": "publisher-online",
+      "publicationDateSource": "crossref-published-online",
       "volume": "",
       "issue": "",
       "page": "",
       "doi": "10.1038/s41560-026-02169-5",
       "link": "https://doi.org/10.1038/s41560-026-02169-5",
-      "abstract": "There is a trade-off between a high active material fraction and efficient ion transport in solid-state cathodes. Now, digital-twin analysis and particle-packing simulations reveal that this bottleneck is caused by inefficient particle packing. Using this insight, a trimodal packing architecture is designed, affording a cathode that contains 92 wt% active material and preserves continuous ion transport pathways.",
+      "abstract": "",
       "matchedTopics": [
         "Fast charging and interfacial ion transport"
       ]
