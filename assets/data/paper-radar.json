@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:52:41Z",
+  "generatedAt": "2026-12-17T02:30:23Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -204,9 +204,9 @@
       "journal": "Journal of the American Chemical Society",
       "publicationDate": "2026-12-07",
       "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
+      "volume": "148",
+      "issue": "49",
+      "page": "53385",
       "doi": "10.1021/jacs.6c14500",
       "link": "https://doi.org/10.1021/jacs.6c14500",
       "abstract": "Abstract Designing electrolyte solvents is vital to improving the electrode/electrolyte interphases (EEIs) and further enhancing the long-term stability of lithium-metal batteries (LMBs). Electrolytes involving cyclic ether solvents have attracted increasing attention due to the intrinsic anode/electrolyte interphase stability, while facing insufficient oxidative stability caused by both the low energy level of the highest occupied molecular orbital (HOMO) and abundant uncoordinated solvents. Here, we design and synthesize a cyclic ether molecule named as 2-methoxy-1,3-dioxane (MODX) with both a low HOMO energy level and strong coordination capability, which simultaneously enhances the intrinsic antioxidation properties and reduces the decomposition concerns of free solvents. With the assistance of an anion-dilute interaction induced by bis(2,2,2-trifluoroethyl) ether (BTFE) addition, the kinetic and interfacial stability toward the lithium anode are further enhanced. As a result, the formulated electrolyte at a conventional salt concentration can afford the stable operation of high-voltage LiNi0.8Co0.1Mn0.1O2 (NCM811) and LiCoO2 cathodes. The LMBs under a lean lithium source (50 μm) can cycle 147 and 486 times for the NCM811 cathode (4.66 mAh cm–2) and the LiCoO2 cathode (1.72 mAh cm–2), respectively. This work breaks through the constraints of traditional weakly solvating cyclic ether solvents, providing new insights into the molecular design of electrolytes for energy-dense LMBs.",
@@ -289,9 +289,9 @@
       "journal": "Journal of the American Chemical Society",
       "publicationDate": "2026-12-01",
       "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
+      "volume": "148",
+      "issue": "49",
+      "page": "53966",
       "doi": "10.1021/jacs.6c19766",
       "link": "https://doi.org/10.1021/jacs.6c19766",
       "abstract": "",
@@ -1030,54 +1030,6 @@
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-18T23:31:25Z",
       "summaryPromptVersion": 2
-    },
-    {
-      "title": "Dynamic staged solid electrolyte interphase via sequential chemical and electrochemical reactions for highly reversible zinc battery",
-      "authors": "Yujie Wang, Pengfei Li, Jie Zhang, Beinuo Zhang, Mi Xu, Jingshuai Li, Haozhen Dou, Zhongwei Chen",
-      "authorsCitation": "Y. Wang, P. Li, J. Zhang, B. Zhang, M. Xu, J. Li, H. Dou, Z. Chen",
-      "journal": "Chem",
-      "publicationDate": "2026-11-17",
-      "publicationDateSource": "crossref-registration",
-      "volume": "",
-      "issue": "",
-      "page": "103335",
-      "doi": "10.1016/j.chempr.2026.103335",
-      "link": "https://doi.org/10.1016/j.chempr.2026.103335",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "【title-only｜仅依据标题】新在哪里：题名提出通过依次发生的化学反应（chemical reactions）和电化学反应（electrochemical reactions），构建动态分阶段的固体电解质界面层（solid electrolyte interphase, SEI），用于锌电池（zinc batteries）。性能：尚未取得可靠摘要或正文，不能给出效率、电流密度或循环寿命。怎么解释：具体反应路径、界面层演化及其证据尚无法核实。为什么重要：该研究关注界面层在运行过程中的变化；其有效性及适用条件仍需正式摘要或正文确认。",
-      "summarySource": "title-only",
-      "summaryGeneratedAt": "2026-11-17T23:06:38Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Anode-free zinc batteries enabled by structurally robust solid–electrolyte interphase",
-      "authors": "Xun Guo, Xiaocui Li, Qingshun Nian, Hu Hong, Zehui Xie, Shixun Wang, Shaoce Zhang, Huilin Cui, Furong Chen, Chunyi Zhi",
-      "authorsCitation": "X. Guo, X. Li, Q. Nian, H. Hong, Z. Xie, S. Wang, S. Zhang, H. Cui, F. Chen, C. Zhi",
-      "journal": "Nature Sustainability",
-      "publicationDate": "2026-11-17",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
-      "doi": "10.1038/s41893-026-01993-7",
-      "link": "https://doi.org/10.1038/s41893-026-01993-7",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：将锌负极深度剥离（deep zinc stripping）时的失效，追溯到固体电解质界面层（solid electrolyte interphase, SEI）结构坍塌，而不只比较成膜组分；研究保留少量锌能否维持界面层的完整性。\n性能：锌沉积／剥离（zinc plating/stripping）的库仑效率（Coulombic efficiency）达到 99.96%；无负极软包电池（anode-free pouch cell）循环 350 次后保持 90.47% 的初始容量。\n怎么解释：作者报告深度剥离造成界面层骨架坍塌及保护性无机组分降解。预留少量未剥离的锌，可以缓解底层金属大量溶解导致的形状变化，帮助维持界面层结构和化学组成。\n为什么重要：评价保护层时，应同时考察其成分和深度循环中的结构保持能力；尽可能耗尽负极金属库存，并不一定对应最长的器件寿命。",
-      "summarySource": "publisher-abstract",
-      "summaryGeneratedAt": "2026-11-17T23:06:38Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Furong Chen",
-        "Chunyi Zhi"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-18"
     }
   ],
   "source": "Crossref",
