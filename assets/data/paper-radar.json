@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:31:28Z",
+  "generatedAt": "2026-12-19T01:21:52Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -22,6 +22,40 @@
     "Nature Sustainability"
   ],
   "papers": [
+    {
+      "title": "Ion-State-Dependent Confinement and Transport in Hydrogel Electrolytes",
+      "authors": "Zehua Yu, Jiajia Liao, Fu Liu, Peihua Yang",
+      "authorsCitation": "Z. Yu, J. Liao, F. Liu, P. Yang",
+      "journal": "Macromolecules",
+      "publicationDate": "2026-12-18",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1021/acs.macromol.6c02358",
+      "link": "https://doi.org/10.1021/acs.macromol.6c02358",
+      "abstract": "Abstract Ion confinement critically regulates ion diffusion and migration in hydrogel electrolytes, yet its molecular origins remain poorly understood. Here, molecular dynamics simulations are employed to elucidate ion confinement and transport in neutral polyacrylamide (PAM) and charged poly(2-acrylamido-2-methylpropane sulfonic acid) (PAMPS) hydrogel electrolytes with zinc salts. Zinc ions are classified into bound, diffuse, and free states according to their local coordination environments. As polymer and zinc ion concentrations increase, smaller pores and stronger polymer−ion interactions enhance confinement and suppress self-diffusion. Despite stronger local confinement in PAMPS, overall zinc ion self-diffusion remains comparable in both hydrogels, while free zinc ions diffuse even faster in PAMPS. Under electric fields, migration occurs primarily through diffuse and free states. Thus even with bound ions strongly confined, PAMPS exhibits slightly higher overall zinc ion mobility than PAM at intermediate field strengths. These findings highlight the advantage of single-ion-conducting hydrogels in immobilizing anions without sacrificing zinc ion transport.",
+      "matchedTopics": [
+        "Ion-conducting polymers and single-ion conductors"
+      ]
+    },
+    {
+      "title": "A Stress‐Dissipating Interface Layer With Dynamic Disulfide Bonds for Stable Zinc Anodes Under High Utilization",
+      "authors": "Yixing Wang, Yuchen Zhang, Sidan He, Yuxiao Lin, Xiu Li, Yuxuan Zhu, Jianmin Ma, Qinghong Wang",
+      "authorsCitation": "Y. Wang, Y. Zhang, S. He, Y. Lin, X. Li, Y. Zhu, J. Ma, Q. Wang",
+      "journal": "Angewandte Chemie International Edition",
+      "publicationDate": "2026-12-17",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "e2971489",
+      "doi": "10.1002/anie.2971489",
+      "link": "https://doi.org/10.1002/anie.2971489",
+      "abstract": "ABSTRACT Aqueous zinc‐ion batteries (ZIBs) have been persistently plagued by dendrite growth and parasitic side reactions on metal Zn anode. These issues are severely exacerbated under high depth‑of‑discharge (DoD), arising from drastic volume changes and localized stress concentration. Inspired by dynamic covalent chemistry, a self‐adaptive solid electrolyte interphase (SEI) with reversible disulfide (S–S) bonds is in situ constructed on Zn anode via assembly of 1,4‐dithiothreitol (DTT) electrolyte additive. During plating, the SEI dissipates localized stress through sacrificial S–S cleavage while confining volume expansion via its flexible network. Upon stripping, spontaneous bond reformation restores interfacial integrity. This dynamic self‐healing mechanism ensures the SEI remains structurally robust and functionally protective throughout prolonged high‐DoD operation. Furthermore, the hydroxyl groups of DTT accelerate Zn 2+ de‐solvation, while the compact SEI concurrently suppresses water‐triggered side reactions. Benefiting from the multifunctional synergistic effects of this dynamic SEI film, the Zn‖Zn symmetric cell achieves a long cycle life over 350 h at 70% DoD. The Zn‖V 2 O 5 full battery maintains a high capacity of 137.8 mAh g −1 after 1000 cycles at 1 A g −1 with a low negative‐to‐positive (N/P) capacity ratio of 2.8. The study on the functionalized stress‐dissipation SEI layer provides new insights for the development of highly stable ZIBs.",
+      "matchedTopics": [
+        "Fast charging and interfacial ion transport"
+      ]
+    },
     {
       "title": "3D Grain‐Boundary Passivation Layer Suppressing Dendrite Penetration for Anode‐Free Solid‐State Sodium Batteries",
       "authors": "Didi Wang, Jinlong Jiang, Qianwei Huang, Jiayun Wen, Linkai Guo, Peng Yu, Xiong Xiao, Tian Zhang, Huakun Liu, Jian Peng, Xiaoyang Zheng, Jin Zou, Chao Wu",
@@ -919,48 +953,6 @@
       "summaryZh": "新在哪里：将非晶–晶态正极电解质（amorphous–crystalline catholyte）的接触和传输设计，与充、放电方向不同的硫转化反应调控结合，采用 Li₆.₀₅P₀.₉₅Nb₀.₀₅S₅Cl₀.₈I₀.₂ 改善全固态锂硫电池（all-solid-state lithium–sulfur batteries）。\n性能：摘要报告，在硫载量 6 mg cm⁻² 时硫利用率为 84.2%；0.5 C 循环 1500 圈后容量为 736 mAh g⁻¹，容量保持率为 93.1%。摘要未给出完整堆叠压力和器件质量边界，不据此推算软包能量密度。\n怎么解释：作者认为非晶部分改善固–固接触，晶态骨架维持离子通道；放电时铌（niobium, Nb）的还原产生富锂位点，促进硫化锂（lithium sulfide, Li₂S）成核，充电时碘（iodine, I₂）作为氧化还原介体（redox mediator）促进 Li₂S 氧化。摘要尚不足以独立拆分结构接触、离子传输与介体反应的各自贡献。\n为什么重要：将充、放电方向不同的反应需求分别与电解质功能匹配，为高载量固态硫正极提供设计思路。",
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-21T23:12:57Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Preorganized electrolyte reduction chemistry enables lithium-ion batteries under extreme conditions",
-      "authors": "Zhexian Deng, Di Lu, Jinze Wang, Xinyi Fu, Long Li, Shuoqing Zhang, Junyi Hua, Menglu Li, Zeyuan Liu, Mengyuan Liu, Haikuo Zhang, Long Chen, Haotian Zhu, Liwu Fan, Lixin Chen, Tao Deng, Ruhong Li, Xiulin Fan",
-      "authorsCitation": "Z. Deng, D. Lu, J. Wang, X. Fu, L. Li, S. Zhang, J. Hua, M. Li, Z. Liu, M. Liu, H. Zhang, L. Chen, H. Zhu, L. Fan, L. Chen, T. Deng, R. Li, X. Fan",
-      "journal": "Joule",
-      "publicationDate": "2026-11-19",
-      "publicationDateSource": "crossref-registration",
-      "volume": "",
-      "issue": "",
-      "page": "102744",
-      "doi": "10.1016/j.joule.2026.102744",
-      "link": "https://doi.org/10.1016/j.joule.2026.102744",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里（title-only）：题目把预组织电解液还原化学（preorganized electrolyte reduction chemistry）作为改善极端工况锂离子电池（lithium-ion battery）的设计思路。\n性能：正式摘要和正文尚未可靠读取，不报告温度范围、循环寿命或快充指标。\n怎么解释：仅凭标题不能确定具体预组织结构、还原反应路径或界面组成，因此不作进一步机制推断。\n为什么重要：值得关注反应发生前的化学环境如何影响电池适应性；本导读仅基于标题，不替代正式原文核验。列表日期采用 DOI 注册日替代值，首次上线日尚未核实。",
-      "summarySource": "title-only",
-      "summaryGeneratedAt": "2026-11-28T23:04:15Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "In Situ Polymerized Main/Side-Chain Bifluorinated Cross-Linked Polyether Electrolytes for High-Voltage Lithium Metal Batteries",
-      "authors": "Shimei Li, Yu Tat Tse, Hu Hong, Yin Cui, Dedi Li, Shuo Feng, Yue Hou, Xun Guo, Qi Xiong, Dechao Zhang, Ao Chen, Shixun Wang, Chunyi Zhi",
-      "authorsCitation": "S. Li, Y. T. Tse, H. Hong, Y. Cui, D. Li, S. Feng, Y. Hou, X. Guo, Q. Xiong, D. Zhang, A. Chen, S. Wang, C. Zhi",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-11-19",
-      "publicationDateSource": "crossref-published-online",
-      "volume": "148",
-      "issue": "47",
-      "page": "51255",
-      "doi": "10.1021/jacs.6c08830",
-      "link": "https://doi.org/10.1021/jacs.6c08830",
-      "abstract": "",
-      "matchedTopics": [
-        "Lithium-metal and anode-free batteries"
-      ],
-      "summaryZh": "新在哪里：在原位聚合（in situ polymerization）的交联聚醚电解质（cross-linked polyether electrolyte）中，同时引入主链二氟亚甲基（difluoromethylene, −CF₂−）与侧链三氟甲基（trifluoromethyl, −CF₃），尝试兼顾高压稳定性和锂负极界面反应。\n性能：作者报告在 4.7 V 截止电压、20 μm 锂负极条件下循环 100 次后保持 88.7% 容量；另有安时级软包电池达到 510.1 Wh kg⁻¹。两项数据属于不同电池配置，不能合并为同一软包的长循环结果。\n怎么解释：作者将改善归因于含氟结构减弱锂离子–聚合物配位、促进阴离子衍生成膜，形成较均匀、富无机组分的固体电解质界面层（solid electrolyte interphase, SEI）。摘要支持这一解释，但不足以单独量化主链氟化、侧链氟化和交联各自的贡献。\n为什么重要：聚醚的氧化稳定性和负极成膜不必仅依赖外加组分，也可作为分子结构设计的共同目标；仍需在一致的载量、电解液用量和锂库存下判断其实际收益。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-19T23:06:50Z",
       "summaryPromptVersion": 2
     }
   ],
