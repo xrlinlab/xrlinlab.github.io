@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:01:14Z",
+  "generatedAt": "2026-12-21T01:19:04Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -770,27 +770,6 @@
       "summaryZh": "新在哪里：以全氟丁烷磺酰氟（perfluorobutanesulfonyl fluoride, NfF）添加剂调节富锂锰基氧化物（lithium-rich manganese-based oxide, LRMO）正极界面，将表面吸附与疏溶剂界面层（solvophobic interphase）结合，而不只改变正极体相结构。\n性能：正式摘要报告，Li||LRMO扣式电池（coin cell）在3 C下循环超过1000圈，但未给出这一测试的终点容量保持率；另一个1.2 Ah软包电池（pouch cell）在4.8 V下循环50圈后容量保持率（capacity retention）为88%，两组结果不能合并为同一器件的表现。\n怎么解释：作者提出，磺酰氟基团（sulfonyl fluoride group）优先锚定暴露的过渡金属位点，含氟链减少自由溶剂接近表面，从而抑制电解液氧化、金属溶解及其向锂金属负极迁移。这是正式摘要中的机制解释，尚未据正文独立核验各作用的因果贡献。\n为什么重要：工作将高电压界面稳定性联系到添加剂的吸附位置和溶剂可达性，为界面分子设计提供了可检验的路径；长循环扣式结果不能直接等同于软包寿命。",
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-24T23:15:26Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Entropy‐Compensated Electrolyte Enables Low‐Temperature 400 Wh Kg −1 Silicon‐Based Lithium‐Ion Batteries",
-      "authors": "Haijie Wang, Mingyue Wang, Xiangyang Li, Shen Wang, Zhenxiao Li, Xin Zhong, Yuxin Ouyang, Xiangkai Yin, Yuzhi Chen, Yanan Li, Jia Cui, Hongyang Zhao, Limin Liu, Shujiang Ding, Zaiping Guo, Dongyang Zhang",
-      "authorsCitation": "H. Wang, M. Wang, X. Li, S. Wang, Z. Li, X. Zhong, Y. Ouyang, X. Yin, Y. Chen, Y. Li, J. Cui, H. Zhao, L. Liu, S. Ding, Z. Guo, D. Zhang",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-21",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e8467989",
-      "doi": "10.1002/anie.8467989",
-      "link": "https://doi.org/10.1002/anie.8467989",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：把溶剂化熵（solvation entropy, ΔSₛₒₗᵥ）作为低温硅负极电解液（low-temperature silicon-anode electrolyte）的设计变量，关注体相离子团簇（ionic clusters）变化如何影响界面处的锂离子供给，而不只评价低温电导率。\n性能：摘要报告，Ah 级软包电池（pouch cells）在 −20 °C 循环 165 圈后容量保持率为 97.8%。高能量软包电池的比能量（specific energy）在室温为 400 Wh kg⁻¹，在低温为 339 Wh kg⁻¹，但摘要未注明后者的具体温度；不能将标题中的 400 Wh kg⁻¹直接当作低温结果。另有 2 C 循环 1150 圈保持 80% 的报告，摘要未说明该测试温度，不能与 −20 °C 测试合并。\n怎么解释：作者认为较高的溶剂化熵有利于抑制低温下的离子缔合（ion pairing），维持较小、富阴离子的团簇，进而减轻浓差极化（concentration polarization）并促进均匀的固态电解质界面膜（solid electrolyte interphase, SEI）形成。这是摘要提出的体相—界面解释；当前信息不足以独立核查熵参数、具体配方和界面改善之间的因果分解。\n为什么重要：工作将低温传输与界面稳定联系到可讨论的热力学变量，为电解液筛选提供了判据；不同温度、倍率和器件配置下的最佳结果仍需分别评价。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-22T23:08:19Z",
       "summaryPromptVersion": 2
     }
   ],
