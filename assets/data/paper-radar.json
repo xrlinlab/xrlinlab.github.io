@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:19:04Z",
+  "generatedAt": "2026-12-22T03:22:40Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -22,6 +22,24 @@
     "Nature Sustainability"
   ],
   "papers": [
+    {
+      "title": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries",
+      "authors": "Zeyi Wang, Tengrui Wang, Yijie Liu, Hongchang Hao, Nan Zhang, Pei Li, Weiran Zhang, Fu Chen, Xueli Zheng, Chunsheng Wang",
+      "authorsCitation": "Z. Wang, T. Wang, Y. Liu, H. Hao, N. Zhang, P. Li, W. Zhang, F. Chen, X. Zheng, C. Wang",
+      "journal": "Nature Materials",
+      "publicationDate": "2026-12-21",
+      "publicationDateSource": "publisher-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1038/s41563-026-02814-0",
+      "link": "https://doi.org/10.1038/s41563-026-02814-0",
+      "abstract": "Li||CF1.1 primary batteries offer a high theoretical energy density, but strong C–F and Li–F bonds hinder reversibility. Here we enable reversible fluorine intercalation and deintercalation in graphite-based all-solid-state batteries using Br and I as redox mediators. A halide catholyte, Li3.3Al0.8Nb0.2F5.7Br0.5I0.5, supplies Br and I, which electrochemically form interhalogen IBrF2 within graphite during charging. This interaction lowers the C–F binding energy from 6.3 eV to 0.1 eV and increases the discharge potential from 2.4 V to 3.8 V. Forming IBrF2 instead of F2 also reduces the LiF oxidation voltage from above 6.3 V to 4.1 V, facilitating Li–F bond cleavage and yielding an initial Coulombic efficiency of 99.6%. The cathode delivers 250 mAh g−1 (catholyte, CF1.1 and conductive carbon) and 840 Wh kg−1 based on the total electrode mass (catholyte, LiF and carbon) and retains 75% of its capacity over 1,000 cycles at 0.33C. This work highlights reversible fluorine-conversion chemistry as a route towards high-energy lithium batteries. Fluorinated graphite Li||CF1.1 batteries can have a high energy density but typically cannot be recharged. Here reversible fluorine intercalation in all-solid-state cells is enabled using bromine and iodine agents in a halide catholyte.",
+      "matchedTopics": [
+        "Solid-state batteries",
+        "Lithium-metal and anode-free batteries"
+      ]
+    },
     {
       "title": "Ion-State-Dependent Confinement and Transport in Hydrogel Electrolytes",
       "authors": "Zehua Yu, Jiajia Liao, Fu Liu, Peihua Yang",
