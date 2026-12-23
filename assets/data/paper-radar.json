@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:22:40Z",
+  "generatedAt": "2026-12-23T02:27:54Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -23,18 +23,70 @@
   ],
   "papers": [
     {
+      "title": "Potential-Responsive Electric Double Layers through Coupled Ion Transport and Interfacial Organization in Lithium–Metal Batteries",
+      "authors": "Yifeng An, Chi Fang, Wenchao Hu, Hsingkai Chu, Zhenrong Mai, Yang Yang, Weiheng Xu, Jiaxin Zheng, Chang-Xin Zhao, Yatao Liu, Ruqiang Zou",
+      "authorsCitation": "Y. An, C. Fang, W. Hu, H. Chu, Z. Mai, Y. Yang, W. Xu, J. Zheng, C.-X. Zhao, Y. Liu, R. Zou",
+      "journal": "Journal of the American Chemical Society",
+      "publicationDate": "2026-12-22",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1021/jacs.6c17573",
+      "link": "https://doi.org/10.1021/jacs.6c17573",
+      "abstract": "Abstract The pursuit of high-energy-density batteries requires coupling lithium metal with high-voltage positive electrodes, yet their strongly reducing and oxidizing interfaces impose conflicting requirements on electrolyte chemistry. In conventional carbonate electrolytes, passive ion redistribution during electrode polarization can leave the electric double layer (EDL) dominated by solvent and progressively depleted of interphase-forming anions, thereby favoring unstable solvent-derived interphases. Here, we use the multivalent Lewis-acidic In3+ as a multiscale EDL regulator to convert this passive response into a potential-responsive, multiscale anionic interfacial reconstruction. Preferential interfacial accumulation of the multiscale EDL regulator promotes functional-anion organization within the compact region, whereas In3+-induced partial ring-opening polymerization of propylene carbonate restricts long-range free-anion migration while preserving Li+-coupled transport through the diffuse region. The coordinated regulation of compact-region adsorption and diffuse-region transport establishes an EDL that reversibly reconstructs with electrode polarization while sustaining anionic availability near the reaction interface. The resulting EDL chemistry forms an inorganic-rich solid–electrolyte interphase on the lithium metal electrode. Consequently, the Coulombic efficiency of lithium plating/stripping increases from 76.4% to 99.1%, while 4.2 Ah Li||NCM92 pouch cells deliver an energy density of 511.5 Wh kg–1. This work establishes the coupling of potential-responsive compact-region adsorption and diffuse-region ion transport as an EDL-design principle for high-energy lithium–metal batteries.",
+      "matchedTopics": [
+        "Lithium-metal and anode-free batteries",
+        "Fast charging and interfacial ion transport"
+      ]
+    },
+    {
+      "title": "Engineering Reaction-Derived Cathode Interphases for Thermally Resilient Sodium–Sulfur Batteries",
+      "authors": "Tianxing Lai, Biyu Jin, Andrei Dolocan, Arumugam Manthiram",
+      "authorsCitation": "T. Lai, B. Jin, A. Dolocan, A. Manthiram",
+      "journal": "Journal of the American Chemical Society",
+      "publicationDate": "2026-12-22",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1021/jacs.6c17796",
+      "link": "https://doi.org/10.1021/jacs.6c17796",
+      "abstract": "Abstract The cathode-electrolyte interphase (CEI) is critical for reducing parasitic side reactions in advanced battery systems. However, constructing a robust CEI under elevated thermal stress remains a formidable challenge. This is particularly acute in sodium–sulfur batteries due to severe temperature-accelerated polysulfide dissolution. Here, we harness the inherent reactivity of polysulfides with electrophilic electrolyte molecules to generate in situ a thermally stable CEI. We reveal that the molecular structure of these additives dictates both the reaction kinetics and pathways, which in turn govern the structural and thermal stability of the resulting interphase. Through a kinetically slower, but multipathway, reaction incorporating both nucleophilic ring-opening and radical-driven double-bond polymerization, our engineered electrolyte generates a thin and organic-dominated CEI layer. This polymeric network provides exceptional spatial confinement of polysulfides without sacrificing facile Na+ transport kinetics. As a result, the reaction-driven interphase surpasses traditional inorganic-rich passivation, enabling highly reversible, long-term cycling at temperatures up to 60 °C and effectively mitigating self-discharge during extensive calendar aging at 45 °C. Integrating machine-learning-guided molecular design with macroscopic battery performance, this work provides a transformative blueprint for stabilizing thermally resilient conversion-type batteries.",
+      "matchedTopics": [
+        "Fast charging and interfacial ion transport"
+      ]
+    },
+    {
+      "title": "Dynamic Janus Network Stabilizes Electrode/Electrolyte Interfaces for Highly Durable Aqueous Zinc-Ion Batteries",
+      "authors": "Zimin Yang, Siting Deng, Jianwei Li, Zhufeng Hou, Yilun Sun, Han Xiao, Chunsen Li, Haobo Dong, Pengyang Hu, Huanxin Li, Guanjie He, Zhengxiao Guo, Guoliang Chai",
+      "authorsCitation": "Z. Yang, S. Deng, J. Li, Z. Hou, Y. Sun, H. Xiao, C. Li, H. Dong, P. Hu, H. Li, G. He, Z. Guo, G. Chai",
+      "journal": "Journal of the American Chemical Society",
+      "publicationDate": "2026-12-22",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1021/jacs.6c24694",
+      "link": "https://doi.org/10.1021/jacs.6c24694",
+      "abstract": "Abstract Rechargeable aqueous zinc-ion batteries are considered one of the most promising candidates for large-scale energy storage applications due to their high safety, cost-effectiveness, and environmental friendliness. Whereas zinc anodes in half-cells routinely demonstrate cyclic stability exceeding 4,000 h, full cells rarely reach 1,000 h due to interfacial instability arising from byproduct accumulation and irreversible cathode dissolution. Here, an amphiphilic zwitterion-based dynamic Janus network is introduced via molecular self-assembly of n-dodecylphosphocholine (DPC) to simultaneously stabilize both electrodes and thus enhance overall battery performance. The Janus network features two “faces” (surfaces)-a hydrophobic face that repels water to inhibit byproduct formation, and a hydrophilic zwitterionic face that adsorbs on both electrodes to enrich Zn2+ and trifluoromethanesulfonate anions-thereby establishing Zn2+ migration channels for reversible charge/discharge. Notably, the dynamic network layer spontaneously strips passivating byproducts and reactivates isolated “dead” zinc on the anode, delivering a recovered Coulombic efficiency exceeding 100%. This enables Zn||VO2 full cells to achieve a record-breaking cyclability over 7,000 h (∼10 months) with almost 100% capacity retention. The practicality is further validated by 6 Ah-level pouch cells, demonstrating that dynamic interface design is key to resolving electrode performance mismatches, paving the way toward large-scale aqueous zinc-ion battery applications.",
+      "matchedTopics": [
+        "Fast charging and interfacial ion transport"
+      ]
+    },
+    {
       "title": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries",
       "authors": "Zeyi Wang, Tengrui Wang, Yijie Liu, Hongchang Hao, Nan Zhang, Pei Li, Weiran Zhang, Fu Chen, Xueli Zheng, Chunsheng Wang",
       "authorsCitation": "Z. Wang, T. Wang, Y. Liu, H. Hao, N. Zhang, P. Li, W. Zhang, F. Chen, X. Zheng, C. Wang",
       "journal": "Nature Materials",
       "publicationDate": "2026-12-21",
-      "publicationDateSource": "publisher-online",
+      "publicationDateSource": "crossref-published-online",
       "volume": "",
       "issue": "",
       "page": "",
       "doi": "10.1038/s41563-026-02814-0",
       "link": "https://doi.org/10.1038/s41563-026-02814-0",
-      "abstract": "Li||CF1.1 primary batteries offer a high theoretical energy density, but strong C–F and Li–F bonds hinder reversibility. Here we enable reversible fluorine intercalation and deintercalation in graphite-based all-solid-state batteries using Br and I as redox mediators. A halide catholyte, Li3.3Al0.8Nb0.2F5.7Br0.5I0.5, supplies Br and I, which electrochemically form interhalogen IBrF2 within graphite during charging. This interaction lowers the C–F binding energy from 6.3 eV to 0.1 eV and increases the discharge potential from 2.4 V to 3.8 V. Forming IBrF2 instead of F2 also reduces the LiF oxidation voltage from above 6.3 V to 4.1 V, facilitating Li–F bond cleavage and yielding an initial Coulombic efficiency of 99.6%. The cathode delivers 250 mAh g−1 (catholyte, CF1.1 and conductive carbon) and 840 Wh kg−1 based on the total electrode mass (catholyte, LiF and carbon) and retains 75% of its capacity over 1,000 cycles at 0.33C. This work highlights reversible fluorine-conversion chemistry as a route towards high-energy lithium batteries. Fluorinated graphite Li||CF1.1 batteries can have a high energy density but typically cannot be recharged. Here reversible fluorine intercalation in all-solid-state cells is enabled using bromine and iodine agents in a halide catholyte.",
+      "abstract": "",
       "matchedTopics": [
         "Solid-state batteries",
         "Lithium-metal and anode-free batteries"
@@ -215,23 +267,6 @@
       ]
     },
     {
-      "title": "Polyanion Backbone Chemistry Governs the Conductivity-Mechanical Response Trade-Off in Single-Ion Polymer Blend Electrolytes",
-      "authors": "Georgia Nikolakakou, Emmanouil Glynos",
-      "authorsCitation": "G. Nikolakakou, E. Glynos",
-      "journal": "Macromolecules",
-      "publicationDate": "2026-12-09",
-      "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
-      "doi": "10.1021/acs.macromol.6c02469",
-      "link": "https://doi.org/10.1021/acs.macromol.6c02469",
-      "abstract": "Abstract Single-ion polymer electrolytes must combine efficient ion transport with sufficient mechanical response, yet these properties are often intrinsically coupled through polymer composition and segmental dynamics. Here, we investigate how polyanion backbone chemistry controls this balance in blends of low-molecular-weight poly(ethylene oxide) (PEO, Mw ≈ 0.5 kg mol−1) with two NaTFSI-based polyanions possessing chemically distinct backbones: polar poly(methacrylate) (PMATFSINa) and nonpolar polystyrene (PSTFSINa). The PMATFSINa-based blends exhibit systematically higher ionic conductivity, primarily reflecting their substantially greater degree of ion dissociation (α ≈ 0.75) compared with PSTFSINa/PEO (α ≈ 0.25). Remarkably, after accounting for the concentration of dissociated carriers and comparing the systems at an equivalent reduced temperature, the trend reverses, with PSTFSINa/PEO exhibiting higher carrier-normalized conductivity over most of the composition range. This behavior is consistent with a beneficial contribution from the hierarchical nanoscale-to-mesoscale organization of the less-compatible PSTFSINa/PEO blends, potentially through the formation of locally PEO-rich environments favorable for transport of the fraction of Na+ ions that is dissociated. In contrast, the greater polarity and compatibility of PMATFSINa with PEO predominantly enhance conductivity through increased ion dissociation. Rheological measurements reveal a similarly strong dependence on backbone chemistry: PMATFSINa-based blends exhibit the stronger mechanical response at low polyanion contents, whereas increasing polyanion concentration progressively shifts the mechanical advantage toward PSTFSINa/PEO, coincident with the emergence of its mesoscale organization. Consequently, the two polyanion chemistries follow distinct conductivity−mechanics trajectories. These results establish polyanion backbone chemistry as a molecular design parameter that acts through blend thermodynamics, thereby controlling ion dissociation and nanoscale organization and ultimately shifting the conductivity−mechanical response trade-off in single-ion polymer blend electrolytes.",
-      "matchedTopics": [
-        "Ion-conducting polymers and single-ion conductors"
-      ]
-    },
-    {
       "title": "Halide–polyanion polyhedral networks in inorganic amorphous solid electrolyte solutions for lithium-based batteries",
       "authors": "Junyi Yue, Xingyu Wang, Simeng Zhang, Jiamin Fu, Xiaoting Lin, Wanli Zhang, Han Wu, Nian Zhang, Yang Xu, Yan Liang, Changtai Zhao, Ye Zhu, Chunmeng Gu, Mingying Zhang, Songbai Han, Yuanguang Xia, Jianwen Liang, Xueliang Sun, Xiaona Li",
       "authorsCitation": "J. Yue, X. Wang, S. Zhang, J. Fu, X. Lin, W. Zhang, H. Wu, N. Zhang, Y. Xu, Y. Liang, C. Zhao, Y. Zhu, C. Gu, M. Zhang, S. Han, Y. Xia, J. Liang, X. Sun, X. Li",
@@ -268,6 +303,23 @@
       ]
     },
     {
+      "title": "Polyanion Backbone Chemistry Governs the Conductivity-Mechanical Response Trade-Off in Single-Ion Polymer Blend Electrolytes",
+      "authors": "Georgia Nikolakakou, Emmanouil Glynos",
+      "authorsCitation": "G. Nikolakakou, E. Glynos",
+      "journal": "Macromolecules",
+      "publicationDate": "2026-12-08",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "59",
+      "issue": "24",
+      "page": "13815",
+      "doi": "10.1021/acs.macromol.6c02469",
+      "link": "https://doi.org/10.1021/acs.macromol.6c02469",
+      "abstract": "Abstract Single-ion polymer electrolytes must combine efficient ion transport with sufficient mechanical response, yet these properties are often intrinsically coupled through polymer composition and segmental dynamics. Here, we investigate how polyanion backbone chemistry controls this balance in blends of low-molecular-weight poly(ethylene oxide) (PEO, Mw ≈ 0.5 kg mol−1) with two NaTFSI-based polyanions possessing chemically distinct backbones: polar poly(methacrylate) (PMATFSINa) and nonpolar polystyrene (PSTFSINa). The PMATFSINa-based blends exhibit systematically higher ionic conductivity, primarily reflecting their substantially greater degree of ion dissociation (α ≈ 0.75) compared with PSTFSINa/PEO (α ≈ 0.25). Remarkably, after accounting for the concentration of dissociated carriers and comparing the systems at an equivalent reduced temperature, the trend reverses, with PSTFSINa/PEO exhibiting higher carrier-normalized conductivity over most of the composition range. This behavior is consistent with a beneficial contribution from the hierarchical nanoscale-to-mesoscale organization of the less-compatible PSTFSINa/PEO blends, potentially through the formation of locally PEO-rich environments favorable for transport of the fraction of Na+ ions that is dissociated. In contrast, the greater polarity and compatibility of PMATFSINa with PEO predominantly enhance conductivity through increased ion dissociation. Rheological measurements reveal a similarly strong dependence on backbone chemistry: PMATFSINa-based blends exhibit the stronger mechanical response at low polyanion contents, whereas increasing polyanion concentration progressively shifts the mechanical advantage toward PSTFSINa/PEO, coincident with the emergence of its mesoscale organization. Consequently, the two polyanion chemistries follow distinct conductivity−mechanics trajectories. These results establish polyanion backbone chemistry as a molecular design parameter that acts through blend thermodynamics, thereby controlling ion dissociation and nanoscale organization and ultimately shifting the conductivity−mechanical response trade-off in single-ion polymer blend electrolytes.",
+      "matchedTopics": [
+        "Ion-conducting polymers and single-ion conductors"
+      ]
+    },
+    {
       "title": "Engineering the Coordination Capability and Molecular Orbital Energies of Cyclic Ether Electrolytes for High-Voltage Lithium-Metal Batteries",
       "authors": "Huaqing Yu, Jinyu Zhang, Yujie Ning, Zhenyu Fan, Jie Zhang, Jichi Yang, Yawen Li, Xu Liu, Yang Yang, Dubin Huang, Aijun Li, Qing Zhao",
       "authorsCitation": "H. Yu, J. Zhang, Y. Ning, Z. Fan, J. Zhang, J. Yang, Y. Li, X. Liu, Y. Yang, D. Huang, A. Li, Q. Zhao",
@@ -291,9 +343,9 @@
       "journal": "Macromolecules",
       "publicationDate": "2026-12-04",
       "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
+      "volume": "59",
+      "issue": "24",
+      "page": "13963",
       "doi": "10.1021/acs.macromol.6c02920",
       "link": "https://doi.org/10.1021/acs.macromol.6c02920",
       "abstract": "Abstract This work investigates how the mode of zwitterion incorporation affects ion transport in polyether-based single-ion-conducting polymer electrolytes (SIPEs). An orthogonal functionalization strategy was used to prepare polymers with a common polyether backbone bearing tethered trifluoromethanesulfonimide anion (TFSI−), enabling a direct comparison between copolymerized systems (PZ-X) and physically blended systems (PB-X) at equivalent zwitterion contents. Although both systems exhibited non-monotonic glass transition temperature (Tg) behavior, the PB-X series showed a more pronounced Tg reduction, consistent with stronger internal plasticization. In the PZ-X series, ionic conductivity decreased with increasing zwitterion content, whereas Tg- and Li+-concentration-normalized conductivities collapsed onto a single master curve, suggesting important contributions from segmental dynamics and carrier concentration. In contrast, the PB-X series exhibited the highest conductivity at PB-50, benefiting from enhanced segmental mobility, whereas high zwitterion loading reduced transport efficiency. Solid-state 7Li and 19F MAS NMR analyses, complemented by solution-state NMR measurements, revealed differences in the average local ionic environments, particularly between the copolymerized PZ-50 and blended PB-50. These results demonstrate that the spatial distribution and immobilization state of zwitterionic moieties are key design parameters for controlling ion transport in SIPEs.",
@@ -652,142 +704,6 @@
       "summaryZh": "新在哪里：研究将金属氢键有机框架（metal-hydrogen-bonded organic framework, M-HOF）HOF-21与碳纳米管（carbon nanotubes, CNTs）、硫组成复合正极，尝试同时利用氢键网络和铜配位位点调节多硫化物的固定与转化。\n性能：正式摘要报告，室温2 C循环500圈的平均单圈容量衰减率为0.06%；另一组−20 °C、0.5 C测试在200圈后容量保持率（capacity retention）为90.6%。温度、倍率不同，不能直接据此比较两组循环稳定性；单圈衰减率也不等于库仑效率（Coulombic efficiency）。\n怎么解释：作者认为，氢键网络（hydrogen-bonding network）有利于固定可溶性多硫化锂（lithium polysulfides），铜位点有利于硫物种转化，二者共同减轻穿梭效应（shuttle effect）。这是正式摘要提出的吸附—催化解释，尚未据正文核验两类位点各自的因果贡献。\n为什么重要：该框架为锂硫电池（lithium–sulfur battery）提供了可同时讨论物种滞留与反应动力学的结构设计；摘要未提供硫载量和电解液用量，不能据循环指标直接推断实用能量密度。",
       "summarySource": "publisher-abstract",
       "summaryGeneratedAt": "2026-11-25T23:13:12Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Steric Asymmetry‐Induced Hyperconjugation Enables Stable Anode‐Free Sodium Pouch Cells",
-      "authors": "Xijie Chen, Yixuan Xiao, Ting Ma, Shuicen Ding, Nan Li, Xinke Cui, Zhen Han, Zhen Yao, Xue Han, Weijiang Xue",
-      "authorsCitation": "X. Chen, Y. Xiao, T. Ma, S. Ding, N. Li, X. Cui, Z. Han, Z. Yao, X. Han, W. Xue",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-23",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e8348441",
-      "doi": "10.1002/anie.8348441",
-      "link": "https://doi.org/10.1002/anie.8348441",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：研究以溶剂分子的位阻不对称性（steric asymmetry）调节超共轭（hyperconjugation）和离子配位，选择1-乙氧基-2-甲氧基乙烷（1-ethoxy-2-methoxyethane, EEME）改善无负极钠电池（anode-free sodium battery）的沉积/剥离界面。\n性能：正式摘要报告，Al/C||Na4Fe3(PO4)2P2O7软包电池（pouch cell）在0.5 C下循环1600圈后容量保持率（capacity retention）为85.9%；−20 °C下容量为室温容量的98.6%。另有最高5 C的倍率表现，但不能据此认定已验证同等倍率的快充方案。\n怎么解释：作者认为，不对称乙基端增强分子局部正静电势，使六氟磷酸根（hexafluorophosphate, PF6−）保留在钠离子溶剂化结构附近，并随离子向负极关联输运，促进富氟化钠界面层（NaF-rich interphase）形成。这是摘要提出的立体电子—溶剂化机制，具体对照及各环节的因果贡献仍待正文核验。\n为什么重要：工作将溶剂结构的不对称性与界面反应物供给联系起来，为电解液分子设计提供了明确变量；它属于既定界面离子传输主题，不是锂金属体系的性能结果。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-24T23:15:26Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Solvation‐Directed Electric Double Layer Formation in Low‐Concentration Electrolytes",
-      "authors": "Yuelin Li, Zuxin Wen, Zuosu Qin, Zhe Fang, Jiang Zhou, Ning Zhang, Long Chen, Gen Chen",
-      "authorsCitation": "Y. Li, Z. Wen, Z. Qin, Z. Fang, J. Zhou, N. Zhang, L. Chen, G. Chen",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-23",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e2524176",
-      "doi": "10.1002/anie.2524176",
-      "link": "https://doi.org/10.1002/anie.2524176",
-      "abstract": "",
-      "matchedTopics": [
-        "Lithium-metal and anode-free batteries",
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：研究以阴离子的溶剂化（solvation）差异设计低浓度电解液（low-concentration electrolyte, LCE）中的电双层（electric double layer, EDL），而非依赖高盐浓度或复杂混合溶剂来稳定锂金属界面。性能：正式摘要提出混合阴离子配方改善界面稳定性，但未给出电流密度、循环寿命或容量保持率，不能据此作定量比较。怎么解释：作者认为，大体积弱配位阴离子（weakly coordinating anions）在界面提供持续电荷屏蔽，小体积强配位阴离子（strongly coordinating anions）在极化时更深入亥姆霍兹区（Helmholtz region），调节界面溶剂化与去溶剂化（desolvation）动力学；该分工是作者的机制解释，当前依据为正式摘要。为什么重要：工作把体相配位与界面离子分布联系起来，为减少盐用量的锂金属电解液设计提供思路，具体性能边界仍需正文核验。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-23T23:10:24Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Programmable Interfacial Evolution in Seawater Iodine Batteries Guided by an Electrochemical Vector‐Coupled Free‐Energy Descriptor",
-      "authors": "Jia‐Lin Yang, Jun‐Ming Cao, Han‐Hao Liu, Chang‐Yuan Dong, Yue Liu, Miao Du, Jing‐Ping Zhang, Xing‐Long Wu",
-      "authorsCitation": "J. Yang, J. Cao, H. Liu, C. Dong, Y. Liu, M. Du, J. Zhang, X. Wu",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-23",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e2419938",
-      "doi": "10.1002/anie.2419938",
-      "link": "https://doi.org/10.1002/anie.2419938",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：研究用电化学矢量—自由能描述符（electrochemical vector-coupled free-energy descriptor）描述海水碘电池（seawater iodine battery）界面的动态响应，尝试让卤素中间体（halogen intermediates）的捕获与释放随极化（polarization）变化，而非始终采用强束缚。\n性能：正式摘要展示了海水激活柔性纤维电池（seawater-activated flexible fiber battery）的水下供电应用，但未给出容量、倍率、循环次数或保持率，不能作定量性能比较。\n怎么解释：作者以含α-氨基酮（α-aminoketone）基团的界面为例，提出通过热力学门控（thermodynamic gating）调节氯配位碘物种（Cl-coordinated iodine species）的可逆捕获与释放，以平衡抑制穿梭效应（shuttle effect）和维持反应物可达性的需求。当前依据为正式摘要，尚不能独立确认描述符的预测精度或排除其他界面作用。\n为什么重要：它把界面离子调节从静态吸附转向随电化学状态变化的响应设计；其适用条件和可迁移性仍需正文及对照实验核实，不应据此宣称快充改善。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-24T23:15:26Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Data-Driven Electrolyte Design by Electrotopological State Descriptors for Na-Ion Batteries with Minimal Solid-Electrolyte Interphase Dissolution",
-      "authors": "Minfei Fei, Jingyi Xiao, Shujuan Han, Yue Li, Xujie Cheng, Hanchen Xi, Zhichao Lin, Jingyang Wang, Caterina Ducati, Manish Chhowalla, Ramachandran Vasant Kumar, Jia Zhu, Yan Jin",
-      "authorsCitation": "M. Fei, J. Xiao, S. Han, Y. Li, X. Cheng, H. Xi, Z. Lin, J. Wang, C. Ducati, M. Chhowalla, R. V. Kumar, J. Zhu, Y. Jin",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-11-23",
-      "publicationDateSource": "crossref-published-online",
-      "volume": "148",
-      "issue": "48",
-      "page": "52022",
-      "doi": "10.1021/jacs.6c12939",
-      "link": "https://doi.org/10.1021/jacs.6c12939",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：研究把钠离子电池固体电解质界面膜（solid-electrolyte interphase, SEI）的溶解量作为电解液设计目标，并从200余项描述符中筛选溶剂平均电拓扑状态指数（electrotopological state index, EState）。性能：据正式摘要，高EState配方的界面膜溶解量降至传统电解液的6%；硬碳/NaMn0.33Fe0.33Ni0.33O2全电池在1000次循环中平均库仑效率（Coulombic efficiency）为99.98%。该数值不是容量保持率，摘要也未给出对应倍率。怎么解释：EState与溶解量呈较强相关，减少界面膜溶解有助于降低钠库存和电解液的持续消耗；描述符相关性本身不证明唯一因果机制。为什么重要：它将界面膜稳定性转化为可筛选的电解液设计指标，但尚不能据摘要判断快充能力或不同配方间的普适性。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-23T23:10:24Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Contouring mitigates voiding at the lithium/ceramic electrolyte interface on discharging solid-state batteries",
-      "authors": "Shengming Zhang, Bingkun Hu, Dominic L. R. Melvin, Dominic Spencer-Jolly, Xiangwen Gao, Longlong Wang, Lechen Yang, Charles W. Monroe, Peter G. Bruce",
-      "authorsCitation": "S. Zhang, B. Hu, D. L. R. Melvin, D. Spencer-Jolly, X. Gao, L. Wang, L. Yang, C. W. Monroe, P. G. Bruce",
-      "journal": "Nature Energy",
-      "publicationDate": "2026-11-23",
-      "publicationDateSource": "publisher-online",
-      "volume": "11",
-      "issue": "12",
-      "page": "1747",
-      "doi": "10.1038/s41560-026-02172-w",
-      "link": "https://doi.org/10.1038/s41560-026-02172-w",
-      "abstract": "",
-      "matchedTopics": [
-        "Solid-state batteries",
-        "Lithium-metal and anode-free batteries",
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：研究把锂金属（lithium metal）/Li6PS5Cl固态电解质（solid electrolyte）的接触面制成微米尺度蛋盒状起伏，以界面几何缓解放电剥锂（lithium stripping）时的接触损失。性能：在2 MPa、30 °C下，界面空洞（interfacial voids）开始出现对应的放电电流密度由0.2提高至2 mA cm−2；脉冲放电在30 °C可达3 mA cm−2、60 °C可达8 mA cm−2而不发生电池失效，薄电解质全电池也保留优势。怎么解释：作者将改善归因于起伏界面对局部电流与力学接触的调节，抑制空洞长大及电压极化；并非完全消除空洞。为什么重要：它提供了应对实际车辆动态放电负载的界面设计方法，但这些结果不能直接外推为同等幅度的快充提升。",
-      "summarySource": "publisher",
-      "summaryGeneratedAt": "2026-11-23T23:10:24Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Dominic L. R. Melvin",
-        "Peter G. Bruce"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-24"
-    },
-    {
-      "title": "An Adsorption‐Driven Solvophobic Interface for Stable Lithium‐Rich Manganese‐Based Lithium Metal Batteries",
-      "authors": "ShanBin Goh, Wen‐hui Hou, Yingchun Xia, Qian Chen, Yang Lu, Jiahong Chen, ChangJian Li, Gang Su, Peng Zhang, Xiao Ma, Yu Ou, Yongji Gong, Kai Liu",
-      "authorsCitation": "S. Goh, W. Hou, Y. Xia, Q. Chen, Y. Lu, J. Chen, C. Li, G. Su, P. Zhang, X. Ma, Y. Ou, Y. Gong, K. Liu",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-23",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e8799990",
-      "doi": "10.1002/anie.8799990",
-      "link": "https://doi.org/10.1002/anie.8799990",
-      "abstract": "",
-      "matchedTopics": [
-        "Lithium-metal and anode-free batteries",
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：以全氟丁烷磺酰氟（perfluorobutanesulfonyl fluoride, NfF）添加剂调节富锂锰基氧化物（lithium-rich manganese-based oxide, LRMO）正极界面，将表面吸附与疏溶剂界面层（solvophobic interphase）结合，而不只改变正极体相结构。\n性能：正式摘要报告，Li||LRMO扣式电池（coin cell）在3 C下循环超过1000圈，但未给出这一测试的终点容量保持率；另一个1.2 Ah软包电池（pouch cell）在4.8 V下循环50圈后容量保持率（capacity retention）为88%，两组结果不能合并为同一器件的表现。\n怎么解释：作者提出，磺酰氟基团（sulfonyl fluoride group）优先锚定暴露的过渡金属位点，含氟链减少自由溶剂接近表面，从而抑制电解液氧化、金属溶解及其向锂金属负极迁移。这是正式摘要中的机制解释，尚未据正文独立核验各作用的因果贡献。\n为什么重要：工作将高电压界面稳定性联系到添加剂的吸附位置和溶剂可达性，为界面分子设计提供了可检验的路径；长循环扣式结果不能直接等同于软包寿命。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-24T23:15:26Z",
       "summaryPromptVersion": 2
     }
   ],
