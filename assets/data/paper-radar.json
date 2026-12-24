@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:27:54Z",
+  "generatedAt": "2026-12-24T02:45:05Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -202,9 +202,9 @@
       "journal": "Journal of the American Chemical Society",
       "publicationDate": "2026-12-13",
       "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
+      "volume": "148",
+      "issue": "50",
+      "page": "54613",
       "doi": "10.1021/jacs.6c16673",
       "link": "https://doi.org/10.1021/jacs.6c16673",
       "abstract": "Abstract The solid–electrolyte interphase (SEI) in lithium (Li) metal batteries is closely tied to the Li+ solvation shell, yet solvation structures are commonly treated as static ensembles, and diluents in localized high-concentration electrolytes (LHCEs) are assumed to be noncoordinating additives that remain outside the Li+ solvation shell. Here, we report an electrolyte in which neither assumption holds. In a fluorinated ether electrolyte, bis(2,2,2-trifluoroethyl) ether (BTFE), an archetypal diluent, enters the Li+ primary solvation shell as a weakly bound and rapidly exchanging ligand, likely serving as a structurally noninnocent coordination. This coordination strengthens Li+–FSI– pairing while keeping the shell labile: ion aggregates continuously assemble and dissociate instead of forming stagnant networks, unlike the segregated, long-lived aggregates of a diluent-based LHCE. First-principles-parametrized polarizable molecular dynamics simulations, benchmarked against species-resolved transport measurements and extended to electrified interfaces under applied bias, show that this labile, anion-enriched environment persists inside the electric double layer and sustains FSI– delivery to the electrode. Extensive anion reduction follows on Li metal, generating thin and dense interphases on both the Li anode and the LiNi0.8Co0.1Mn0.1O2 cathode, suppressing inactive Li and enabling stable cycling in pouch cells (97.86% capacity retention over 100 cycles). Ligand lability therefore emerges, alongside solvation structure, as a determinant of interphase chemistry and as a practical criterion for cosolvent selection.",
@@ -284,25 +284,6 @@
       ]
     },
     {
-      "title": "Decoupled Kinetics Enables Ion Differential Transport for Conductivity-Compensated Quasi Single-Ion Conduction in Solid-State Lithium Metal Batteries",
-      "authors": "Qingying Li, Yihan Xie, Yihang Nie, Haoyang Xiong, Shibin Li, Guo Feng, Longjie He, Jiawen Chen, Dan Luo, Qianyi Ma, Xin Wang, Zhongwei Chen",
-      "authorsCitation": "Q. Li, Y. Xie, Y. Nie, H. Xiong, S. Li, G. Feng, L. He, J. Chen, D. Luo, Q. Ma, X. Wang, Z. Chen",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-12-09",
-      "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
-      "doi": "10.1021/jacs.6c18808",
-      "link": "https://doi.org/10.1021/jacs.6c18808",
-      "abstract": "Abstract Single-ion conducting polymer electrolytes are promising for solid-state batteries because of their facile processability and low cost, but remain limited by the trade-off between transference number and ionic conductivity. Herein, we propose an ion differential transport paradigm that integrates supramolecular organic cages (SOCs) into polymer electrolytes to enable fast and reliable ion-transfer kinetics in solid-state lithium metal batteries. Cage assembly induces conformational reorganization of the cyclic supramolecular framework, creating coordination sites for Li+ hopping. Meanwhile, the newly formed cavity restricts TFSI– migration through host–guest interactions. Accelerating Li+ via decoupled kinetics effectively compensates for the conductivity loss typically caused by anion confinement. The resulting electrolyte achieves a high Li+ transference number (0.892), superior ionic conductivity (1.135 mS cm–1) and expanded voltage window up to 5.03 V. When paired with a LiNi0.8Mn0.1Co0.1O2 cathode and cycled at a cutoff voltage of 4.5 V, the cells exhibit an outstanding cycle life of over 600 cycles. Even at an N/P ratio of 0.9, the 431.04 Wh kg–1 pouch cell cycles stably for over 5 months, offering a promising route toward high energy density solid state batteries.",
-      "matchedTopics": [
-        "Ion-conducting polymers and single-ion conductors",
-        "Solid-state batteries",
-        "Lithium-metal and anode-free batteries"
-      ]
-    },
-    {
       "title": "Polyanion Backbone Chemistry Governs the Conductivity-Mechanical Response Trade-Off in Single-Ion Polymer Blend Electrolytes",
       "authors": "Georgia Nikolakakou, Emmanouil Glynos",
       "authorsCitation": "G. Nikolakakou, E. Glynos",
@@ -317,6 +298,25 @@
       "abstract": "Abstract Single-ion polymer electrolytes must combine efficient ion transport with sufficient mechanical response, yet these properties are often intrinsically coupled through polymer composition and segmental dynamics. Here, we investigate how polyanion backbone chemistry controls this balance in blends of low-molecular-weight poly(ethylene oxide) (PEO, Mw ≈ 0.5 kg mol−1) with two NaTFSI-based polyanions possessing chemically distinct backbones: polar poly(methacrylate) (PMATFSINa) and nonpolar polystyrene (PSTFSINa). The PMATFSINa-based blends exhibit systematically higher ionic conductivity, primarily reflecting their substantially greater degree of ion dissociation (α ≈ 0.75) compared with PSTFSINa/PEO (α ≈ 0.25). Remarkably, after accounting for the concentration of dissociated carriers and comparing the systems at an equivalent reduced temperature, the trend reverses, with PSTFSINa/PEO exhibiting higher carrier-normalized conductivity over most of the composition range. This behavior is consistent with a beneficial contribution from the hierarchical nanoscale-to-mesoscale organization of the less-compatible PSTFSINa/PEO blends, potentially through the formation of locally PEO-rich environments favorable for transport of the fraction of Na+ ions that is dissociated. In contrast, the greater polarity and compatibility of PMATFSINa with PEO predominantly enhance conductivity through increased ion dissociation. Rheological measurements reveal a similarly strong dependence on backbone chemistry: PMATFSINa-based blends exhibit the stronger mechanical response at low polyanion contents, whereas increasing polyanion concentration progressively shifts the mechanical advantage toward PSTFSINa/PEO, coincident with the emergence of its mesoscale organization. Consequently, the two polyanion chemistries follow distinct conductivity−mechanics trajectories. These results establish polyanion backbone chemistry as a molecular design parameter that acts through blend thermodynamics, thereby controlling ion dissociation and nanoscale organization and ultimately shifting the conductivity−mechanical response trade-off in single-ion polymer blend electrolytes.",
       "matchedTopics": [
         "Ion-conducting polymers and single-ion conductors"
+      ]
+    },
+    {
+      "title": "Decoupled Kinetics Enables Ion Differential Transport for Conductivity-Compensated Quasi Single-Ion Conduction in Solid-State Lithium Metal Batteries",
+      "authors": "Qingying Li, Yihan Xie, Yihang Nie, Haoyang Xiong, Shibin Li, Guo Feng, Longjie He, Jiawen Chen, Dan Luo, Qianyi Ma, Xin Wang, Zhongwei Chen",
+      "authorsCitation": "Q. Li, Y. Xie, Y. Nie, H. Xiong, S. Li, G. Feng, L. He, J. Chen, D. Luo, Q. Ma, X. Wang, Z. Chen",
+      "journal": "Journal of the American Chemical Society",
+      "publicationDate": "2026-12-08",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "148",
+      "issue": "50",
+      "page": "54898",
+      "doi": "10.1021/jacs.6c18808",
+      "link": "https://doi.org/10.1021/jacs.6c18808",
+      "abstract": "Abstract Single-ion conducting polymer electrolytes are promising for solid-state batteries because of their facile processability and low cost, but remain limited by the trade-off between transference number and ionic conductivity. Herein, we propose an ion differential transport paradigm that integrates supramolecular organic cages (SOCs) into polymer electrolytes to enable fast and reliable ion-transfer kinetics in solid-state lithium metal batteries. Cage assembly induces conformational reorganization of the cyclic supramolecular framework, creating coordination sites for Li+ hopping. Meanwhile, the newly formed cavity restricts TFSI– migration through host–guest interactions. Accelerating Li+ via decoupled kinetics effectively compensates for the conductivity loss typically caused by anion confinement. The resulting electrolyte achieves a high Li+ transference number (0.892), superior ionic conductivity (1.135 mS cm–1) and expanded voltage window up to 5.03 V. When paired with a LiNi0.8Mn0.1Co0.1O2 cathode and cycled at a cutoff voltage of 4.5 V, the cells exhibit an outstanding cycle life of over 600 cycles. Even at an N/P ratio of 0.9, the 431.04 Wh kg–1 pouch cell cycles stably for over 5 months, offering a promising route toward high energy density solid state batteries.",
+      "matchedTopics": [
+        "Ion-conducting polymers and single-ion conductors",
+        "Solid-state batteries",
+        "Lithium-metal and anode-free batteries"
       ]
     },
     {
@@ -606,9 +606,9 @@
       "journal": "Journal of the American Chemical Society",
       "publicationDate": "2026-11-25",
       "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
+      "volume": "148",
+      "issue": "50",
+      "page": "54688",
       "doi": "10.1021/jacs.6c17386",
       "link": "https://doi.org/10.1021/jacs.6c17386",
       "abstract": "",
@@ -661,49 +661,6 @@
       "summaryZh": "新在哪里：聚合物人工界面膜在局部高浓度电解液（localized high-concentration electrolyte, LHCE）中可能因吸溶剂而溶胀，反而破坏原有富阴离子环境；研究把固定咪唑鎓阳离子（tethered imidazolium cation）的阴离子锚定作用与长脂肪侧链的抗溶胀作用结合，分别处理局部组成和膜层稳定性。\n性能：摘要报告膜层杨氏模量（Young’s modulus）为5.0–10.5 GPa、锂离子迁移数（Li-ion transference number）为0.94；锂/铜电池实现480圈、平均库仑效率（Coulombic efficiency）99.5%，锂/高镍正极电池约900圈后容量保持率为80%。摘要未列出对应的面容量、电解液用量和完整倍率条件，不宜直接外推为实用软包寿命。\n怎么解释：作者提出，阴离子锚定维持界面富阴离子环境，疏溶剂侧链减少竞争性溶剂化和溶胀，并促进富氟化锂/氧化锂（lithium fluoride/lithium oxide, LiF/Li₂O）的固态电解质界面膜（solid electrolyte interphase, SEI）形成；机制重点是让保护层在液态电解液中持续工作，而非单纯提高刚度。\n为什么重要：研究指出人工界面膜必须与实际电解液的溶剂化环境共同设计；聚合物膜及较高迁移数并不意味着体系已成为单离子体相电解质或全固态电池。",
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-26T23:03:58Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Stress‐Modulated Ionic Transport Limits Composite Cathode Kinetics in Solid‐State Batteries",
-      "authors": "Hung Q. Nguyen, Johannes Hörmann, Benjamin A. D. Williamson, Mikael Kanedal, Juraj Todt, Filip Maletić, Simon Erker, Günther J. Redhammer, Norbert Schell, Jozef Keckes, Arnulf Latz, Timo Danner, Daniel Rettenwander",
-      "authorsCitation": "H. Q. Nguyen, J. Hörmann, B. A. D. Williamson, M. Kanedal, J. Todt, F. Maletić, S. Erker, G. J. Redhammer, N. Schell, J. Keckes, A. Latz, T. Danner, D. Rettenwander",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-24",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e4734767",
-      "doi": "10.1002/anie.4734767",
-      "link": "https://doi.org/10.1002/anie.4734767",
-      "abstract": "",
-      "matchedTopics": [
-        "Solid-state batteries",
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：研究把厚复合正极（composite cathode）的反应不均匀性，与循环中电子和离子输运限制的动态切换联系起来，关注为何充、放电时的反应前沿会反向传播。\n性能：正式摘要未报告电池比能量、循环寿命或倍率提升。接触力学模型（contact-mechanics model）预测，在高活性物质载量、颗粒间距减小时，应力场对离子输运的抑制可能超过一个数量级；这是模型结果，不是普适的实测电导率下降十倍。\n怎么解释：作者结合工况原位深度分辨衍射（operando depth-resolved diffraction）与多尺度模拟（multiscale simulations），将颗粒体积变化和界面脱层（interfacial delamination）导致的电子连通性损失，与固态电解质中受应力影响的离子迁移区分开来；后者的强弱取决于迁移活化体积（activation volume）和弹性性质。当前依据为正式摘要，尚未独立核验模型参数及其适用范围。\n为什么重要：提高正极载量和压实程度，不一定同时改善两类传输。该工作提示，应把电解质的压力敏感性与形变适应能力纳入厚电极设计，而不只比较无应力条件下的离子电导率。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-25T23:13:12Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "A Novel Metal‐Hydrogen‐Bonded Organic Framework (M‐HOF) Cathode Material for High‐Performance Lithium–Sulfur Batteries",
-      "authors": "Yong Cao, Kaiyuan Ge, Meng Zhang, Rongzheng Li, Jiazhu Guan, Yu Liu, Yuchen Jiang, Wenping Liu, Yajuan Zhou, Lin Chen, Zhenfeng Li, Xiaoyi Li, Liaoyun Zhang",
-      "authorsCitation": "Y. Cao, K. Ge, M. Zhang, R. Li, J. Guan, Y. Liu, Y. Jiang, W. Liu, Y. Zhou, L. Chen, Z. Li, X. Li, L. Zhang",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-24",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e1182005",
-      "doi": "10.1002/anie.1182005",
-      "link": "https://doi.org/10.1002/anie.1182005",
-      "abstract": "",
-      "matchedTopics": [
-        "Lithium-metal and anode-free batteries"
-      ],
-      "summaryZh": "新在哪里：研究将金属氢键有机框架（metal-hydrogen-bonded organic framework, M-HOF）HOF-21与碳纳米管（carbon nanotubes, CNTs）、硫组成复合正极，尝试同时利用氢键网络和铜配位位点调节多硫化物的固定与转化。\n性能：正式摘要报告，室温2 C循环500圈的平均单圈容量衰减率为0.06%；另一组−20 °C、0.5 C测试在200圈后容量保持率（capacity retention）为90.6%。温度、倍率不同，不能直接据此比较两组循环稳定性；单圈衰减率也不等于库仑效率（Coulombic efficiency）。\n怎么解释：作者认为，氢键网络（hydrogen-bonding network）有利于固定可溶性多硫化锂（lithium polysulfides），铜位点有利于硫物种转化，二者共同减轻穿梭效应（shuttle effect）。这是正式摘要提出的吸附—催化解释，尚未据正文核验两类位点各自的因果贡献。\n为什么重要：该框架为锂硫电池（lithium–sulfur battery）提供了可同时讨论物种滞留与反应动力学的结构设计；摘要未提供硫载量和电解液用量，不能据循环指标直接推断实用能量密度。",
-      "summarySource": "publisher-abstract",
-      "summaryGeneratedAt": "2026-11-25T23:13:12Z",
       "summaryPromptVersion": 2
     }
   ],
