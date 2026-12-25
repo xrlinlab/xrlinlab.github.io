@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:45:05Z",
+  "generatedAt": "2026-12-25T02:38:29Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -22,6 +22,42 @@
     "Nature Sustainability"
   ],
   "papers": [
+    {
+      "title": "An Oxide Solid Electrolyte with Exposed Li-Rich Active Surfaces and a Low Elastic Modulus",
+      "authors": "Junchao Chen, Songyi Han, Xinxin Zhu, Gaofeng Du, Hui Feng, Huiqiao Li, Qi Zhang, Yuanhang Guo, Zhengyang Zhou, Youwei Wang, Lei Zhu, Weiping Tang, Jun Lu",
+      "authorsCitation": "J. Chen, S. Han, X. Zhu, G. Du, H. Feng, H. Li, Q. Zhang, Y. Guo, Z. Zhou, Y. Wang, L. Zhu, W. Tang, J. Lu",
+      "journal": "Journal of the American Chemical Society",
+      "publicationDate": "2026-12-24",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1021/jacs.6c13022",
+      "link": "https://doi.org/10.1021/jacs.6c13022",
+      "abstract": "Abstract The inherent rigidity of oxide solid electrolytes (OSEs) leads to poor interfacial contact with other solid components, hindering the feasibility of OSE-based all-solid-state batteries (ASSBs). Here we address the rigidity limitation by engineering a Li3La(PO4)2 (LLPO) OSE with predominantly exposed Li-rich active surfaces. The (101̅) Li-rich surfaces promote interparticle fusion at contact regions through surface-energy-minimization, enabling easy compaction to achieve a high relative density of 91.1% under cold-compression. Meanwhile, fusion along the Li-rich grain boundaries generates Li dislocations, which lower the elastic modulus of the compacted pellets to 21 GPa, comparable to those of sulfide- and halide-based solid electrolytes. These (101̅) surfaces also decrease the interfacial impedance upon direct contact with multiple cathodes and promote uniform Li plating at the Li metal anode. The practical viability of LLPO is further validated by ASSBs with stable cycling at high areal capacities, including LiNi0.8Co0.1Mn0.1O2|LLPO|Li for 300 cycles at 3.1 mAh cm–2 and LiFePO4|LLPO|Li for 300 cycles at 2.5 mAh cm–2, together with a LiNi0.8Co0.1Mn0.1O2|LLPO|Si/C all-solid-state pouch cell that sustains stable cycling at 4.5 mAh cm–2 under a low stacking pressure of 1.7 MPa. This work provides new insights into addressing the intrinsic rigidity issue of OSEs.",
+      "matchedTopics": [
+        "Solid-state batteries"
+      ]
+    },
+    {
+      "title": "Supramolecular Anion Recognition Coupled With Solvation Topology Enables Self‐Healing Sulfide‐Based Solid‐State Lithium Metal Batteries",
+      "authors": "Long‐Xin Zhang, Zhen‐Yi Gu, Yang Su, Xiao‐Tong Wang, Yu‐Xuan Xiao, Xinlu Wang, Xiangting Dong, Jinxian Wang, Xing‐Long Wu",
+      "authorsCitation": "L. Zhang, Z. Gu, Y. Su, X. Wang, Y. Xiao, X. Wang, X. Dong, J. Wang, X. Wu",
+      "journal": "Angewandte Chemie International Edition",
+      "publicationDate": "2026-12-23",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "eanie.6833307",
+      "doi": "10.1002/anie.6833307",
+      "link": "https://doi.org/10.1002/anie.6833307",
+      "abstract": "ABSTRACT The interfacial instability of sulfide‐based solid‐state lithium metal batteries arises from the coupled challenges. Here we propose a supramolecular anion recognition and solvation topology coupling strategy to construct a hierarchical ternary composite electrolyte composed of a rigid Li 6 PS 5 Cl framework, a flexible calix@PANI supramolecular anion sieve, and a TTE/DME localized high‐concentration electrolyte. The calix@PANI fills the LPSC voids and acts as a supramolecular anion sieve. It selectively recognizes DFOB − and TFSI − through its cavity, ultimately forming a transport bridge that is highly selective for Li+ . As a weakly coordinating diluent, TTE weakens the solvation coordination of DME toward Li+ , driving the reconstruction from solvent‐separated ion pairs to anion‐dominated ionic aggregates. The enriched DFOB − generates boron‐centered active species at the interface, triggering in situ free radical polymerization and constructing a boron‐rich cross‐linked network. This interphase, synergizing with the dynamic coordination of the flexible supramolecular bridge, imparts self‐healing capability to the system. The resulting electrolyte achieves an ionic conductivity of 1.009 × 10 −3 S cm −1 . Symmetric cells cycle stably for over 14 000 h, and full cells retain 94.4% capacity after 240 cycles at 0.1C. Supramolecular anion recognition coupled with solvation topology enables ion‐selective conduction and self‐healing protection in sulfide solid‐state batteries.",
+      "matchedTopics": [
+        "Solid-state batteries",
+        "Lithium-metal and anode-free batteries",
+        "Fast charging and interfacial ion transport"
+      ]
+    },
     {
       "title": "Potential-Responsive Electric Double Layers through Coupled Ion Transport and Interfacial Organization in Lithium–Metal Batteries",
       "authors": "Yifeng An, Chi Fang, Wenchao Hu, Hsingkai Chu, Zhenrong Mai, Yang Yang, Weiheng Xu, Jiaxin Zheng, Chang-Xin Zhao, Yatao Liu, Ruqiang Zou",
@@ -556,112 +592,6 @@
       ],
       "correspondingAuthorSource": "publisher",
       "correspondingAuthorVerifiedAt": "2026-11-30"
-    },
-    {
-      "title": "Tailoring the Na+ Transport Microenvironment With an Anion‐Capturing Interface Enables Low‐Temperature, Fast‐Charging Sodium‐Ion Batteries",
-      "authors": "Anran Shi, Shenglu Geng, Liang Deng, Shengwei Dong, Yan Zhang, Yudong Li, Shuaifeng Lou",
-      "authorsCitation": "A. Shi, S. Geng, L. Deng, S. Dong, Y. Zhang, Y. Li, S. Lou",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-25",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e6393193",
-      "doi": "10.1002/anie.6393193",
-      "link": "https://doi.org/10.1002/anie.6393193",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：针对低温硬碳钠离子电池（hard-carbon sodium-ion battery）中钠离子去溶剂化（Na⁺ desolvation）及跨界面迁移缓慢的问题，利用富磷界面捕获阴离子，调节电极附近的局部电解液环境，而非仅改变体相电解液。\n性能：改性硬碳在−30 °C、0.5 A g⁻¹下报告183.6 mAh g⁻¹；另一个软包电池测试在2 C循环1000圈后容量保持率为90.2%。摘要还报告软包可在−40 °C运行，但未给出该温度的完整容量和寿命，不能把2 C、1000圈与−40 °C合并为同一测试。\n怎么解释：作者将性能改善归于磷酸盐促进内亥姆霍兹面（inner Helmholtz plane, IHP）附近阴离子富集、较均匀的无机固态电解质界面膜（solid electrolyte interphase, SEI）形成，以及界面电场和较低的钠离子迁移能垒；这些是摘要和出版社导览支持的解释，具体证据强度仍需正文核查。\n为什么重要：研究将低温快充的调控位置落实到硬碳/电解液界面，提示低温性能不能仅由体相离子电导率判断；它属于界面离子输运研究，并非固态钠电池。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-26T23:03:58Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Localization of micron-scale lithium polysulfide-rich phases causes anode heterogeneity in lean-electrolyte lithium–sulfur batteries",
-      "authors": "Sejin Kim, Ilju Kim, Jeesoo Park, Cinthya Paulina, Yewon Shin, Dongwoo Kim, Sungwoong Chung, Changhoon Park, Jaewoong Han, Ji Hun Kim, Byung-Kwan Cho, Seong-Hyo Park, Ki-Hyun Kim, Chang Hoon Lee, Kwonnam Sohn, Hyeokjin Kwon, Hee-Tak Kim",
-      "authorsCitation": "S. Kim, I. Kim, J. Park, C. Paulina, Y. Shin, D. Kim, S. Chung, C. Park, J. Han, J. H. Kim, B.-K. Cho, S.-H. Park, K.-H. Kim, C. H. Lee, K. Sohn, H. Kwon, H.-T. Kim",
-      "journal": "Joule",
-      "publicationDate": "2026-11-25",
-      "publicationDateSource": "crossref-registration",
-      "volume": "",
-      "issue": "",
-      "page": "102747",
-      "doi": "10.1016/j.joule.2026.102747",
-      "link": "https://doi.org/10.1016/j.joule.2026.102747",
-      "abstract": "",
-      "matchedTopics": [
-        "Lithium-metal and anode-free batteries"
-      ],
-      "summaryZh": "【title-only｜仅依据正式版标题】新在哪里：题名聚焦贫电解液锂硫电池（lean-electrolyte lithium–sulfur battery）中富多硫化锂相（lithium polysulfide-rich phase）的微米尺度空间分布，以及它与负极反应不均匀性的联系；具体科学增量尚待正式内容核实。\n性能：未取得可核验的正式版摘要或正文，不能报告电流密度、电解液用量、效率或循环寿命。\n怎么解释：标题不足以确定界面组成、主导机制或支持因果关系的证据。已发现较早的同题预印本，但正式版作者名单有变化，不能未经核对直接移用其机制或数据。\n为什么重要：这一问题涉及溶解物种的空间分布如何影响锂负极反应，但目前不能据题名判断具体结论及适用条件。",
-      "summarySource": "title-only",
-      "summaryGeneratedAt": "2026-11-25T23:13:12Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Dynamic Li+/Na+-Exchanging Interphase Stabilizes High-Voltage Ni-Rich Cathodes for 557 Wh kg–1 Lithium Batteries",
-      "authors": "Wenjie Niu, Ning Zhao, Zizhuo Liang, Pengfei Yu, Zhangquan Peng, Guangmin Zhou, Xiangxin Guo",
-      "authorsCitation": "W. Niu, N. Zhao, Z. Liang, P. Yu, Z. Peng, G. Zhou, X. Guo",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-11-25",
-      "publicationDateSource": "crossref-published-online",
-      "volume": "148",
-      "issue": "50",
-      "page": "54688",
-      "doi": "10.1021/jacs.6c17386",
-      "link": "https://doi.org/10.1021/jacs.6c17386",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：研究给富镍正极（Ni-rich positive electrode）NCM811包覆钠基固态电解质（sodium-based solid electrolyte）Na3Zr2Si2PO12（NZSP），利用循环中的锂/钠离子交换（Li+/Na+ exchange）同时改变界面层与正极晶格，而非仅依赖静态隔离膜。\n性能：正式摘要分别报告，改性正极在4.7 V循环511圈后保持80%容量；另一个4 Ah软包电池（pouch cell）实现557 Wh kg−1，并在118圈后保持80.5%。摘要未明确比能量（specific energy）的质量统计口径，也不能将前一组的电压、循环次数直接套用于后一组。\n怎么解释：作者提出，NZSP转变为快速传导锂离子的LixNa3−xZr2Si2PO12界面层（L-NZSP interphase），抑制表面寄生反应；交换释放的钠离子进入NCM811晶格，起到层状结构支撑作用，减轻氧损失与结构退化。当前依据为正式摘要，尚未独立核验界面保护和体相强化各自的因果贡献。\n为什么重要：它把离子交换设计为同时调节表面传输与体相稳定的过程；有固态电解质涂层不等于整颗电池为全固态电池，也不能仅据高比能量结果推断快充能力。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-25T23:13:12Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Cross-Linked Halide Networks for Lithium Superionic Conduction",
-      "authors": "Shuaika Liang, Feilong Wang, Wen Tang, Fiaz Hussain, Jo-chi Tseng, Zhepu Shi, Fucheng Ren, Jiuwei Lei, Hailun Jin, Chunlei Zhao, Haochang Zhang, Ying Li, Jianhui Wang, Tiancai Ren, Wenyu Huang, Fangyan Xie, Chunyin Zhou, Yu-Cheng Shao, Hirofumi Ishii, Weihan Li, Wen Yin, Zifeng Ma, Yusheng Zhao, Shuo Wang, Xueliang Sun, Wei Xia",
-      "authorsCitation": "S. Liang, F. Wang, W. Tang, F. Hussain, J.-C. Tseng, Z. Shi, F. Ren, J. Lei, H. Jin, C. Zhao, H. Zhang, Y. Li, J. Wang, T. Ren, W. Huang, F. Xie, C. Zhou, Y.-C. Shao, H. Ishii, W. Li, W. Yin, Z. Ma, Y. Zhao, S. Wang, X. Sun, W. Xia",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-11-25",
-      "publicationDateSource": "crossref-published-online",
-      "volume": "148",
-      "issue": "48",
-      "page": "51959",
-      "doi": "10.1021/jacs.6c10351",
-      "link": "https://doi.org/10.1021/jacs.6c10351",
-      "abstract": "",
-      "matchedTopics": [
-        "Solid-state batteries"
-      ],
-      "summaryZh": "新在哪里：研究不只调节卤化物中的氧含量，而是区分桥氧（bridging oxygen, BO）与非桥氧（nonbridging oxygen, NBO），以多阴离子辅助的无机网络交联（polyanion-assisted inorganic cross-linking）调节局部配位；这里不是有机聚合物交联。\n性能：正式摘要报告，磷酸根交联的ZrClx网络在30 °C的离子电导率（ionic conductivity）最高为2.8 × 10−3 S cm−1；经5%相对湿度（relative humidity, RH）暴露12小时后仍高于10−3 S cm−1。5% RH是低湿条件，不能等同于常湿空气稳定。摘要未给出全电池的定量寿命或能量密度。\n怎么解释：作者认为，未受控引氧会形成对锂离子迁移不利的非桥氧；多阴离子有利于增加桥氧配位并减少非桥氧，形成利于离子贯通的无序网络。该解释来自正式摘要，氧配位比例与其他结构变化的独立作用仍需正文及对照核验。\n为什么重要：工作将“加多少氧”进一步细化为“氧如何连接”，为卤化物固态电解质（halide solid electrolyte）设计提供了结构判据；不能据低湿暴露测试直接宣称已解决空气加工问题。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-25T23:13:12Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Anion‐Anchoring, Anti‐Swelling Polymer Interphase Enables Durable Lithium Metal Anodes in Localized High‐Concentration Electrolytes",
-      "authors": "Dazhuang Wang, Zhuangzhuang Cui, Jiasen Guo, Yuanyi Wang, Digen Ruan, Jun Ma, Zhihao Ma, Liang Li, Jiajia Fan, Zihong Wang, Qingshun Nian, Bingqing Xiong, Jiacheng Yang, Xuan Luo, Junhao Jiang, Yuan Li, Xiaodi Ren",
-      "authorsCitation": "D. Wang, Z. Cui, J. Guo, Y. Wang, D. Ruan, J. Ma, Z. Ma, L. Li, J. Fan, Z. Wang, Q. Nian, B. Xiong, J. Yang, X. Luo, J. Jiang, Y. Li, X. Ren",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-25",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e5054548",
-      "doi": "10.1002/anie.5054548",
-      "link": "https://doi.org/10.1002/anie.5054548",
-      "abstract": "",
-      "matchedTopics": [
-        "Lithium-metal and anode-free batteries",
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：聚合物人工界面膜在局部高浓度电解液（localized high-concentration electrolyte, LHCE）中可能因吸溶剂而溶胀，反而破坏原有富阴离子环境；研究把固定咪唑鎓阳离子（tethered imidazolium cation）的阴离子锚定作用与长脂肪侧链的抗溶胀作用结合，分别处理局部组成和膜层稳定性。\n性能：摘要报告膜层杨氏模量（Young’s modulus）为5.0–10.5 GPa、锂离子迁移数（Li-ion transference number）为0.94；锂/铜电池实现480圈、平均库仑效率（Coulombic efficiency）99.5%，锂/高镍正极电池约900圈后容量保持率为80%。摘要未列出对应的面容量、电解液用量和完整倍率条件，不宜直接外推为实用软包寿命。\n怎么解释：作者提出，阴离子锚定维持界面富阴离子环境，疏溶剂侧链减少竞争性溶剂化和溶胀，并促进富氟化锂/氧化锂（lithium fluoride/lithium oxide, LiF/Li₂O）的固态电解质界面膜（solid electrolyte interphase, SEI）形成；机制重点是让保护层在液态电解液中持续工作，而非单纯提高刚度。\n为什么重要：研究指出人工界面膜必须与实际电解液的溶剂化环境共同设计；聚合物膜及较高迁移数并不意味着体系已成为单离子体相电解质或全固态电池。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-26T23:03:58Z",
-      "summaryPromptVersion": 2
     }
   ],
   "source": "Crossref",
