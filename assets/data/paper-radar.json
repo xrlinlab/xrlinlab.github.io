@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:38:29Z",
+  "generatedAt": "2026-12-26T02:23:33Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -22,6 +22,45 @@
     "Nature Sustainability"
   ],
   "papers": [
+    {
+      "title": "Localized‐High‐Concentration Solid Polymer Electrolytes Enabled by an Amphoteric Ionic Ligand for Fast‐Charging Solid‐State Lithium Metal Batteries",
+      "authors": "Jian Gao, Congying Song, Ailing Jiang, Zhongqiang Wang, Huang Xiao, Wenjing Zhang, Min Liu, Cong Tian, Qiang Yan, Fang Li, Guoxing Li",
+      "authorsCitation": "J. Gao, C. Song, A. Jiang, Z. Wang, H. Xiao, W. Zhang, M. Liu, C. Tian, Q. Yan, F. Li, G. Li",
+      "journal": "Angewandte Chemie International Edition",
+      "publicationDate": "2026-12-24",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "eanie.9510340",
+      "doi": "10.1002/anie.9510340",
+      "link": "https://doi.org/10.1002/anie.9510340",
+      "abstract": "ABSTRACT The application of poly(ethylene oxide)‐based solid polymer electrolytes (PEO‐based SPEs) is hindered by sluggish lithium‐ion (Li+ ) transport and low Li+ transference number, arising from strong Li+ ‐ether oxygen (EO(O)) coordination and insufficient lithium (Li) salt dissociation. Here, we propose an amphoteric ionic ligand capable of simultaneously modulating the coordination environments of both cations and anions and creating localized high‐concentration micro‐domains (LHCMs) to enable efficient Li+ transport. As a proof‐of‐concept, a perfluorinated covalent triazine framework (CTF‐TF) featuring alternating tetrafluorobenzene and triazine units is adopted as the amphoteric ionic ligand, which provides periodic amphoteric ionic interaction sites, wherein the electron‐deficient tetrafluorobenzene rings immobilize anions via anion‐π interactions, while the polar N/F sites competitively coordinate with Li+ to weaken Li+ ‐EO(O) binding, thereby forming LHCMs that promote salt dissociation and accelerate Li+ hopping. Consequently, the CTF‐TF‐based SPEs achieve a high ionic conductivity of 5.72 × 10 −4 S cm −1 at 55°C and a Li+ transference number of 0.68. The Li||LiFePO 4 full cells deliver a high capacity of 127 mAh g −1 and maintain stable operation for over 600 cycles at 4 C (1 C = 170 mAh g −1 ) with a capacity retention of 80%, validating the efficiency of LHCM engineering achieved by the amphoteric ionic ligand.",
+      "matchedTopics": [
+        "Ion-conducting polymers and single-ion conductors",
+        "Solid-state batteries",
+        "Lithium-metal and anode-free batteries",
+        "Fast charging and interfacial ion transport"
+      ]
+    },
+    {
+      "title": "Catalytic Nitrate Reduction Enables Low‐Temperature Quasi‐Solid‐State Lithium Metal Batteries",
+      "authors": "Mingyu Yin, Shenzhen Guan, Yali Liang, Cheng Li, Han Zhang, Jiaxuan Liu, Jianxin Wang, Chengfan Jiang, Leyang Yu, Tiancheng Chen, Yuxin Du, Chao Wu, Dianlong Wang, Huakun Liu, Shixue Dou, Yongfu Tang, Tao Cheng, Bo Wang",
+      "authorsCitation": "M. Yin, S. Guan, Y. Liang, C. Li, H. Zhang, J. Liu, J. Wang, C. Jiang, L. Yu, T. Chen, Y. Du, C. Wu, D. Wang, H. Liu, S. Dou, Y. Tang, T. Cheng, B. Wang",
+      "journal": "Angewandte Chemie International Edition",
+      "publicationDate": "2026-12-24",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "eanie.5887846",
+      "doi": "10.1002/anie.5887846",
+      "link": "https://doi.org/10.1002/anie.5887846",
+      "abstract": "ABSTRACT At low temperatures, sluggish solid‐electrolyte‐interphase (SEI) formation suppresses the generation of ion‐conductive phases, limiting the cycling stability and rate capability of solid‐state lithium metal batteries. Here, an SnF 2 ‐mediated interfacial catalytic strategy is developed to reprogram low‐temperature SEI formation in a quasi‐solid‐state polymer electrolyte. Sn 2+ species derived from SnF 2 coordinate with NO 3 − and N─O‐containing intermediates through Lewis acid–base interactions, polarizing, and weakening N─O bonds to facilitate nitrate reduction. Li x Sn sites generated through interfacial reduction and alloying with Li further catalyze electron transfer, sustaining deep nitrate reduction toward Li 3 N. Concurrently, SnF 2 regulates Li+ solvation and DOL polymerization, enabling a robust, ion‐conductive hybrid SEI comprising Li 3 N, LiF, and Li x Sn. After cycling at −30°C, the apparent activation energy for Li+ transport across the SEI decreases by approximately 28%. LiFePO 4 ||Li full cells sustain over 10 000 cycles at −10°C and 2 C with 84.5% capacity retention, together with competitive performance over a broad temperature range. This work establishes catalytic regulation of interphase‐forming reactions as an effective strategy for low‐temperature lithium metal batteries.",
+      "matchedTopics": [
+        "Ion-conducting polymers and single-ion conductors",
+        "Solid-state batteries",
+        "Lithium-metal and anode-free batteries"
+      ]
+    },
     {
       "title": "An Oxide Solid Electrolyte with Exposed Li-Rich Active Surfaces and a Low Elastic Modulus",
       "authors": "Junchao Chen, Songyi Han, Xinxin Zhu, Gaofeng Du, Hui Feng, Huiqiao Li, Qi Zhang, Yuanhang Guo, Zhengyang Zhou, Youwei Wang, Lei Zhu, Weiping Tang, Jun Lu",
@@ -541,57 +580,6 @@
       ],
       "correspondingAuthorSource": "publisher",
       "correspondingAuthorVerifiedAt": "2026-11-28"
-    },
-    {
-      "title": "In Situ Catalytic Polymerization on Lithium Lanthanum Zirconium Tantalum Oxide Surface: From Detrimental Passivation Layer to Multifunctional Polycaprolactone Coating for Superior Composite Solid Electrolytes",
-      "authors": "Fen Li, Muyao Lv, Xingping Zhou, Zhigang Xue",
-      "authorsCitation": "F. Li, M. Lv, X. Zhou, Z. Xue",
-      "journal": "Macromolecules",
-      "publicationDate": "2026-11-26",
-      "publicationDateSource": "crossref-published-online",
-      "volume": "59",
-      "issue": "23",
-      "page": "13514",
-      "doi": "10.1021/acs.macromol.6c01498",
-      "link": "https://doi.org/10.1021/acs.macromol.6c01498",
-      "abstract": "",
-      "matchedTopics": [
-        "Ion-conducting polymers and single-ion conductors",
-        "Solid-state batteries"
-      ],
-      "summaryZh": "新在哪里：将石榴石型锂镧锆钽氧化物（lithium lanthanum zirconium tantalum oxide, LLZTO）表面的原生钝化层用作催化位点，触发ε-己内酯（ε-caprolactone）的开环聚合（ring-opening polymerization），在填料表面形成聚己内酯（polycaprolactone, PCL）包覆层，而不只是先清除钝化层再额外涂覆。\n性能：所得聚氧化乙烯（polyethylene oxide, PEO）/PCL复合固态电解质的室温离子电导率（ionic conductivity）为2.8×10⁻⁵ S cm⁻¹，锂离子迁移数（Li-ion transference number）为0.66，摘要报告电化学窗口（electrochemical window）达5.2 V。该窗口不等于全电池可在5.2 V长期循环，摘要也未提供完整电池寿命数据。\n怎么解释：作者将改善归于原生钝化层的催化利用、PCL包覆与PEO/PCL基体相容性提高，以及填料分散和复合膜致密性改善；摘要未单独量化各因素的贡献，也不能据此确定唯一传导路径。\n为什么重要：研究把陶瓷表面处理与聚合物/填料界面构筑合并为一个过程，为处理复合固态电解质中的颗粒团聚和界面阻抗提供了可比较的化学设计变量。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-27T23:08:53Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "An Expandable Library of Solid Polymer Electrolytes for Lithium‐Metal Batteries",
-      "authors": "Lei Wang, Peng Zhao, Yuzheng Xie, Kang Xu, Ruoqian Lin",
-      "authorsCitation": "L. Wang, P. Zhao, Y. Xie, K. Xu, R. Lin",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-26",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e7301001",
-      "doi": "10.1002/anie.7301001",
-      "link": "https://doi.org/10.1002/anie.7301001",
-      "abstract": "",
-      "matchedTopics": [
-        "Ion-conducting polymers and single-ion conductors",
-        "Solid-state batteries",
-        "Lithium-metal and anode-free batteries"
-      ],
-      "summaryZh": "新在哪里：把固态聚合物电解质（solid polymer electrolyte, SPE）的研究从单一配方比较推进到涵盖五类聚合物、12种材料的可扩展样本库，尝试在相近评价框架下比较离子传导、电化学稳定性和锂界面行为。\n性能：摘要报告一种丙烯酸酯三元共聚物支持超过1800 h的锂沉积/剥离；钴酸锂（lithium cobalt oxide, LiCoO₂）/锂电池循环100圈后容量保持率为100%，平均库仑效率（Coulombic efficiency, CE）为99.91% ± 0.09%。1800 h不是全电池循环圈数，摘要未给出上述测试的电流密度、面容量和完整温度条件，不宜据此直接评价实用工况寿命。\n怎么解释：样本内的关联分析将聚合物–锂离子结合、分子结构细节及固态电解质界面膜（solid electrolyte interphase, SEI）组成与性能联系起来，并提出CE波动幅度比均值更能反映循环稳定性；这是特定材料库内的相关性，尚不能视为普适因果规律。\n为什么重要：研究提供了通过骨架接枝和多组分共聚持续扩展材料库的路径，使聚合物化学变量能够被系统比较，而不只依赖孤立的最优配方。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-26T23:03:58Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Kang Xu",
-        "Ruoqian Lin"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-30"
     }
   ],
   "source": "Crossref",
