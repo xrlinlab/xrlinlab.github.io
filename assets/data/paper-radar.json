@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:23:33Z",
+  "generatedAt": "2026-12-27T01:34:34Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -22,6 +22,23 @@
     "Nature Sustainability"
   ],
   "papers": [
+    {
+      "title": "Oxygen Stacking-Dependent Thermal Stability in High-Energy-Density Layered Cathodes",
+      "authors": "Qin Wang, Weibo Hua, Xinyue Zhai, Huajiang Wei, Jingyi Li, Wenzeng Tian, Wen Wen, Xibang Chen, Leidang Zhou, Xiao Ouyang, Xiaojing Song, Dezhong Liu, Gang Zhu, Jingyi Qiu, Xiaodong Guo, Xiaoping Ouyang",
+      "authorsCitation": "Q. Wang, W. Hua, X. Zhai, H. Wei, J. Li, W. Tian, W. Wen, X. Chen, L. Zhou, X. Ouyang, X. Song, D. Liu, G. Zhu, J. Qiu, X. Guo, X. Ouyang",
+      "journal": "Journal of the American Chemical Society",
+      "publicationDate": "2026-12-26",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1021/jacs.6c20046",
+      "link": "https://doi.org/10.1021/jacs.6c20046",
+      "abstract": "Abstract Different oxygen stacking sequences in layered LiCoO2 (LCO) influence its thermal reconstruction pathways, but their relationship to thermal runaway behavior remains unclear. Here, the temperature-dependent structural evolution of O3- and O2-type LCO, and their electrochemically derived phases, is investigated at different states of charge. Highly delithiated O2-LCO exhibits a higher oxygen-release onset temperature (260 °C) than O3-LCO (215 °C). This enhanced thermal stability is associated with differences in oxygen-layer rearrangement. Structures that do not adopt the ABCABC oxygen stacking of spinel require oxygen-layer gliding before Li-poor spinel phase reconstruction during heating. The O1 phase derived from O3-LCO undergoes an energetically favorable rearrangement toward O3-like ABCABC stacking before spinel formation. In contrast, highly delithiated O2-derived structures form a persistent disordered intermediate, delaying long-range spinel ordering. In fully charged lithium–metal pouch cells, O2-LCO exhibits a higher thermal runaway trigger temperature (173.2 °C) than O3-LCO (128.2 °C). Furthermore, highly delithiated O2-LCO cathodes retain favorable discharge performance after 2 weeks of storage at 55 °C, as evaluated in reassembled pouch cells. The γ-ray-irradiated Li||O2-LCO pouch cell delivers an energy density of 523.4 Wh kg–1 and retains 82.4% of its capacity after 100 cycles. These findings highlight oxygen stacking as an important structural factor influencing thermal reconstruction and oxygen-release behavior in LCO, offering insights into the design of safer layered oxide cathodes.",
+      "matchedTopics": [
+        "Lithium-metal and anode-free batteries"
+      ]
+    },
     {
       "title": "Localized‐High‐Concentration Solid Polymer Electrolytes Enabled by an Amphoteric Ionic Ligand for Fast‐Charging Solid‐State Lithium Metal Batteries",
       "authors": "Jian Gao, Congying Song, Ailing Jiang, Zhongqiang Wang, Huang Xiao, Wenjing Zhang, Min Liu, Cong Tian, Qiang Yan, Fang Li, Guoxing Li",
@@ -551,35 +568,6 @@
       ],
       "correspondingAuthorSource": "publisher",
       "correspondingAuthorVerifiedAt": "2026-11-30"
-    },
-    {
-      "title": "Dual-cation solvation-tailored electrolyte solutions for low-temperature 48-V/30-Ah lithium-ion battery modules",
-      "authors": "Jia-Yan Liang, Xiaowei Liu, Yanyan Zhang, Ya You, Yang Xia, Bo-Zheng Liu, Qian Li, Yu Zhang, Ji-Lei Shi, Ji-Ling Yue, Yao Zhao, Bo Guan, Jun-Feng Xiang, Fuyi Wang, Wenkui Zhang, Chunhui Yang, Sen Xin, Jiecai Han, Yu-Guo Guo",
-      "authorsCitation": "J.-Y. Liang, X. Liu, Y. Zhang, Y. You, Y. Xia, B.-Z. Liu, Q. Li, Y. Zhang, J.-L. Shi, J.-L. Yue, Y. Zhao, B. Guan, J.-F. Xiang, F. Wang, W. Zhang, C. Yang, S. Xin, J. Han, Y.-G. Guo",
-      "journal": "Nature Nanotechnology",
-      "publicationDate": "2026-11-27",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
-      "doi": "10.1038/s41565-026-02339-2",
-      "link": "https://doi.org/10.1038/s41565-026-02339-2",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：不再仅削弱锂离子与溶剂的结合，而是用双锂离子聚集体（dual-cation aggregate）同时调节体相输运和界面去溶剂化（desolvation）。\n性能：添加15 vol%的强配位溶剂后，测试覆盖48 V/30 Ah模组及低至−50 °C的电池运行；摘要未证明该规格模组在−50 °C的完整循环表现，不应合并解读。\n怎么解释：磷酸三乙酯（triethyl phosphate, TEP）参与形成2Li⁺+TEP内核，外侧为二氟草酸硼酸根（difluoro(oxalato)borate, DFOB⁻）及碳酸酯溶剂。作者将界面去溶剂化改善与有效电荷密度降低联系起来，将体相传导改善与外层阴离子更快解离联系起来。\n为什么重要：低温电解液需要分别解决液相中的离子迁移和进入电极前的配位重组，单一溶剂结合强弱未必能同时优化二者。",
-      "summarySource": "publisher-abstract",
-      "summaryGeneratedAt": "2026-11-27T23:08:53Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Yanyan Zhang",
-        "Ya You",
-        "Sen Xin",
-        "Yu-Guo Guo"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-28"
     }
   ],
   "source": "Crossref",
