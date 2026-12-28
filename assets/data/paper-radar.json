@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:34:34Z",
+  "generatedAt": "2026-12-28T02:13:38Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -37,6 +37,42 @@
       "abstract": "Abstract Different oxygen stacking sequences in layered LiCoO2 (LCO) influence its thermal reconstruction pathways, but their relationship to thermal runaway behavior remains unclear. Here, the temperature-dependent structural evolution of O3- and O2-type LCO, and their electrochemically derived phases, is investigated at different states of charge. Highly delithiated O2-LCO exhibits a higher oxygen-release onset temperature (260 °C) than O3-LCO (215 °C). This enhanced thermal stability is associated with differences in oxygen-layer rearrangement. Structures that do not adopt the ABCABC oxygen stacking of spinel require oxygen-layer gliding before Li-poor spinel phase reconstruction during heating. The O1 phase derived from O3-LCO undergoes an energetically favorable rearrangement toward O3-like ABCABC stacking before spinel formation. In contrast, highly delithiated O2-derived structures form a persistent disordered intermediate, delaying long-range spinel ordering. In fully charged lithium–metal pouch cells, O2-LCO exhibits a higher thermal runaway trigger temperature (173.2 °C) than O3-LCO (128.2 °C). Furthermore, highly delithiated O2-LCO cathodes retain favorable discharge performance after 2 weeks of storage at 55 °C, as evaluated in reassembled pouch cells. The γ-ray-irradiated Li||O2-LCO pouch cell delivers an energy density of 523.4 Wh kg–1 and retains 82.4% of its capacity after 100 cycles. These findings highlight oxygen stacking as an important structural factor influencing thermal reconstruction and oxygen-release behavior in LCO, offering insights into the design of safer layered oxide cathodes.",
       "matchedTopics": [
         "Lithium-metal and anode-free batteries"
+      ]
+    },
+    {
+      "title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li 2 O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries",
+      "authors": "Zhen Li, Xinxin Qu, Shuo Zhang, Xin Pu, Han Dong, Chengzhi Huang, Dongxiang Guo, Sinuo Li, Wenwen Niu, Jingyi Wei, Yihan Zhu, Youliang Zhu, Xinwei Cui, Xiaokong Liu",
+      "authorsCitation": "Z. Li, X. Qu, S. Zhang, X. Pu, H. Dong, C. Huang, D. Guo, S. Li, W. Niu, J. Wei, Y. Zhu, Y. Zhu, X. Cui, X. Liu",
+      "journal": "Angewandte Chemie International Edition",
+      "publicationDate": "2026-12-26",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "eanie.3143794",
+      "doi": "10.1002/anie.3143794",
+      "link": "https://doi.org/10.1002/anie.3143794",
+      "abstract": "ABSTRACT Stabilization of Li‐metal anodes remains a key challenge in solid‐state Li‐metal batteries, as both the solid–electrolyte interphase (SEI) chemistry and electrolyte–Li interfacial mechanics govern the reversibility of lithium plating/stripping. Despite extensive efforts devoted to constructing favorable inorganic‐rich SEIs, solid‐state electrolyte designs that synergistically integrate SEI regulation with adaptive interfacial mechanics for persistent Li‐anode stabilization remain scarce. Here, we report a near‐ideal elastic solid polymer electrolyte (SPE) that integrates SEI chemistry regulation with adaptive mechanical stabilization of the electrolyte–Li interface for ultradurable Li‐metal cycling. The near‐ideal elastic SPE with minimized viscous dissipation recovers instantaneously and completely from cycling‐induced deformation and maintains intimate electrolyte–Li contact, mechanically stabilizing the evolving electrolyte–Li interface and meanwhile regulating interfacial reaction environments toward a Li 2 O‐dominant inorganic SEI. Such synergistic chemical and mechanical Li‐anode stabilization homogenizes Li+ flux and minimizes interfacial resistance, promoting planar layer‐by‐layer Li plating/stripping and suppressing dendritic Li growth. Consequently, Li|Li symmetric cells cycle stably for nearly one year (8700 h) at 0.1 mA cm −2 , and LiFePO 4 ‐based Li‐metal batteries exhibit ultrastable cycling for 4100 cycles with >90% capacity retention at 1C. This work establishes a new SPE design principle for Li‐anode stabilization toward safe and durable solid‐state Li‐metal batteries.",
+      "matchedTopics": [
+        "Solid-state batteries",
+        "Lithium-metal and anode-free batteries",
+        "Fast charging and interfacial ion transport"
+      ]
+    },
+    {
+      "title": "Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries",
+      "authors": "Siqi Qin, Chunyong Liang, Jie Zhang, Jing Fu, Haozhen Dou, Zhongwei Chen",
+      "authorsCitation": "S. Qin, C. Liang, J. Zhang, J. Fu, H. Dou, Z. Chen",
+      "journal": "Angewandte Chemie International Edition",
+      "publicationDate": "2026-12-26",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "eanie",
+      "doi": "10.1002/anie-26-24458",
+      "link": "https://doi.org/10.1002/anie-26-24458",
+      "abstract": "ABSTRACT Designing electrolyte additives for long‐life Ah‐level aqueous zinc‐ion batteries (AZIBs) remains challenging and lacks a theoretical framework. Herein, guided by theoretical calculations, we reveal the limitations of single‐descriptor screening and propose a configuration‐guided strategy for the simultaneous optimization of interfacial stability and kinetics. We establish a dual‐descriptor framework in which molecular electrostatic potential (MEP) reflects interfacial anchoring tendency associated with cycling durability, whereas configuration dispersion index (CDI) quantifies the three‐dimensional geometric characteristics of molecular adsorption configurations relevant to ion transport. Following this theoretical framework, diacetone acrylamide (DAAM), featuring a relatively negative MEP and a high CDI, is identified as an effective additive that reorganizes the electric double layer, decreases interfacial H 2 O activity, and facilitates Zn 2+ transport, delivering a high apparent Zn 2+ transference number of 0.89. It concurrently suppresses cathode dissolution and supports reversible Zn 2+ /H+ co‐storage, achieving dual‐interface stabilization. Consequently, the Zn//Zn cell cycles for 7200 h at 20 mA cm −2 , while Zn//NaV 3 O 8 ·1.5H 2 O (NVO) cells exceed 25000 cycles and display rate capability up to 40 A g −1 . Furthermore, 1.73‐Ah and 0.8‐Ah pouch cells achieve 220 and 1450 cycles, respectively. This work provides a descriptor‐guided framework for additive design in AZIBs.",
+      "matchedTopics": [
+        "Fast charging and interfacial ion transport"
       ]
     },
     {
@@ -539,35 +575,6 @@
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-12-01T23:01:29Z",
       "summaryPromptVersion": 2
-    },
-    {
-      "title": "Molecular Solvation Programming Enables Adaptive Interphases for Scalable Cellulose‐Paper Solid‐State Lithium Batteries",
-      "authors": "Changyong Zhao, Yulong Liu, Guozheng Sun, Runcang Sun, Tao Zhao, Shuaifeng Lou, Mingjia Shen, Xiaofei Yang, Zhen‐Yi Gu, Xuejiao Nie, Xuejie Gao, Xing‐Long Wu",
-      "authorsCitation": "C. Zhao, Y. Liu, G. Sun, R. Sun, T. Zhao, S. Lou, M. Shen, X. Yang, Z. Gu, X. Nie, X. Gao, X. Wu",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-28",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e3570821",
-      "doi": "10.1002/anie.3570821",
-      "link": "https://doi.org/10.1002/anie.3570821",
-      "abstract": "",
-      "matchedTopics": [
-        "Ion-conducting polymers and single-ion conductors",
-        "Solid-state batteries",
-        "Lithium-metal and anode-free batteries"
-      ],
-      "summaryZh": "新在哪里：以N-甲基乙酰胺（N-methylacetamide, NMA）调节纤维素纸支撑深共熔电解质（deep-eutectic electrolyte）的溶剂化环境，尝试同时改善体相传导与两侧电极界面，而非仅优化其中一处。\n性能：出版社摘要报告室温离子电导率（ionic conductivity）为1.09 mS cm⁻¹，锂离子迁移数（Li-ion transference number）为0.75；锂金属/镍钴锰酸锂（Li/NCM811）电池在0.5 C循环150次后容量保持85.28%。另展示10.2 Ah石墨/钴酸锂（graphite/LiCoO₂）软包电池，但不应将其与上述锂金属电池循环结果混同。\n怎么解释：作者认为NMA羰基配位改变锂离子第一溶剂化壳层（first solvation shell），并影响界面阴离子分布及分解路径，在正、负极分别形成不同的富无机组分界面膜。当前依据仅为正式摘要，尚未独立检查支撑这一解释的表征与对照。\n为什么重要：研究将电解质体相配位与两侧界面化学作为同一配方变量的关联结果；为可加工纸基电解质提供思路，但摘要不足以确认软包长期寿命与安全性。",
-      "summarySource": "publisher-abstract",
-      "summaryGeneratedAt": "2026-11-29T23:10:23Z",
-      "summaryPromptVersion": 2,
-      "correspondingAuthors": [
-        "Xuejie Gao",
-        "Xing-Long Wu"
-      ],
-      "correspondingAuthorSource": "publisher",
-      "correspondingAuthorVerifiedAt": "2026-11-30"
     }
   ],
   "source": "Crossref",
