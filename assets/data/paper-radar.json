@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:13:38Z",
+  "generatedAt": "2026-12-29T04:15:34Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -22,6 +22,40 @@
     "Nature Sustainability"
   ],
   "papers": [
+    {
+      "title": "Topological Interfacial Confinement Stabilizing Ultrahigh-Ni Cathodes",
+      "authors": "Wen Liu, Guobin Zhang, Baohua Li",
+      "authorsCitation": "W. Liu, G. Zhang, B. Li",
+      "journal": "Journal of the American Chemical Society",
+      "publicationDate": "2026-12-28",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1021/jacs.6c17847",
+      "link": "https://doi.org/10.1021/jacs.6c17847",
+      "abstract": "Abstract The surface structural instability and detrimental parasitic reactions at the cathode/electrolyte interface severely impede the commercial application of ultrahigh-Ni cathodes (Ni ≥ 90%) in next-generation lithium-ion batteries. Herein, a topotactic gradient reconstruction strategy via La occupation of Li sites in the near-surface region of the LiNi0.924Co0.052Mn0.024O2 cathodes is designed through a combination of La/Li ion exchange and Joule heating technology (JHT) for optimizing the lattice framework at the atomic scale. The topological interface substantially enhances structural reversibility and cycling stability. Under a 4.5 V cutoff voltage, the optimized cathode exhibits a capacity retention exceeding 97% after 100 cycles at both 0.2 and 0.5 C, far surpassing that of the pristine cathode. More importantly, the results demonstrate that the topological interface acts as a robust physical barrier that suppresses the irreversible H2/H3 phase transition and the associated phase separation and voltage hysteresis, provides stable Li-ion diffusion pathways, and mitigates particle fragmentation, lattice void formation, and interfacial side reactions of the cathodes. This work highlights that the controllable surface topological regulation offers a promising route for the trade-off between high energy density and long-term cycling stability in ultrahigh-Ni cathodes.",
+      "matchedTopics": [
+        "Fast charging and interfacial ion transport"
+      ]
+    },
+    {
+      "title": "Self‐Limiting Interfacial Chemistry Balances Anion Decomposition and Parasitic Reactions Enabling Ultrathin Inorganic‐Rich SEI for High‐Rate Hard Carbon Anodes",
+      "authors": "Wenhao Luo, Minxin Zhang, Mingquan Liu, Gaoqi Ouyang, Qiming Zhang, Aiguo Jia, Xin Feng, Ying Li, Wei Yan, Qizheng Zheng, Jiujun Zhang",
+      "authorsCitation": "W. Luo, M. Zhang, M. Liu, G. Ouyang, Q. Zhang, A. Jia, X. Feng, Y. Li, W. Yan, Q. Zheng, J. Zhang",
+      "journal": "Angewandte Chemie International Edition",
+      "publicationDate": "2026-12-28",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "eanie.2034927",
+      "doi": "10.1002/anie.2034927",
+      "link": "https://doi.org/10.1002/anie.2034927",
+      "abstract": "ABSTRACT The commercialization of hard carbon (HC) anodes for sodium‐ion batteries (SIBs) is hampered by unstable and ultrathick solid electrolyte interface (SEI). Herein, we highlight a previously overlooked yet critical coupling effect: surface functionalities with high anion affinity inevitably exhibit strong adsorption toward PF 5 and trigger PF 5 hydrolysis to hinder SEI densification. We propose a seed‐assisted self‐limiting interfacial chemistry strategy to balance these intertwined processes by implanting (trifluoroacetyl)glycine (TFAGLY) molecules. The high anion‐affinity ─COO/─CONH combined with low anion‐affinity ─CF 3 bonds synergistically induce a moderate anion adsorption layer, enabling a delicate balance between PF 6 decomposition and PF 5 hydrolysis. The electron‐deficient C─F bonds can be preferentially reduced to form robust NaF‐rich inner SEI, which acts as a self‐limiting barrier to effectively prevent solvent runaway and PF 5 ‐induced etching, finally constructing an integrated and ultrathin ( −1 remained at 5 C under 5 mg cm −2 ), and long‐term cyclability (96.1% retention after 1500 cycles). An Ah‐level pouch cell remaining ∼82% capacity after 300 cycles highlights the scalability of our strategy. This work provides a novel perspective for accurate SEI manipulation that inspires extensive research across diverse battery chemistries.",
+      "matchedTopics": [
+        "Fast charging and interfacial ion transport"
+      ]
+    },
     {
       "title": "Oxygen Stacking-Dependent Thermal Stability in High-Energy-Density Layered Cathodes",
       "authors": "Qin Wang, Weibo Hua, Xinyue Zhai, Huajiang Wei, Jingyi Li, Wenzeng Tian, Wen Wen, Xibang Chen, Leidang Zhou, Xiao Ouyang, Xiaojing Song, Dezhong Liu, Gang Zhu, Jingyi Qiu, Xiaodong Guo, Xiaoping Ouyang",
