@@ -6,7 +6,6 @@ on:
     branches: [main]
     paths:
       - "scripts/build_site.py"
-      - ".github/workflows/build-site.yml"
 
 permissions:
   contents: write
@@ -14,7 +13,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: clean-static-site
+  group: pages-static
   cancel-in-progress: true
 
 jobs:
@@ -28,24 +27,40 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Read maintenance mode
+        id: mode
+        run: |
+          mode="$(< maintenance-mode.txt)"
+          case "$mode" in
+            on|off) echo "mode=$mode" >> "$GITHUB_OUTPUT" ;;
+            *) echo "Invalid maintenance mode" >&2; exit 1 ;;
+          esac
 
       - name: Set up Python
+        if: steps.mode.outputs.mode == 'off'
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
       - name: Install parser dependencies
+        if: steps.mode.outputs.mode == 'off'
         run: python -m pip install --upgrade requests beautifulsoup4
 
       - name: Remove legacy mirror files and old generated copy
+        if: steps.mode.outputs.mode == 'off'
         run: |
           git rm -rf --ignore-unmatch admin qfy-content qfy-includes site
           git rm -f --ignore-unmatch index01f4.html index0807.html index1849.html index50d8.html index5e4c.html index756b.html index7a1c.html index7a7a.html index7b5a.html index91b0.html indexa520.html indexbf46.html xmlrpc.html xmlrpc0db0.html
 
       - name: Build semantic HTML site
+        if: steps.mode.outputs.mode == 'off'
         run: python scripts/build_site.py
 
       - name: Save generated HTML and assets
+        if: steps.mode.outputs.mode == 'off'
         run: |
           cp site/index.html ./index.html
           cp site/people.html ./people.html
@@ -64,13 +79,16 @@ jobs:
             git push
           fi
 
+      - name: Prepare site
+        run: bash scripts/prepare_pages.sh site _site
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          path: site
+          path: _site
 
       - name: Deploy GitHub Pages
         id: deployment

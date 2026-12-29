@@ -8,6 +8,9 @@ on:
       - "*.html"
       - "assets/**"
       - ".github/workflows/publish-static.yml"
+      - "maintenance-mode.txt"
+      - "scripts/maintenance.html"
+      - "scripts/prepare_pages.sh"
 
 permissions:
   contents: read
@@ -26,12 +29,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v6
+        with:
+          ref: main
 
       - name: Prepare site
-        run: |
-          mkdir -p _site
-          cp *.html .nojekyll _site/
-          cp -R assets _site/assets
+        run: bash scripts/prepare_pages.sh . _site
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
