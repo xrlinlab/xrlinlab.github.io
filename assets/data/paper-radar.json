@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:15:34Z",
+  "generatedAt": "2026-12-30T02:45:44Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -22,6 +22,23 @@
     "Nature Sustainability"
   ],
   "papers": [
+    {
+      "title": "A Venturi‐Inspired Interface Coupled With Amide Chemistry Enables Ah‐Level Aqueous Zinc‐Iodine Batteries",
+      "authors": "Zixuan Yang, Ming Zhang, Pengcheng Wang, Yalan Yao, Siyu Shi, Meifang Wang, Yunhai Zhu, Yingkui Yang",
+      "authorsCitation": "Z. Yang, M. Zhang, P. Wang, Y. Yao, S. Shi, M. Wang, Y. Zhu, Y. Yang",
+      "journal": "Angewandte Chemie International Edition",
+      "publicationDate": "2026-12-29",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "eanie",
+      "doi": "10.1002/anie-26-24546",
+      "link": "https://doi.org/10.1002/anie-26-24546",
+      "abstract": "ABSTRACT Aqueous zinc‐iodine (Zn||I 2 ) batteries are promising for safe and low‐cost energy storage, while their practical deployment is hindered by Zn dendrite growth, water‐involved side reactions, and polyiodide‐induced corrosion. Herein, a Venturi‐inspired colloidal crystal layer is constructed on the Zn surface using amide‐functionalized polystyrene microspheres, forming three‐dimensional interstitial channels that integrate periodically tapered geometries with an amide‐regulated microenvironment. These Venturi‐like channels promote rapid and homogeneous Zn 2+ transport, enabling uniform Zn deposition. Meanwhile, the amide groups reconstruct the interfacial hydrogen‐bond network, suppressing water‐induced parasitic reactions. Amide–polyiodide interactions further redistribute local electrostatic potential, creating a shielding effect against polyiodide migration. Consequently, the modified Zn anode sustains stable cycling for over 4000 h and enables highly reversible Zn||I 2 batteries with over 9000 cycles, together with safe and durable operation in Ah‐scale pouch cells. This work presents a structurally and chemically integrated interfacial engineering strategy for achieving durable aqueous Zn||I 2 batteries.",
+      "matchedTopics": [
+        "Fast charging and interfacial ion transport"
+      ]
+    },
     {
       "title": "Topological Interfacial Confinement Stabilizing Ultrahigh-Ni Cathodes",
       "authors": "Wen Liu, Guobin Zhang, Baohua Li",
@@ -127,6 +144,25 @@
         "Solid-state batteries",
         "Lithium-metal and anode-free batteries",
         "Fast charging and interfacial ion transport"
+      ]
+    },
+    {
+      "title": "Local vehicular transport in sliding-lock polymer electrolytes enables high-energy lithium metal batteries",
+      "authors": "",
+      "authorsCitation": "",
+      "journal": "Nature Nanotechnology",
+      "publicationDate": "2026-12-24",
+      "publicationDateSource": "publisher-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1038/s41565-026-02351-6",
+      "link": "https://doi.org/10.1038/s41565-026-02351-6",
+      "abstract": "Solid polymer electrolytes are promising candidates for solid-state lithium metal batteries, but Li-ion transport through conventional hopping mechanisms is limited by slow polymer-chain dynamics. Reducing polymer-chain entanglement can improve ionic conductivity but often compromises mechanical properties. Here we design sliding-lock polymer electrolytes (SLPEs) that promote a local vehicular Li+ transport mechanism while maintaining mechanical robustness. The sliding-lock architecture modulates the local solvation environment at the nanoscale to promote lithium salt dissociation and Li-ion transport. The best-performing SLPE exhibits a high ionic conductivity of 0.95 mS cm−1 at 30 °C and enables stable Li plating/stripping for over 4,000 h in symmetric Li||Li coin cells at 0.5 mA cm−2. A Li|SLPE|LiNi0.95Co0.04Mn0.01O2 coin cell retains about 80% of its initial specific discharge capacity after 500 cycles at 100 mA g−1 and 30 °C. When tested in a 4.12 Ah multilayer Li||LiNi0.95Co0.04Mn0.01O2 pouch cell, the SLPE enables an initial cell specific energy of 502.3 Wh kg−1 (calculated based on total cell mass) under a stack pressure of 1 MPa and at 25 °C. A sliding-lock polymer electrolyte uses crown-ether coordination to promote local vehicular Li-ion transport while retaining mechanical stability, enabling 4.12 Ah lithium-metal pouch cells with an initial cell-level specific energy >500 Wh kg−1.",
+      "matchedTopics": [
+        "Ion-conducting polymers and single-ion conductors",
+        "Solid-state batteries",
+        "Lithium-metal and anode-free batteries"
       ]
     },
     {
@@ -587,27 +623,6 @@
       "summaryZh": "新在哪里：把聚偏二氟乙烯（poly(vinylidene fluoride), PVDF）电解质中的阴离子迁移与残余溶剂反应性分开调节：共价有机框架（covalent organic framework, COF）约束阴离子，离子液体（ionic liquid）限制N,N-二甲基甲酰胺（N,N-dimethylformamide, DMF）的运动，而非简单追求完全除去助溶剂。\n性能：摘要报告室温离子电导率（ionic conductivity）为2.2 mS cm⁻¹，锂离子迁移数（Li-ion transference number）为0.79；锂/磷酸铁锂（Li/LiFePO₄）电池在1 C循环400圈后容量保持92.6%。锂对称电池超过6800 h的结果不等于全电池寿命；摘要未给出其电流密度和面容量。\n怎么解释：作者将改善归于COF促进盐解离并限制阴离子迁移，以及离子液体通过离子–偶极相互作用（ion–dipole interaction）约束DMF，保留溶剂化作用而降低其界面反应性。当前依据为出版社提交的摘要，尚未独立检查两类组分各自贡献的完整对照。\n为什么重要：研究将残余溶剂的存在与运动自由度区分开来，为聚合物电解质的传导—界面权衡提供可比较的设计变量。作者明确将体系称为准固态电解质（quasi-solid-state electrolyte），不能据此宣称已实现无液体参与的全固态传导。",
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-12-01T23:02:21Z",
-      "summaryPromptVersion": 2
-    },
-    {
-      "title": "Molecular‐Scale Visualization of Configuration‐Engineered Interfacial Chemistry for Practical Zinc–Iodine Batteries",
-      "authors": "Chenglong Xu, Hongying Li, Lantao Wen, Ziying Zhang, Longjun He, Zhenguo He, Jianyou Huang, Kefeng Ouyang, Dan Lei, Dingtao Ma, Jinlai Zhao",
-      "authorsCitation": "C. Xu, H. Li, L. Wen, Z. Zhang, L. He, Z. He, J. Huang, K. Ouyang, D. Lei, D. Ma, J. Zhao",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-11-30",
-      "publicationDateSource": "publisher-online",
-      "volume": "",
-      "issue": "",
-      "page": "e9484987",
-      "doi": "10.1002/anie.9484987",
-      "link": "https://doi.org/10.1002/anie.9484987",
-      "abstract": "",
-      "matchedTopics": [
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：不只比较添加剂有无，而是用多模态原位原子力显微镜（multimodal in situ atomic force microscopy, AFM）追踪添加剂浓度、吸附构型与锌沉积之间的联系，尝试把界面调控从循环结果推进到分子尺度观察。\n性能：出版社提交的摘要报告，改性锌–碘全电池（zinc–iodine full cell）在1 A g⁻¹下循环3700圈期间的平均面容量为5.24 mAh cm⁻²，平均单圈容量衰减为0.0027%。这是衰减率，不是库仑效率（Coulombic efficiency）；摘要未提供完整锌用量和电解液条件，不能直接据此判断实用能量密度。\n怎么解释：作者认为，3-(1-吡啶鎓基)-1-丙磺酸盐（3-(1-pyridinio)-1-propanesulfonate, PPS）在合适浓度下平躺吸附，形成较致密的内亥姆霍兹层（inner Helmholtz plane），减少界面水并调节电场；阳离子位点另可捕获三碘阴离子（triiodide, I₃⁻）。摘要报告原位观察与理论支持，但尚未据正文独立核查各作用的因果贡献。\n为什么重要：研究把吸附构型列为可检验的界面设计变量，同时考察锌沉积与可溶性碘物种迁移；多模态观察的价值在于约束机制解释，而不只展示更长的循环寿命。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-12-01T23:01:29Z",
       "summaryPromptVersion": 2
     }
   ],
