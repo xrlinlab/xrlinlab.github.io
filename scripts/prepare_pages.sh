@@ -25,3 +25,8 @@ elif [[ "$source_dir" == "." ]]; then
 else
   cp -R "$source_dir/." "$output_dir/"
 fi
+
+# WeCom domain ownership verification is hosting metadata and remains available in maintenance mode.
+if [[ -f "WW_verify_5CSBRZfGd4fedXhT.txt" ]]; then
+  cp "WW_verify_5CSBRZfGd4fedXhT.txt" "$output_dir/"
+fi
