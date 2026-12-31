@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:45:44Z",
+  "generatedAt": "2026-12-31T02:47:59Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -152,13 +152,13 @@
       "authorsCitation": "",
       "journal": "Nature Nanotechnology",
       "publicationDate": "2026-12-24",
-      "publicationDateSource": "publisher-online",
+      "publicationDateSource": "unavailable",
       "volume": "",
       "issue": "",
       "page": "",
       "doi": "10.1038/s41565-026-02351-6",
       "link": "https://doi.org/10.1038/s41565-026-02351-6",
-      "abstract": "Solid polymer electrolytes are promising candidates for solid-state lithium metal batteries, but Li-ion transport through conventional hopping mechanisms is limited by slow polymer-chain dynamics. Reducing polymer-chain entanglement can improve ionic conductivity but often compromises mechanical properties. Here we design sliding-lock polymer electrolytes (SLPEs) that promote a local vehicular Li+ transport mechanism while maintaining mechanical robustness. The sliding-lock architecture modulates the local solvation environment at the nanoscale to promote lithium salt dissociation and Li-ion transport. The best-performing SLPE exhibits a high ionic conductivity of 0.95 mS cm−1 at 30 °C and enables stable Li plating/stripping for over 4,000 h in symmetric Li||Li coin cells at 0.5 mA cm−2. A Li|SLPE|LiNi0.95Co0.04Mn0.01O2 coin cell retains about 80% of its initial specific discharge capacity after 500 cycles at 100 mA g−1 and 30 °C. When tested in a 4.12 Ah multilayer Li||LiNi0.95Co0.04Mn0.01O2 pouch cell, the SLPE enables an initial cell specific energy of 502.3 Wh kg−1 (calculated based on total cell mass) under a stack pressure of 1 MPa and at 25 °C. A sliding-lock polymer electrolyte uses crown-ether coordination to promote local vehicular Li-ion transport while retaining mechanical stability, enabling 4.12 Ah lithium-metal pouch cells with an initial cell-level specific energy >500 Wh kg−1.",
+      "abstract": "",
       "matchedTopics": [
         "Ion-conducting polymers and single-ion conductors",
         "Solid-state batteries",
@@ -366,9 +366,9 @@
       "journal": "Journal of the American Chemical Society",
       "publicationDate": "2026-12-15",
       "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
+      "volume": "148",
+      "issue": "51",
+      "page": "55916",
       "doi": "10.1021/jacs.6c22829",
       "link": "https://doi.org/10.1021/jacs.6c22829",
       "abstract": "Abstract Anionic redox chemistry represents a promising strategy to enhance the energy density of solid-state batteries. However, achieving reversible anionic redox in polymer-based all-solid-state batteries, particularly in poly(ethylene oxide) (PEO) systems, remains challenging due to the intrinsic conflict between the high redox potential of anions and the low decomposition voltage of PEO electrolytes. In this study, we successfully modulated the anionic redox voltage window by introducing Mg2+ into the cathode material, thereby enabling stable anionic redox behavior in PEO-based solid-state batteries. DFT calculations comparing Li–O and Mg–O systems reveal that Mg2+ doping modifies the local electronic environment, lowers the oxygen-redox potential, and provides a theoretical basis for experimental validation. Electrochemical tests demonstrate that the designed P2–Na5/6[Li1/6Mg1/6Mn2/3]O2 cathode operates stably within the PEO electrochemical window while maintaining high capacity. The assembled all-solid-state pouch cell delivers an initial discharge capacity of 118 mAh g–1, an energy density of 230 Wh kg–1 based on the combined mass of the cathode and anode active materials, and a capacity retention of 63.2% after 100 cycles. This work presents an effective strategy for regulating the anionic redox mechanism, offering a pathway toward the development of next-generation high-energy-density solid-state batteries.",
@@ -601,29 +601,6 @@
       "matchedTopics": [
         "Solid-state batteries"
       ]
-    },
-    {
-      "title": "Dual-Anchoring Solvation Programming in Polymer Electrolytes for Stable Lithium–Metal Batteries",
-      "authors": "Sisi Jiang, Yimou Wang, Yong Zhao, Qing Lv, Yanming Cui, Han Hu, Zhongtao Li",
-      "authorsCitation": "S. Jiang, Y. Wang, Y. Zhao, Q. Lv, Y. Cui, H. Hu, Z. Li",
-      "journal": "Journal of the American Chemical Society",
-      "publicationDate": "2026-12-01",
-      "publicationDateSource": "crossref-published-online",
-      "volume": "148",
-      "issue": "49",
-      "page": "53966",
-      "doi": "10.1021/jacs.6c19766",
-      "link": "https://doi.org/10.1021/jacs.6c19766",
-      "abstract": "",
-      "matchedTopics": [
-        "Ion-conducting polymers and single-ion conductors",
-        "Lithium-metal and anode-free batteries",
-        "Fast charging and interfacial ion transport"
-      ],
-      "summaryZh": "新在哪里：把聚偏二氟乙烯（poly(vinylidene fluoride), PVDF）电解质中的阴离子迁移与残余溶剂反应性分开调节：共价有机框架（covalent organic framework, COF）约束阴离子，离子液体（ionic liquid）限制N,N-二甲基甲酰胺（N,N-dimethylformamide, DMF）的运动，而非简单追求完全除去助溶剂。\n性能：摘要报告室温离子电导率（ionic conductivity）为2.2 mS cm⁻¹，锂离子迁移数（Li-ion transference number）为0.79；锂/磷酸铁锂（Li/LiFePO₄）电池在1 C循环400圈后容量保持92.6%。锂对称电池超过6800 h的结果不等于全电池寿命；摘要未给出其电流密度和面容量。\n怎么解释：作者将改善归于COF促进盐解离并限制阴离子迁移，以及离子液体通过离子–偶极相互作用（ion–dipole interaction）约束DMF，保留溶剂化作用而降低其界面反应性。当前依据为出版社提交的摘要，尚未独立检查两类组分各自贡献的完整对照。\n为什么重要：研究将残余溶剂的存在与运动自由度区分开来，为聚合物电解质的传导—界面权衡提供可比较的设计变量。作者明确将体系称为准固态电解质（quasi-solid-state electrolyte），不能据此宣称已实现无液体参与的全固态传导。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-12-01T23:02:21Z",
-      "summaryPromptVersion": 2
     }
   ],
   "source": "Crossref",
