@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:47:59Z",
+  "generatedAt": "2027-01-01T02:46:20Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -22,6 +22,23 @@
     "Nature Sustainability"
   ],
   "papers": [
+    {
+      "title": "A Janus Dipolar Gel Microenvironment: Decoupling Ionic Dynamics and Texture‐Regulated Deposition for Durable Zinc Batteries",
+      "authors": "Yiwen Zhang, Kexin Qiu, Rupin Zhang, Dajiang Tang, Xiaoyang Du, Hao Zhuo, Jingxin Zhao, Silu Tao, Huan Pang",
+      "authorsCitation": "Y. Zhang, K. Qiu, R. Zhang, D. Tang, X. Du, H. Zhuo, J. Zhao, S. Tao, H. Pang",
+      "journal": "Angewandte Chemie International Edition",
+      "publicationDate": "2026-12-31",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "eanie",
+      "doi": "10.1002/anie-26-24037",
+      "link": "https://doi.org/10.1002/anie-26-24037",
+      "abstract": "ABSTRACT Conventional aqueous Zn electrolytes face a thermodynamic paradox where strongly polar materials trap Zn 2+ via high desolvation barriers, whereas weakly polar materials accelerate desolvation but intensify parasitic reactions. Herein, a Janus dipolar gel microenvironment is established, achieving the spatial decoupling of solvation dynamics and texture‐regulated deposition. By confining a non‐centrosymmetric molecule, (R)‐(–)‐4‐phenyl‐2‐oxazolidinone (Pod), into a matrix hydrogel, a sub‐nanometer Janus‐like dipolar architecture is constructed. In the bulk electrolyte, the strongly polar oxazolidinone head induces asymmetric charge polarization to anchor reactive water and restructure the Zn 2+ hydration sheath, while the adjacent phenyl side establishes localized low‐polarity, water‐poor microdomains that significantly accelerate desolvation kinetics. This dipolar anisotropy exerts facet‐selective adsorption on the anode to stabilize the low‐energy Zn(002) plane, while drastically reducing adatom surface‐migration barriers to promote oriented deposition and suppress side reactions. Consequently, Zn||Pod||Zn cells deliver an unprecedented lifespan exceeding 5200 h, and Zn||Pod||NaVO cells achieve 93.5% capacity after 5000 cycles at 5 A g −1 . Moreover, a single‐layer pouch cell maintains a capacity of 40.78 mAh (1.63 mAh cm −2 ) after 168 cycles. This work establishes Janus dipolar microenvironment engineering to overcome property trade‐offs in energy storage chemistry.",
+      "matchedTopics": [
+        "Fast charging and interfacial ion transport"
+      ]
+    },
     {
       "title": "A Venturi‐Inspired Interface Coupled With Amide Chemistry Enables Ah‐Level Aqueous Zinc‐Iodine Batteries",
       "authors": "Zixuan Yang, Ming Zhang, Pengcheng Wang, Yalan Yao, Siyu Shi, Meifang Wang, Yunhai Zhu, Yingkui Yang",
@@ -581,23 +598,6 @@
       "doi": "10.1126/science.aei8355",
       "link": "https://doi.org/10.1126/science.aei8355",
       "abstract": "The realization of solid-state batteries has been impeded by the lack of solid electrolytes with high ionic conductivity, electrochemical stability, mechanical malleability, and cost-effectiveness. In this study, we report a crystalline lithium bond–mediated metal–organic framework electrolyte that meets these requirements, achieved through the exploration beyond the conventional superconcentrated regime. Although the layered-type pristine crystal shows limited ion transport, we unlocked fast conduction by means of engineering local disorder, guided by ab initio calculations. The resulting disordered electrolyte exhibits a wide electrochemical window of 0 to 5.1 volts, supports stable lithium plating and stripping for more than 3000 hours, and inherits melt-infiltration capability, allowing intimate contact with electrodes. Li||LiCoO 2 solid-state cells made with this electrolyte retain ~80% capacity after 5900 cycles at a cutoff voltage of 4.6 volts under 0.8 megapascal.",
-      "matchedTopics": [
-        "Solid-state batteries"
-      ]
-    },
-    {
-      "title": "Spatial Asymmetry and Spin‐Polarization Engineering in Triatomic Sites for Cryogenic Quasi‐Solid‐State Zinc–Air Batteries",
-      "authors": "Zhanhao Liang, Wencai Liu, Bin Liao, Wenbo Deng, Haiyang Xie, Shufen Chen, Xuchun Gui, Dingshan Yu, Zhiping Zeng, Guowei Yang",
-      "authorsCitation": "Z. Liang, W. Liu, B. Liao, W. Deng, H. Xie, S. Chen, X. Gui, D. Yu, Z. Zeng, G. Yang",
-      "journal": "Angewandte Chemie International Edition",
-      "publicationDate": "2026-12-02",
-      "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "e3424879",
-      "doi": "10.1002/anie.3424879",
-      "link": "https://doi.org/10.1002/anie.3424879",
-      "abstract": "ABSTRACT Asymmetric coordination and axial doping hold considerable potential in modulating the catalytic activity of single‐atom catalysts (SACs). However, the intrinsic limitations of planar geometries, combined with the structural vulnerability of single‐ended axial configurations, compromise both the stability and reversibility of the catalysts. Herein, we conceptualize a spatially asymmetric strategy to construct a trimetallic atom anchored in bromine and nitrogen‐doped carbon (HfFeCo‐BrNC). The HfFeCo‐BrNC delivers extraordinary bifunctional catalytic activity, achieving a half‐wave potential ( E 1/2 ) of 0.94 V and an OER overpotential of 230 mV. In cryogenic quasi‐solid‐state zinc‐air batteries, it exhibits exceptional durability and stability, sustaining 2000 h at −80°C and 6000 h at −60°C. The in‐depth experimental and density functional theory analyses elucidate that the spatial asymmetry and spin polarization engineering induce symmetry‐breaking, spin‐state optimization, orbital energy alteration, and weakened intermediate binding at active centers, thus boosting oxygen electrocatalysis. The structural and mechanistic insights establish spatial asymmetry engineering, unlocking a new paradigm for advanced SACs toward sustainable energy conversion.",
       "matchedTopics": [
         "Solid-state batteries"
       ]
