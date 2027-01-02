@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:46:20Z",
+  "generatedAt": "2027-01-02T02:43:25Z",
   "windowDays": 30,
   "topics": [
     "Ion-conducting polymers and single-ion conductors",
@@ -22,6 +22,23 @@
     "Nature Sustainability"
   ],
   "papers": [
+    {
+      "title": "Liquid-Jet APXPS Probing Anionic Synergistic–Competitive Interactions in Zn2+ Solvation Shells of Aqueous Zn-Ion Batteries",
+      "authors": "Luyao Wen, Robert H. Temperton, Andrey Shavorskiy, Changda Wang, Xiya Yang, Hanchen Xu, Ziwei Yan, Wei Jiang, Shangxin Xie, Peter Joseph Chimtali, Hongwei Shou, Xiaojun Wu, Li Song",
+      "authorsCitation": "L. Wen, R. H. Temperton, A. Shavorskiy, C. Wang, X. Yang, H. Xu, Z. Yan, W. Jiang, S. Xie, P. J. Chimtali, H. Shou, X. Wu, L. Song",
+      "journal": "Journal of the American Chemical Society",
+      "publicationDate": "2027-01-01",
+      "publicationDateSource": "crossref-published-online",
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "doi": "10.1021/jacs.6c22416",
+      "link": "https://doi.org/10.1021/jacs.6c22416",
+      "abstract": "Abstract In aqueous zinc-ion batteries, electrolyte additives are widely used to tailor Zn2+ solvation structures for mitigating anode corrosion and dendrite growth, yet the interactions between anions in the solvation shell remain poorly understood due to the lack of direct molecular-level characterization techniques for probing electrolyte solutions under near-ambient pressure conditions. Herein, we employ liquid-jet ambient-pressure X-ray photoelectron spectroscopy (APXPS) with complementary spectroscopic characterization to directly investigate the anion interactions in Zn2+ solvation shells of Zn(CH3COO)2 (Zn(OAc)2) electrolytes modified with LiBr. APXPS enables in situ characterization of the electrolyte solution, revealing that Br– not only participates in the Zn2+ solvation shell, but also enhances the electron-donating capability of OAc–, while competing with OAc– for Zn2+ coordination sites. Notably, this dual-anion interplay weakens Zn2+-H2O coordination, constructs a water-poor but anion-rich solvation environment, suppresses interfacial side reactions, and subsequently reduces desolvation energy for uniform Zn deposition. Our molecular dynamics and density functional theory simulations further confirm the preferential binding of Zn2+ to Br– and OAc–, which collectively regulate the Zn2+ solvation structure. As a result, Zn||PANI full cells exhibit a capacity retention ten times that of cells using the pristine Zn(OAc)2 electrolyte (at 0.1 to 5.0 A g–1), with both Zn symmetric and Zn–Cu asymmetric cells delivering long-term cycling stability even at −40 °C. This work establishes in situ X-ray spectroscopy as a powerful tool for directly probing complex anion interactions in solvation shells, providing molecular-level insights for anion-engineered electrolyte design, and advancing the understanding of solvation chemistry in aqueous metal-ion batteries.",
+      "matchedTopics": [
+        "Fast charging and interfacial ion transport"
+      ]
+    },
     {
       "title": "A Janus Dipolar Gel Microenvironment: Decoupling Ionic Dynamics and Texture‐Regulated Deposition for Durable Zinc Batteries",
       "authors": "Yiwen Zhang, Kexin Qiu, Rupin Zhang, Dajiang Tang, Xiaoyang Du, Hao Zhuo, Jingxin Zhao, Silu Tao, Huan Pang",
@@ -566,40 +583,6 @@
       "abstract": "Abstract This work investigates how the mode of zwitterion incorporation affects ion transport in polyether-based single-ion-conducting polymer electrolytes (SIPEs). An orthogonal functionalization strategy was used to prepare polymers with a common polyether backbone bearing tethered trifluoromethanesulfonimide anion (TFSI−), enabling a direct comparison between copolymerized systems (PZ-X) and physically blended systems (PB-X) at equivalent zwitterion contents. Although both systems exhibited non-monotonic glass transition temperature (Tg) behavior, the PB-X series showed a more pronounced Tg reduction, consistent with stronger internal plasticization. In the PZ-X series, ionic conductivity decreased with increasing zwitterion content, whereas Tg- and Li+-concentration-normalized conductivities collapsed onto a single master curve, suggesting important contributions from segmental dynamics and carrier concentration. In contrast, the PB-X series exhibited the highest conductivity at PB-50, benefiting from enhanced segmental mobility, whereas high zwitterion loading reduced transport efficiency. Solid-state 7Li and 19F MAS NMR analyses, complemented by solution-state NMR measurements, revealed differences in the average local ionic environments, particularly between the copolymerized PZ-50 and blended PB-50. These results demonstrate that the spatial distribution and immobilization state of zwitterionic moieties are key design parameters for controlling ion transport in SIPEs.",
       "matchedTopics": [
         "Ion-conducting polymers and single-ion conductors"
-      ]
-    },
-    {
-      "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
-      "authors": "Seung Woo Nam, Yejin Shim, Dongkyu Lee, Geung-Jong Lee, Jeyun Yeom, Eunhyuk Choi, Jeong A. Gu, KyungSu Kim, Junho Song, Seung Ho Choi, Woosuk Cho, Dong-Joo Yoo",
-      "authorsCitation": "S. W. Nam, Y. Shim, D. Lee, G.-J. Lee, J. Yeom, E. Choi, J. A. Gu, K. Kim, J. Song, S. H. Choi, W. Cho, D.-J. Yoo",
-      "journal": "Nature Energy",
-      "publicationDate": "2026-12-03",
-      "publicationDateSource": "crossref-published-online",
-      "volume": "",
-      "issue": "",
-      "page": "",
-      "doi": "10.1038/s41560-026-02168-6",
-      "link": "https://doi.org/10.1038/s41560-026-02168-6",
-      "abstract": "",
-      "matchedTopics": [
-        "Solid-state batteries"
-      ]
-    },
-    {
-      "title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries",
-      "authors": "Xudong Wang, Byungwook Kang, Chanwoong Park, Diancheng Chen, Zhiwei Fang, Zhe Huang, Shiqi Liu, Sheng Xu, Hanjun Wang, Xu Chen, Mingdeng Wei, Yuxin Tang, Haijun Yu, Yang Sun, Haoshen Zhou, Kisuk Kang, Songyan Bai",
-      "authorsCitation": "X. Wang, B. Kang, C. Park, D. Chen, Z. Fang, Z. Huang, S. Liu, S. Xu, H. Wang, X. Chen, M. Wei, Y. Tang, H. Yu, Y. Sun, H. Zhou, K. Kang, S. Bai",
-      "journal": "Science",
-      "publicationDate": "2026-12-03",
-      "publicationDateSource": "crossref-published-print",
-      "volume": "394",
-      "issue": "6828",
-      "page": "1146",
-      "doi": "10.1126/science.aei8355",
-      "link": "https://doi.org/10.1126/science.aei8355",
-      "abstract": "The realization of solid-state batteries has been impeded by the lack of solid electrolytes with high ionic conductivity, electrochemical stability, mechanical malleability, and cost-effectiveness. In this study, we report a crystalline lithium bond–mediated metal–organic framework electrolyte that meets these requirements, achieved through the exploration beyond the conventional superconcentrated regime. Although the layered-type pristine crystal shows limited ion transport, we unlocked fast conduction by means of engineering local disorder, guided by ab initio calculations. The resulting disordered electrolyte exhibits a wide electrochemical window of 0 to 5.1 volts, supports stable lithium plating and stripping for more than 3000 hours, and inherits melt-infiltration capability, allowing intimate contact with electrodes. Li||LiCoO 2 solid-state cells made with this electrolyte retain ~80% capacity after 5900 cycles at a cutoff voltage of 4.6 volts under 0.8 megapascal.",
-      "matchedTopics": [
-        "Solid-state batteries"
       ]
     }
   ],
